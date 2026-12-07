@@ -1,0 +1,9 @@
+node_modules/*
+.vitepress/cache/*
+git-local/*
+git-main/*
+#.github/*
+.vitepress/dist/*
+.kilo/*
+.kilocode/*
+.claude/
