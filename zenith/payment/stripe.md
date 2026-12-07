@@ -122,31 +122,31 @@ Copy the below-given code & paste it to the **customers/order.liquid** templat
 
 [![image-78](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/pay33.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/pay33.webp)
 
-### SHOPIFY STORE SETTINGS
+### WIX STORE SETTINGS
 
 **NOTE:**
 
-Admin just needs to create a custom payment method from the Shopify store backend,
+Admin just needs to create a custom payment method from the Wix store backend,
 
 Please note:- Name of your custom payment method should be the same as the name of the Stripe Payment name (Which you have entered from the “Checkout payment method” section of the multivendor app).
 
 Then customers must pay via this custom payment method, Only after that payment gets split between admin & seller.
 
-Admin needs to create the stripe connect payment name from Shopify store settings to add Payment Name for the checkout page. Please follow the below steps:-
+Admin needs to create the stripe connect payment name from Wix store settings to add Payment Name for the checkout page. Please follow the below steps:-
 
-Admin panel of Shopify store>Settings > Payment Providers>Visit "Manual Payments" section>click "Create Custom Payment Method" from drop down>Enter Payment Method name>Click on the "Activate" button.
+Admin panel of Wix store>Settings > Payment Providers>Visit "Manual Payments" section>click "Create Custom Payment Method" from drop down>Enter Payment Method name>Click on the "Activate" button.
 
-[![Settings ](https://cdnblog.webkul.com/blog/wp-content/uploads/2017/11/johndoe-_-Settings-_-Shopify-jpg-1301×678--e1552042429162.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2017/11/johndoe-_-Settings-_-Shopify-jpg-1301×678--e1552042429162.png)
+[![Settings ](https://cdnblog.webkul.com/blog/wp-content/uploads/2017/11/johndoe-_-Settings-_-Wix-jpg-1301×678--e1552042429162.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2017/11/johndoe-_-Settings-_-Wix-jpg-1301×678--e1552042429162.png)
 
 Please note:- Name of your custom payment method should be the same as the name of Stripe Payment name. (Which you have entered from the "Checkout payment method" section of the multivendor app)
 
-[![payment provider1](https://cdnblog.webkul.com/blog/wp-content/uploads/2017/11/Demo-Store-Payment-providers-Shopify-e1552042467314.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2017/11/Demo-Store-Payment-providers-Shopify-e1552042467314.png)
+[![payment provider1](https://cdnblog.webkul.com/blog/wp-content/uploads/2017/11/Demo-Store-Payment-providers-Wix-e1552042467314.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2017/11/Demo-Store-Payment-providers-Wix-e1552042467314.png)
 
 This way you can create the payment method which the customer will select at the checkout page once added by the admin.
 
  Checkout extension for Stripe Payment method: Payment Option on the Thank You Page
 ---------------------
-_Note: Shopify's Additional Script has been deprecated and will be removed at any time._
+_Note: Wix's Additional Script has been deprecated and will be removed at any time._
 
 To address this, we have implemented a checkout extension for Stripe.  
 When a customer places an order and selects Stripe as their payment method. They will be redirected to the Thank You page.
@@ -155,9 +155,9 @@ A popup will appear on the Thank You page notifying the customer that "Your paym
 
 Once clicked, the customer will be redirected to the Stripe payment page where they can finalize their payment.
 
-To set the stripe New checkout method, the Admin needs to navigate to the Shopify Backend >> Setting >> Checkout >> Click on the customize button from the configuration.
+To set the stripe New checkout method, the Admin needs to navigate to the Wix Backend >> Setting >> Checkout >> Click on the customize button from the configuration.
 
-[![shopify setting for stripe](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/01/stripe1-1200x943.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/01/stripe1-1200x943.webp)
+[![wix setting for stripe](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/01/stripe1-1200x943.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/01/stripe1-1200x943.webp)
 
 [![customize checkout ](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/01/stripe2-1200x943.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/01/stripe2-1200x943.webp)
 
@@ -365,5 +365,5 @@ Admin end > Payment > Seller Payments:
  
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

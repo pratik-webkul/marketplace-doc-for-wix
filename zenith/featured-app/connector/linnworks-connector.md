@@ -7,7 +7,7 @@ author: Chirag Tyagi
 
 # User Guide for Linnworks Connector
 
-Connect **[Linnworks](https://www.linnworks.com/)**, an order management software, with **[Multivendor Marketplace App](/zenith/introduction/overview.html)** for **Shopify** using this connector add-on.
+Connect **[Linnworks](https://www.linnworks.com/)**, an order management software, with **[Multivendor Marketplace App](/zenith/introduction/overview.html)** for **Wix** using this connector add-on.
 
 **What is Linnworks?**  
 Linnworks is an eCommerce platform that helps online retailers automate key processes, reduce costs, and grow their business.
@@ -123,7 +123,7 @@ Next, choose how you want to charge tax on products:
 ------------------
 The sellers need to visit **Multivendor Seller Panel** > **Configuration** > **Linnworks Configuration**:
 
-Further, they need to download **Shopify Linnworks App**:
+Further, they need to download **Wix Linnworks App**:
 
 [![Linnworks-Details-Seller-•-Multivendor-MarketPlace-1200x597-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/lin5.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/lin5.webp)
 
@@ -202,11 +202,11 @@ Lastly, the imported products will be listing under product listing section. The
 Visit **Multivendor Seller Panel** > **Configuration** > **Connector Price Rule** > Set up **Price Rule**:
 
 **What is a Price Rule?  
-**This is the amount of the price difference between Shopify Marketplace products with respect to Linnworks store products.
+**This is the amount of the price difference between Wix Marketplace products with respect to Linnworks store products.
 
-**Example**: If you set the Price Rule= 10% (decrease) then a product of $100 at Linnworks will be listed for $90 at Shopify Marketplace.
+**Example**: If you set the Price Rule= 10% (decrease) then a product of $100 at Linnworks will be listed for $90 at Wix Marketplace.
 
-Similarly, a product of $100 at Shopify Marketplace will be listed for $110 at Linnworks.
+Similarly, a product of $100 at Wix Marketplace will be listed for $110 at Linnworks.
 
 So, you need to select the price rule to be incremented or decremented. Price change could be in percentage or a fixed amount & lastly, add the value.
 
@@ -216,5 +216,5 @@ If you are setting this up after syncing products then click on the checkbox so 
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

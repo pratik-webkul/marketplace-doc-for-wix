@@ -60,9 +60,9 @@ On the following page, you’ll find these options:
 
 You can get these keys from any mobile and web application development platform like **Firebase**.
 
-Have a look at how you can get Firebase ID and keys: [Click here.](https://webkul.com/blog/progressive-web-application-for-shopify/#how-to-get-your-firebase-id-and-keys)
+Have a look at how you can get Firebase ID and keys: [Click here.](https://webkul.com/blog/progressive-web-application-for-wix/#how-to-get-your-firebase-id-and-keys)
 
-[![screencapture-tarang-kumar-shopify-webkul-shopify-mp-admin-index-php-2020-03-17-14_26_44-1-](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/03/screencapture-tarang-kumar-shopify-webkul-shopify-mp-admin-index-php-2020-03-17-14_26_44-1--1200x856.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/03/screencapture-tarang-kumar-shopify-webkul-shopify-mp-admin-index-php-2020-03-17-14_26_44-1--1200x856.png)
+[![screencapture-tarang-kumar-wix-webkul-wix-mp-admin-index-php-2020-03-17-14_26_44-1-](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/03/screencapture-tarang-kumar-wix-webkul-wix-mp-admin-index-php-2020-03-17-14_26_44-1--1200x856.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/03/screencapture-tarang-kumar-wix-webkul-wix-mp-admin-index-php-2020-03-17-14_26_44-1--1200x856.png)
 
 After entering the following keys, the admin will get two more options to configure, i.e., **Manage Manifest** & **Push Notifications**.
 
@@ -129,5 +129,5 @@ PWA for Sellers: Multivendor Marketplace for Wix
 PWA for Sellers: Multivendor Marketplace for Wix
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

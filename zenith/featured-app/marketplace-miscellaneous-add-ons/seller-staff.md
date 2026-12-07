@@ -7,7 +7,7 @@ author: Chirag Tyagi
 
 # User Guide for Seller Staff
 
-**Shopify Multivendor Marketplace App | Seller Staff |**
+**Wix Multivendor Marketplace App | Seller Staff |**
 
 We are here with an another "Feature App" of  [Multivendor Marketplace](/zenith/introduction/) on your high demand called **"Seller Staff".**
 
@@ -170,5 +170,5 @@ This enhancement provides greater flexibility in managing staff access and helps
 
 Follow the below links to use the demo of Multivendor Marketplace app for Wix:
 
-[https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+[https://webkul.bookingcommerce.com/en/wixsupport](https://webkul.bookingcommerce.com/en/wixsupport)
 

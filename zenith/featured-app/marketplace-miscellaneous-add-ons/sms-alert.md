@@ -142,5 +142,5 @@ Configure the following details:
 *   Monthly payment to your SMS Gateway providers on the basis of their plan chosen by you will be separate. That is, it will be over and above the marketplace plan + SMS Alert feature app's monthly charges.
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

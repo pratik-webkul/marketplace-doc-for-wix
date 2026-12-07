@@ -288,4 +288,4 @@ This was all regarding the PayPal Payout Payment Method!
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)

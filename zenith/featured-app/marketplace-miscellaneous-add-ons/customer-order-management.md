@@ -7,7 +7,7 @@ author: Chirag Tyagi
 
 # User Guide for Customer Order Management
 
-You might be using the [Multi-vendor Marketplace app](/zenith/introduction/overview.html) on your Shopify store. Till now, your customers had no option to manage orders on their own once they purchase any seller's products. Keeping this in mind, we have integrated the [Customer Order Management App](https://webkul.com/blog/shopify-customer-order-management/) in the Multi-vendor Marketplace App.
+You might be using the [Multi-vendor Marketplace app](/zenith/introduction/overview.html) on your Wix store. Till now, your customers had no option to manage orders on their own once they purchase any seller's products. Keeping this in mind, we have integrated the [Customer Order Management App](https://webkul.com/blog/wix-customer-order-management/) in the Multi-vendor Marketplace App.
 
 Now, you can allow sellers to let their customer's manage orders. Sellers, on the other hand, update the order status from their respective seller panels.
 
@@ -32,7 +32,7 @@ To enable the Customer Order Management feature app, you need to visit the “Fe
 
 There, You can search for the Customer Order Management Feature App. Once you get this feature, you need to click on the “**Enable**” button to activate this feature in Multivendor app.
 
-You will be asked to [install](https://apps.shopify.com/customer-order-management-by-webkul) the Customer Order Management app to your Shopify store. Install the app to your Shopify store & reflect the features & functionalities on your marketplace.
+You will be asked to [install](https://apps.wix.com/customer-order-management-by-webkul) the Customer Order Management app to your Wix store. Install the app to your Wix store & reflect the features & functionalities on your marketplace.
 
 [![customer Order Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/com1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/com1.webp)
 
@@ -150,7 +150,7 @@ In this way, the customer can change the shipping address of any unfulfilled ite
 
  Order Lookup
 -----------------
-Customers who don’t have their account on your Shopify store can also manage their orders using Order Lookup functionality. It is the simplest way to manage orders.
+Customers who don’t have their account on your Wix store can also manage their orders using Order Lookup functionality. It is the simplest way to manage orders.
 
 Similarly, customers with disabled accounts can also perform various actions on any of their order within the app. Admin can create a menu named “Order Lookup” on the frontend.
 
@@ -199,7 +199,7 @@ Once all the required settings are configured, save the changes.
 
 ### Step 2: Customer Places an Order
 
-1. The customer places an order on the Shopify store.
+1. The customer places an order on the Wix store.
 2. Once the order is delivered, the customer can request a return if they wish to return the purchased product.
 
 ### Step 3: Customer Submits a Return Request
@@ -280,8 +280,8 @@ The Admin can review the adjusted refund amount before processing the refund.
 
 Once the Admin processes the refund:
 
-- The refund is updated in Shopify automatically.
-- The Admin does not need to process the same refund separately from the Shopify Admin Panel.
+- The refund is updated in Wix automatically.
+- The Admin does not need to process the same refund separately from the Wix Admin Panel.
 - The applicable return shipping label cost is deducted from the customer's refund amount.
 - The refunded amount is adjusted against the respective seller's earnings.
 
@@ -291,12 +291,12 @@ This completes the return and refund process.
 
 The complete workflow is as follows:
 
-**Admin Configuration → Customer Places Order → Customer Submits Return Request → Admin Approves Request → Admin Generates Return Shipping Label → Customer Ships Product → Seller Receives Product → Seller Marks as Received → Admin Processes Refund → Shopify Refund Update and Seller Earning Adjustment**
+**Admin Configuration → Customer Places Order → Customer Submits Return Request → Admin Approves Request → Admin Generates Return Shipping Label → Customer Ships Product → Seller Receives Product → Seller Marks as Received → Admin Processes Refund → Wix Refund Update and Seller Earning Adjustment**
 
 Demo
 ----
 
 Check the Multi-vendor Marketplace App Demo:-
 
-[https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+[https://webkul.bookingcommerce.com/en/wixsupport](https://webkul.bookingcommerce.com/en/wixsupport)
 

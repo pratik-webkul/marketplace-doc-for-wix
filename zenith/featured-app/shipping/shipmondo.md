@@ -17,9 +17,9 @@ Using this featured app, merchants can allow vendors to ship their goods via mul
 
 **Charges:** This feature will have an additional charge of **USD 11 per month** over & above your current multivendor marketplace plan.
 
-**Before You Install**: It is mandatory to have **[real-time carrier calculated shipping](https://help.shopify.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)** within your Shopify store.
+**Before You Install**: It is mandatory to have **[real-time carrier calculated shipping](https://help.wix.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)** within your Wix store.
 
-This is a requirement defined by Shopify for your store to retrieve shipping rates from third-party sources, such as this shipping app.
+This is a requirement defined by Wix for your store to retrieve shipping rates from third-party sources, such as this shipping app.
 
 This feature app is available only with the Multivendor **MAX** **Plan** ($100/month). Moreover, you need to enable the [**Shipping**](/zenith/featured-app/overview) add-on (free) from the ‘featured apps’ section of the app.
 
@@ -101,9 +101,9 @@ from where you can disable the following shipping method for that seller (as sho
 ---------------------------
 To use this feature add-on, the admin needs to make the **shipping** **address phone number mandatory** at the time of **checkout**.
 
-So, to do this, go to **Shopify Backend** > **Settings** > **Checkout** > Under **Form Options**, make **Shipping** **address phone number** as **Required**:
+So, to do this, go to **Wix Backend** > **Settings** > **Checkout** > Under **Form Options**, make **Shipping** **address phone number** as **Required**:
 
-[![133](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Shopify-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Shopify-1200x597.png)
+[![133](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Wix-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Wix-1200x597.png)
 
  Configuration: Seller End
 --------------------------
@@ -137,7 +137,7 @@ Further, click on the **Global Configuration** menu on the **Shipping Configur
 
 [![Shipping-Configuration-Seller-•-Multivendor-MarketPlace-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/globalconfigseller.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/globalconfigseller.webp)
 
- Shopify Store Frontend
+ Wix Store Frontend
 ---------------
 The customer will have an option to select the shipping method as per configured from the backend after entering the information:
 
@@ -164,5 +164,5 @@ Furthermore, this is how the shipping label will be downloaded in pdf form:
 [![pdk](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/09/pdk.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/09/pdk.png)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

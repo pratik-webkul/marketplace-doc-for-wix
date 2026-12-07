@@ -7,12 +7,12 @@ author: Chirag Tyagi
 
 # User Guide for Sponsored Product
 
-Now promote your seller products on your Shopify store using the **Sponsored Product feature app** in the [Multivendor Marketplace App](/zenith/introduction/)
+Now promote your seller products on your Wix store using the **Sponsored Product feature app** in the [Multivendor Marketplace App](/zenith/introduction/)
 
 Purpose
 -------
 
-This feature app allows the Admin to create plans for the Sellers so that they can promote their product on the Admin Shopify store.
+This feature app allows the Admin to create plans for the Sellers so that they can promote their product on the Admin Wix store.
 
 Now you as an admin can promote your seller products on the Home page, Search, Product, and Collection page.
 
@@ -95,11 +95,11 @@ On this page, the admin needs to Enable "ALLOW SELLER TO ENABLE SPONSORSHIP ON P
 
 Admin can also check the list of Sponsored Sellers, sponsored products, and sponsored orders.
 
-On the same page, the admin can select the payment methods to receive the sponsor amount from the seller i.e. Shopify checkout and PayPal.  
+On the same page, the admin can select the payment methods to receive the sponsor amount from the seller i.e. Wix checkout and PayPal.  
 
 [![Screenshot-3](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/esygrp1773039836412-1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/esygrp1773039836412-1.webp)
 
-Suppose the admin has selected both Shopify checkout and PayPal.
+Suppose the admin has selected both Wix checkout and PayPal.
 
 Now, Seller can select any of the payment methods while enabling sponsorship for the product from:
 
@@ -109,7 +109,7 @@ The seller panel >> product >> product listing >> click on three dots in front o
 
 Now, a form will be opened to select the page and payment method. In the payment method.
 
-The seller can select the Shopify checkout and use wallet amount which will be done through PayPal.
+The seller can select the Wix checkout and use wallet amount which will be done through PayPal.
 
 For example, the seller has selected the "use wallet amount"
 
@@ -243,9 +243,9 @@ For sellers to download their receipts/invoices, they can go to the "Sponsor Ord
 
  How to Configure frontend to show Sponsored Products
 ------------
-To Show the sponsored products you need to add the sections for that particular page from the Shopify backend.
+To Show the sponsored products you need to add the sections for that particular page from the Wix backend.
 
-So admin will need to go to Shopify Admin Panel >> Online Store >> Themes >> Current theme >> Click on the Customize button as shown in the below image.
+So admin will need to go to Wix Admin Panel >> Online Store >> Themes >> Current theme >> Click on the Customize button as shown in the below image.
 
 [![csu](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/csu-1200x491.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/csu-1200x491.png)
 
@@ -265,5 +265,5 @@ Once the admin adds the section it will show like this.
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

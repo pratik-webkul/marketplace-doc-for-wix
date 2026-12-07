@@ -12,7 +12,7 @@ In today’s e-commerce world, **print-on-demand products** are gaining signific
 
 The ability to create and sell custom-designed products helps vendors meet customer needs and stand out in the market.
 
-The [Webkul Multivendor Marketplace App](https://store.webkul.com/Shopify-Multi-Vendor-Marketplace.html)'s integration with **Print-On-Demand Products: Dynamic Mockups** makes selling personalized products more efficient and seamless than ever.
+The [Webkul Multivendor Marketplace App](https://store.webkul.com/Wix-Multi-Vendor-Marketplace.html)'s integration with **Print-On-Demand Products: Dynamic Mockups** makes selling personalized products more efficient and seamless than ever.
 
 [Dynamic mockups](https://dynamicmockups.com/) allow sellers to add custom designs to products like T-shirts, mugs, or phone cases. These mockups give a realistic preview of how the product will look with the seller’s design.
 
@@ -124,8 +124,8 @@ The product will appear in the store, allowing customers to view and purchase it
 
 [![Print-On-Demand Products:](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdi527tRx-58Kxzyv-B6HzdjEyUAtzlE8JKTZYGlwb5gvwb7S8ajdUCOYdDV233QgmtkqQKHI1VE_sSuvXLQ7SEHYMZnuuU0dMA5HvlpL31IiKkO9j5wa05P9ekBckLFdq2dFUMjQ?key=FAR3e2gzSix_B3TCfXrjQg)](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdi527tRx-58Kxzyv-B6HzdjEyUAtzlE8JKTZYGlwb5gvwb7S8ajdUCOYdDV233QgmtkqQKHI1VE_sSuvXLQ7SEHYMZnuuU0dMA5HvlpL31IiKkO9j5wa05P9ekBckLFdq2dFUMjQ?key=FAR3e2gzSix_B3TCfXrjQg)
 
-This was all about the **Print-On-Demand Products: Dynamic Mockups** featured App for the **Multivendor Marketplace** for **Shopify**.
+This was all about the **Print-On-Demand Products: Dynamic Mockups** featured App for the **Multivendor Marketplace** for **Wix**.
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

@@ -7,19 +7,19 @@ author: Chirag Tyagi
 
 # User Guide for Squareup Connector
 
-Square up is now integrated with the [Multi-vendor Marketplace](/zenith/introduction/overview.html) app for Wix. This integration will help your sellers to connect their Square POS to the admin's Shopify store.
+Square up is now integrated with the [Multi-vendor Marketplace](/zenith/introduction/overview.html) app for Wix. This integration will help your sellers to connect their Square POS to the admin's Wix store.
 
 Thus, the marketplace sellers can manage products, inventory, pricing at a single location.
 
 > [**Squareup**](https://squareup.com/us/en) is mainly a Free mobile POS app developed for Android applications. It offers the simplest way to accept credit card payment from customers.
 > 
-> Thus, the _sellers who are selling products using Square POS can connect their stores to the admin's Shopify store_.
+> Thus, the _sellers who are selling products using Square POS can connect their stores to the admin's Wix store_.
 
 With the Squareup connector, sellers selling on Square **POS** can auto-sync their products with the admin's marketplace.
 
 Also, the sellers can import their products from Square POS to the admin's marketplace.
 
-Accordingly, inventory will be managed at both the ends once an order is created/updated for the seller’s product at Square POS or at Shopify.
+Accordingly, inventory will be managed at both the ends once an order is created/updated for the seller’s product at Square POS or at Wix.
 
 You can enable the **Squareup connector** from the “**Feature App**” section of the app. Then, approve the additional charge of $25 USD/month over and above your current Multi-vendor app plan.
 
@@ -27,8 +27,8 @@ Let's explore the connector in detail.
 
  Features
 ---------------------
-*   Sellers can connect their Square POS to the admin's Shopify store.
-*   **Auto-Sync** Option:- To sync all the newly added products of the seller's Squareup store will be auto-synced with the admin's Shopify store.
+*   Sellers can connect their Square POS to the admin's Wix store.
+*   **Auto-Sync** Option:- To sync all the newly added products of the seller's Squareup store will be auto-synced with the admin's Wix store.
 *   Option to re-sync the products from the product listing section.
 *   Allow sellers to **create price rules**:- Based on the product price rules created by the seller, the product price of Square up POS will be calculated at the merchant’s store.
 *   Marketplace sellers can import their Square POS products to the admin's store.
@@ -60,7 +60,7 @@ Visiting this section, you will get the options to enter the details of the app 
 
 [![square up configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/sqaureupfour.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/sqaureupfour.webp)
 
-Now, in order to let the sellers connect their Squareup stores to your Shopify store, you need to _**Create an App**_ on Squareup.
+Now, in order to let the sellers connect their Squareup stores to your Wix store, you need to _**Create an App**_ on Squareup.
 
 From the app, you will get the credentials that are required to configure the app settings & make things work for the sellers.
 
@@ -168,7 +168,7 @@ Get the **Webhook Signature Key** from here.
 
 [![signature key](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/Square-Developer-Portal-11-1200x627.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/Square-Developer-Portal-11-1200x627.png)
 
-With these details, you can configure the Squareup settings in the app and allow sellers to connect their Squareup shop with the admin's Shopify store.
+With these details, you can configure the Squareup settings in the app and allow sellers to connect their Squareup shop with the admin's Wix store.
 
 Details Saved Successfully:-
 
@@ -184,7 +184,7 @@ As soon as the admin enables the Squareup feature, a new sub-menu gets added to 
 
 Visting the **Squareup Configuration** menu, firstly, the seller needs to install the Squareup App (that is already developed at the time of integration of Squareup with the Multi-vendor Marketplace app).
 
-Seller will click the **Download Shopify-Squareup App**. This will redirect the seller to the [login page of the Squareup](https://squareup.com/login).
+Seller will click the **Download Wix-Squareup App**. This will redirect the seller to the [login page of the Squareup](https://squareup.com/login).
 
 [![download app](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/squareseven.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/squareseven.webp)
 
@@ -205,9 +205,9 @@ Coming back to the seller panel, the seller will configure the settings such as 
 Auto-sync New Products
 ----------------------
 
-The sellers can enable this option to auto-sync the newly added products to the admin's Shopify store.
+The sellers can enable this option to auto-sync the newly added products to the admin's Wix store.
 
-Moreover, the seller will click the **import products** button to import previously added Squareup store products to the admin's Shopify store.
+Moreover, the seller will click the **import products** button to import previously added Squareup store products to the admin's Wix store.
 
 [![configuration details](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/squareeight.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/squareeight.webp)
 
@@ -233,7 +233,7 @@ This way, sellers can map collection.
 
  Import Products
 -----------------------
-After all these settings, the seller will proceed to import products from his/her Squareup store to the admin's Shopify store.
+After all these settings, the seller will proceed to import products from his/her Squareup store to the admin's Wix store.
 
 Clicking the **Import Product** button, the seller will enter the **comma-separated product IDs** (that the seller wants to import).
 
@@ -241,7 +241,7 @@ _**Please note: You can only import**_ **"simple"** _**and "**_**variable**" _**
 
 [![import](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/squaretwlv.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/squaretwlv.webp)
 
-This way, the seller can import Squareup products to the admin's Shopify store.
+This way, the seller can import Squareup products to the admin's Wix store.
 
 Sync with Seller's Store
 ------------------------
@@ -300,4 +300,4 @@ Demo Details
 
 Follow the below link to use the demo of Multi-vendor Marketplace app:
 
-[https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+[https://webkul.bookingcommerce.com/en/wixsupport](https://webkul.bookingcommerce.com/en/wixsupport)

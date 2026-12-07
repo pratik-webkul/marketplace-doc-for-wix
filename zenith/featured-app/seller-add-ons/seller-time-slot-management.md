@@ -56,7 +56,7 @@ Copy the below-given code and paste it to **product-template.liquid** template
 ```liquid
     <span id="wk_cart_error_{{vendor | replace: ' ', '_'}}"  style="display:none" >Store Closed, Try after some time</span>
 ```
-If you are having trouble while updating the codes, let us know by emailing at **shopify@webkul.com** or creating a ticket for the same at [**Webkul UV Desk**](https://webkul.uvdesk.com/en/customer/create-ticket/). We’ll do it for you!
+If you are having trouble while updating the codes, let us know by emailing at **wix@webkul.com** or creating a ticket for the same at [**Webkul UV Desk**](https://webkul.uvdesk.com/en/customer/create-ticket/). We’ll do it for you!
 
 For this, visit **Multivendor Admin Panel** \> **Configuration** > **Time Slot Configuration**.
 
@@ -117,5 +117,5 @@ Product Description Page
 **Note**: Checkout is not disabled for digital products. Moreover, if a cart includes products from 2 different vendors (one online & one offline), the checkout will be disabled with the message saying the particular store is closed.
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

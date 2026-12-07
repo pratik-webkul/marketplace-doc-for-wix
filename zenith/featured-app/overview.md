@@ -37,7 +37,7 @@ the sellers will configure the shipping methods on the basis of the price and we
 
 This feature also allows sellers to add shipping range for products, add countries, enable/disable states as well as shipping methods from their end.
 
-If you want to get access to this shipping feature, you need to choose the Shopify store plan which supports “**Real-Time Carrier-Calculated Shipping”.**
+If you want to get access to this shipping feature, you need to choose the Wix store plan which supports “**Real-Time Carrier-Calculated Shipping”.**
 
 **Important Note**:- This Shipping feature is available in the Max Plan ($100 USD) of the Multivendor App.
 
@@ -60,7 +60,7 @@ Also, You can allow your sellers to generate Shipping Labels automatically for t
 
 This feature app costs $10 USD per month over and above your current Multivendor plan.
 
-**Important Note:-** To make the feature app work, the admin needs to choose the Shopify Store Plan which supports **“Real-Time Carrier Calculated Shipping”.**
+**Important Note:-** To make the feature app work, the admin needs to choose the Wix Store Plan which supports **“Real-Time Carrier Calculated Shipping”.**
 
 Refer to the [**USER MANUAL**](https://marketplace-doc.webkul.com/zenith/Featured-App/Shipping/USPS%20SHIPPING.html) to know more about this feature app.   -->
 
@@ -73,9 +73,9 @@ The [Multi-vendor Marketplace](/zenith/introduction/) comes up with another shi
 
 The admin can allow sellers to manage the order fulfillment via PostNL and automatically generate shipping labels for the orders.
 
-**Note:-** To make the Post NL feature app work, it is mandatory to have **“Real-Time Carrier-Calculated Shipping”** enabled on your Shopify store.
+**Note:-** To make the Post NL feature app work, it is mandatory to have **“Real-Time Carrier-Calculated Shipping”** enabled on your Wix store.
 
-Kindly contact Shopify support if you face any concerns in enabling the **"Real-Time Carrier - Calculated Shipping".**
+Kindly contact Wix support if you face any concerns in enabling the **"Real-Time Carrier - Calculated Shipping".**
 
 This feature has an additional monthly charge of USD 11 over and above your current multivendor plan.
 
@@ -94,9 +94,9 @@ The admin can allow sellers to manage the order fulfillment via J&T Express and 
 
 **Moreover, you need to enable the [Shipping](/zenith/featured-app/shipping/marketplace-shipping) Add-on for FREE from the ‘Feature Apps’ section of the app.**
 
-Along with this, it is mandatory to enable "Real-Time-Carrier-Calculated Shipping" on your Shopify store.
+Along with this, it is mandatory to enable "Real-Time-Carrier-Calculated Shipping" on your Wix store.
 
-Kindly contact Shopify support if you face any concerns in enabling the **"Real-Time Carrier - Calculated Shipping".**
+Kindly contact Wix support if you face any concerns in enabling the **"Real-Time Carrier - Calculated Shipping".**
 
 **This feature has an additional monthly charge of USD 11 over and above your current multivendor plan.**
 
@@ -132,9 +132,9 @@ Using this featured app, merchants can allow vendors to ship their goods via mul
 
 **Charges:** This feature will have an additional charge of **USD 11 per month** over & above your current multivendor marketplace plan.
 
-**Before You Install**: It is mandatory to have **[real-time carrier calculated shipping](https://help.shopify.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)** within your Shopify store.
+**Before You Install**: It is mandatory to have **[real-time carrier calculated shipping](https://help.wix.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)** within your Wix store.
 
-This is a requirement defined by Shopify for your store to retrieve shipping rates from third-party sources, such as this shipping app.
+This is a requirement defined by Wix for your store to retrieve shipping rates from third-party sources, such as this shipping app.
 
 This feature app is available only with the Multivendor Max Plan ($100/month). Moreover, you need to enable the [**Shipping**](/zenith/featured-app/shipping/marketplace-shipping) add-on (free) from the ‘featured apps’ section of the app.
 
@@ -156,7 +156,7 @@ This feature app costs you a minimal amount of **$11 per month** over and above 
 *   The Sendle shipping feature app is available only with the Multivendor Max Plan ($100/month).
 *   You need to enable the **[Shipping](https://marketplace-doc.webkul.com/zenith/Featured-App/Shipping/Marketplace%20Shipping.html)** Add-on for FREE from the ‘Feature Apps’ section of the app.
 
-Moreover, access to Shipping requires your Shopify store to be on the plan that supports [Real-Time Carrier-Calculated Shipping.](https://help.shopify.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)
+Moreover, access to Shipping requires your Wix store to be on the plan that supports [Real-Time Carrier-Calculated Shipping.](https://help.wix.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)
 
 [Refer to the User Guide to know more about this feature.](/zenith/featured-app/shipping/sendle-shipping)
 
@@ -177,7 +177,7 @@ NOTE:- This Swiss Post shipping feature app is available only with the Multiven
 
 Moreover, you need to enable the **[Shipping](/zenith/featured-app/shipping/marketplace-shipping)** Add-on for FREE from the ‘Feature Apps’ section of the app.
 
-Also, Access to Shipping requires your Shopify store to be on the plan that supports [**Real-Time Carrier-Calculated Shipping**.](https://help.shopify.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)
+Also, Access to Shipping requires your Wix store to be on the plan that supports [**Real-Time Carrier-Calculated Shipping**.](https://help.wix.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)
 
 The Swiss post Shipping feature is compatible with the **[Partial Fulfillment](/zenith/order/partial-fulfillment)** feature.
 
@@ -271,7 +271,7 @@ Wix Multivendor Marketplace's “Canada Post Shipping” feature app is here.
 
 It helps Canadian sellers to ship their products worldwide. Sellers can also generate “Shipping Labels” from their accounts on the Multivendor app.
 
-_Important Note_:- To make this Canada Post feature work, it is mandatory to choose the Shopify store plan which supports the **“Real-Time Carrier-Calculated Shipping”.**
+_Important Note_:- To make this Canada Post feature work, it is mandatory to choose the Wix store plan which supports the **“Real-Time Carrier-Calculated Shipping”.**
 
 This feature has an additional monthly charge of USD 11 over and above your current multivendor plan.
 
@@ -323,7 +323,7 @@ can also **Generate Shipping Labels** from the app.
 
 This feature will have an additional charge of USD 11 per month over and above your current multivendor plan.
 
-Note:- To make Australia Post shipping feature work, you need to choose the Shopify store plan that supports the **“Real-Time Carrier-Calculated Shipping”.**  
+Note:- To make Australia Post shipping feature work, you need to choose the Wix store plan that supports the **“Real-Time Carrier-Calculated Shipping”.**  
 
 [Refer to the **User Guide** to know more about this feature.](/zenith/featured-app/shipping/australia-post-shipping)
 
@@ -344,7 +344,7 @@ In addition to it, you can allow sellers to generate shipping labels of fulfille
 
 This feature of the Multivendor app will charge you an additional amount of $11 USD per month over and above your current Multivendor plan.
 
-> To make UPS shipping feature work, you need to choose the Shopify store plan which supports the **“Real-Time Carrier-Calculated Shipping”.**
+> To make UPS shipping feature work, you need to choose the Wix store plan which supports the **“Real-Time Carrier-Calculated Shipping”.**
 
 **Important Note**:- “UPS Feature is available only in the Multivendor Max Plan ($100/month)** Plan **+** You need to enable the “[Shipping” Feature App](/zenith/featured-app/shipping/marketplace-shipping) which is **FREE** of cost.”  
 
@@ -363,7 +363,7 @@ Using this featured app, the merchants can enable shipment through **FedEx**. M
 
 **CHARGES:** This feature will have an additional charge of **USD 11 per month** over & above your current MVM plan.
 
-**NOTE:** Above all, access to Shipping requires your Shopify store to be on the plan that supports **Real-Time Carrier-Calculated Shipping**.
+**NOTE:** Above all, access to Shipping requires your Wix store to be on the plan that supports **Real-Time Carrier-Calculated Shipping**.
 
 Currently, the FedEx Shipping feature app will only work for the **US Merchants**.  
 [Refer to the **User Guide** to know more about this feature.](/zenith/featured-app/shipping/fedex-shipping).
@@ -383,7 +383,7 @@ Using this featured app, the merchants can enable shipment through Vamaship. Mor
 
 **CHARGES:** This feature will have an additional charge of **USD 11 per month** over & above your current MVM plan.
 
-**NOTE:** Above all, access to Shipping requires your Shopify store to be on the plan that supports **Real-Time Carrier-Calculated Shipping**.  
+**NOTE:** Above all, access to Shipping requires your Wix store to be on the plan that supports **Real-Time Carrier-Calculated Shipping**.  
 
 [Refer to the **User Guide** to know more about this feature.](/zenith/featured-app/shipping/vamaship).
 
@@ -404,7 +404,7 @@ This feature of the Multivendor app will charge you a minimal amount of $11 per 
 
 *   “Blue Dart Feature is available only in the Multivendor Max Plan ($100/month)** Plan **+** You need to enable the “Shipping” Feature App which is **FREE** of cost.”
 *   Please make sure that it is necessary for admin to have an account on Blue Dart. These Blue Dart account details will help the admin to configure settings in the app.
-*   Please Note:- To make this feature work, you need to choose the Shopify store plan which supports the **“Real-Time Carrier-Calculated Shipping”.**
+*   Please Note:- To make this feature work, you need to choose the Wix store plan which supports the **“Real-Time Carrier-Calculated Shipping”.**
 *   Make the **Contact Number, a mandatory field for the customers** for checkout.
 
 [Refer to the **User Guide** to know more about this feature.](/zenith/featured-app/shipping/bluedart)
@@ -454,9 +454,9 @@ Also, automatically generate shipping labels for the orders.
 
 This feature app will charge you a minimal amount of **$11 per month** over and above your current Multivendor plan.
 
-Along with this, it is mandatory to enable "Real-Time-Carrier-Calculated Shipping" on your Shopify store.
+Along with this, it is mandatory to enable "Real-Time-Carrier-Calculated Shipping" on your Wix store.
 
-Kindly contact Shopify support if you face any concerns in enabling the **"Real-Time Carrier - Calculated Shipping".**
+Kindly contact Wix support if you face any concerns in enabling the **"Real-Time Carrier - Calculated Shipping".**
 
 Refer to the [**user guide**](/zenith/featured-app/shipping/swisspost-shipping) for more information on the Swiss Post feature application
 
@@ -523,7 +523,7 @@ Seller Membership
 
 [Wix Multivendor Marketplace](/zenith/introduction/) Seller Membership feature.
 
-It enables the store owner to create plans and seller needs to subscribe the plan if he/she wants to publish his/her products in the shopify store of the admin.
+It enables the store owner to create plans and seller needs to subscribe the plan if he/she wants to publish his/her products in the wix store of the admin.
 
 Admin will charge this membership fee from his seller within this feature app.
 
@@ -557,7 +557,7 @@ Multivendor Marketplace App for Wix is here with another feature app called **P
 
 Using this [featured app](/zenith/featured-app/seller-add-ons/pwa), the admin can send different kinds of push notifications to his sellers. The notifications can be **automatic** as well as **manual**.
 
-**NOTE:** PWA Feature App is only available for stores with [Custom Seller Domain](https://webkul.com/blog/customize-seller-login-url-multi-vendor-marketplace-for-shopify/) (with SSL).
+**NOTE:** PWA Feature App is only available for stores with [Custom Seller Domain](https://webkul.com/blog/customize-seller-login-url-multi-vendor-marketplace-for-wix/) (with SSL).
 
 Seller and customer badge
 -------------------------
@@ -700,7 +700,7 @@ Product Feed
 
 [![product feed](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/productfeed.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/productfeed.webp)
 
-With the help of [Wix Multivendor Marketplace](/zenith/introduction/) Product Feed app, merchant can add products from different ecommerce platform into Shopify store.
+With the help of [Wix Multivendor Marketplace](/zenith/introduction/) Product Feed app, merchant can add products from different ecommerce platform into Wix store.
 
 Admin can enable this feature with an additional charge of USD 11 per month over and above your selected Multivendor plan.  
 [To know more about this feature app, refer its **USER GUIDE**](/zenith/featured-app/marketplace-product-add-ons/product-feed)
@@ -789,7 +789,7 @@ Product Auction for Sellers
 
 [![Feature_Apps_Admin_png_360×599_-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/auction.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/auction.webp)
 
-You might have used the [**Product Auction**](https://webkul.com/blog/shopify-product-auction/) app on your Shopify Store earlier but this time you will have this featured app available for your marketplace.
+You might have used the [**Product Auction**](https://webkul.com/blog/wix-product-auction/) app on your Wix Store earlier but this time you will have this featured app available for your marketplace.
 
 Using Multivendor Marketplace **[Product Auction for Seller](/zenith/featured-app/marketplace-product-add-ons/product-auction-for-seller)** feature app, You as an admin can enable your sellers to add auction on products, and thus, customers will bid on the product of their choice.
 
@@ -800,7 +800,7 @@ SPONSORED PRODUCT
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/sponseredproduct.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/sponseredproduct.webp)
 
-This feature app allows Admin to create plans for the Sellers so that they can promote their product on the Admin Shopify store.
+This feature app allows Admin to create plans for the Sellers so that they can promote their product on the Admin Wix store.
 
 Now you as an admin can promote your seller products on the Home page, Search, Product, and collection page.
 
@@ -826,9 +826,9 @@ CROWDFUNDING
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/crowdfunding.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/crowdfunding.webp)
 
-The [Multivendor Marketplace App](/zenith/introduction/) is now integrated with the [Crowd Funding App](https://apps.shopify.com/crowd-funding) for Wix. Allow sellers to add crowdfunding projects/campaigns and raise funds for the cause.
+The [Multivendor Marketplace App](/zenith/introduction/) is now integrated with the [Crowd Funding App](https://apps.wix.com/crowd-funding) for Wix. Allow sellers to add crowdfunding projects/campaigns and raise funds for the cause.
 
-To use this feature, you need to install the **[Crowdfunding App](https://webkul.com/blog/shopify-crowd-funding-app/)** on your Shopify store from the [official Shopify app store](https://apps.shopify.com/crowd-funding).
+To use this feature, you need to install the **[Crowdfunding App](https://webkul.com/blog/wix-crowd-funding-app/)** on your Wix store from the [official Wix app store](https://apps.wix.com/crowd-funding).
 
 The app will cost you **$15/month**.
 
@@ -839,7 +839,7 @@ PREORDER INTEGRATION
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/preorder.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/preorder.webp)
 
-[PreOrder](https://webkul.com/blog/preorder-strategy-2020-rev-up-your-shopify-store-sales/) is a great approach to determine the product in high demand. You can allow pre-order on your marketplace products and earn even before the product release.
+[PreOrder](https://webkul.com/blog/preorder-strategy-2020-rev-up-your-wix-store-sales/) is a great approach to determine the product in high demand. You can allow pre-order on your marketplace products and earn even before the product release.
 
 The [Multi-vendor Marketplace app](/zenith/introduction/) for Wix is now integrated with the Pre-order Controller App.
 
@@ -854,7 +854,7 @@ Delivery slot Management
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/dsm.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/dsm.webp)
 
-Now, the [Delivery Slot Management app](https://webkul.com/blog/delivery-slot-management-for-shopify/) is integrated with the very popular **[Multi-vendor Marketplace app](/zenith/introduction/)** for Wix.
+Now, the [Delivery Slot Management app](https://webkul.com/blog/delivery-slot-management-for-wix/) is integrated with the very popular **[Multi-vendor Marketplace app](/zenith/introduction/)** for Wix.
 
 The app allows the merchants to add delivery method to the app, create slots for the customers for on-time deliveries and fixed-day deliveries.
 
@@ -867,7 +867,7 @@ PACK PRODUCT INTEGRATION
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/packproduct.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/packproduct.webp)
 
-The [Pack & Combo Product app](https://webkul.com/blog/shopify-pack-product-app/) is now integrated with the [Multi-vendor Marketplace App](/zenith/introduction/) for Wix.
+The [Pack & Combo Product app](https://webkul.com/blog/wix-pack-product-app/) is now integrated with the [Multi-vendor Marketplace App](/zenith/introduction/) for Wix.
 
 Enabling this feature, you can allow sellers to create pack and combo products from their seller panel. You as an admin can also add pack & combo products from your admin panel in the app.
 
@@ -889,7 +889,7 @@ E-SIGNATURE
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/esign.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/esign.webp)
 
-Using our E-Signature Feature app in the [Multivendor Marketplace App for Wix, admins,](https://apps.shopify.com/multi-vendor-marketplace) and sellers can effortlessly create E-Signature documents.
+Using our E-Signature Feature app in the [Multivendor Marketplace App for Wix, admins,](https://www.wix.com/app-market/multi-vendor-marketplace) and sellers can effortlessly create E-Signature documents.
 
 These documents can be connected to seller products, allowing customers to sign them before adding items to their cart, streamlining the shopping experience.
 
@@ -910,14 +910,14 @@ A minimum (floor) price is set, and/or a suggested price may be indicated as gui
 --------------------
 Here is the list of all the connector add-ons available for the marketplace:-
 
-**Seller Shopify Store Connector**
+**Seller Wix Store Connector**
 ----------------------------------
 
-[![Screenshot-2020-06-10T165956.831](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/shopifyconnector.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/shopifyconnector.webp)
+[![Screenshot-2020-06-10T165956.831](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/wixconnector.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/wixconnector.webp)
 
-If your sellers also have Shopify stores and they want to add products from their respective stores to your Shopify store
+If your sellers also have Wix stores and they want to add products from their respective stores to your Wix store
 
-then this can be effortlessly achieved using the **Seller Shopify Store Connector** featured app of the [Multi-vendor Marketplace app](/zenith/introduction/).
+then this can be effortlessly achieved using the **Seller Wix Store Connector** featured app of the [Multi-vendor Marketplace app](/zenith/introduction/).
 
 You can get this feature app at a monthly subscription of $ 40 (USD) over & above your current multivendor app plan.
 
@@ -930,7 +930,7 @@ Woocommerce Connector
 
 Here is another feature app in the [Multivendor App](/zenith/introduction/) named **WooCommerce Connector** using which
 
-You as a Store Owner can allow your Sellers to sync their WooCommerce Store’s products with your Shopify Store.
+You as a Store Owner can allow your Sellers to sync their WooCommerce Store’s products with your Wix Store.
 
 If your sellers have their online store on WooCommerce then they can use this app to sync their products.
 
@@ -945,7 +945,7 @@ Bigcommerce Connector
 
 Here is another feature app in the [Multivendor App](/zenith/introduction/) named **BigCommerce Connector** using which
 
-You as a Store Owner can allow your Sellers to sync their Bigcommerce Store’s products with your Shopify Store.
+You as a Store Owner can allow your Sellers to sync their Bigcommerce Store’s products with your Wix Store.
 
 If your sellers have their online store on BigCommerce then they can use this app to sync their products.
 
@@ -959,7 +959,7 @@ NAVISION CONNECTOR
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/10/sfdfsdfsdaf.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/10/sfdfsdfsdaf.webp)
 
   
-Now you can manage every activity on Microsoft's Dynamic NAV related to collections, products, orders and customers in your Shopify store.
+Now you can manage every activity on Microsoft's Dynamic NAV related to collections, products, orders and customers in your Wix store.
 
 To get this feature app, admin needs to approve the charge of $20 USD over and above your current Multivendor plan.  
 
@@ -968,7 +968,7 @@ Amazon Connector
 
 [![screenshot_1690815428463](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/amazonconnector.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/amazonconnector.webp)
 
-Seller can import Amazon store products into the Shopify store and manage inventory, sync collection etc.
+Seller can import Amazon store products into the Wix store and manage inventory, sync collection etc.
 
 [You can go through the **User Guide** of this Feature App for app understanding.](/zenith/featured-app/connector/amazon-connector)
 
@@ -979,24 +979,24 @@ SOOPOS CONNECTOR
 
 The Multi-vendor Marketplace app has come up with yet another connector add-on i.e. SooPOS Connector.
 
-SooPOS \[Shopify+POS\] is a perfect Shopify POS inventory order management solution for online stores. Learn
+SooPOS \[Wix+POS\] is a perfect Wix POS inventory order management solution for online stores. Learn
 
-SooPOS connector helps to get the seller’s products synced with the merchant’s store if the seller’s shop name will match the “vendor” field of the “Add Product” section of Shopify.
+SooPOS connector helps to get the seller’s products synced with the merchant’s store if the seller’s shop name will match the “vendor” field of the “Add Product” section of Wix.
 
-Moreover, if the merchant will edit those SooPOS products from Shopify end then, the changes will get updated automatically in the multivendor app.
+Moreover, if the merchant will edit those SooPOS products from Wix end then, the changes will get updated automatically in the multivendor app.
 
 [You can go through the **User Guide** of this Feature App for app understanding.](/zenith/featured-app/connector/soopos-connector) 
 
-SHOPIFY EBAY CONNECTOR
+WIX EBAY CONNECTOR
 ----------------------
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/ebayconnector.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/ebayconnector.webp)
 
-The Shopify eBay Connector allows sellers to integrate their eBay products into your marketplace, simplifying inventory management across both platforms.
+The Wix eBay Connector allows sellers to integrate their eBay products into your marketplace, simplifying inventory management across both platforms.
 
 You’re likely familiar with [eBay](https://www.ebay.com/), a prominent global e-commerce platform where individuals and businesses trade a wide range of goods and services.
 
-If your sellers already have stores on eBay and wish to integrate their eBay products into your marketplace, the **Shopify eBay Connector** feature app is the solution.
+If your sellers already have stores on eBay and wish to integrate their eBay products into your marketplace, the **Wix eBay Connector** feature app is the solution.
 
 Admin can activate this feature by approving an additional charge of up to $200 per month depending on their seller count.
 
@@ -1013,32 +1013,32 @@ If you have a restaurant marketplace and use DYTEL POS, you can streamline opera
 
 [You can go through the **User Guide** of this Feature App for app understanding.](/zenith/featured-app/connector/dytel-pos-connector) 
 
-Shopify Magento Connector
+Wix Magento Connector
 -------------------------
 
 [![Magento connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/magentoconnector.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/magentoconnector.webp)
 
-We have now introduced the most awaited feature app i.e. Shopify-Magento Connector using which you as a store owner
+We have now introduced the most awaited feature app i.e. Wix-Magento Connector using which you as a store owner
 
-can allow your sellers to connect their Magento stores with admin’s Shopify store. Sellers can **auto-sync** their Magento store’s products with Shopify or
+can allow your sellers to connect their Magento stores with admin’s Wix store. Sellers can **auto-sync** their Magento store’s products with Wix or
 
  **import the products** from Magento via SKU’s CSV file.
 
 To get this feature app, admin needs to approve the charge of $25 USD over and above your current Multivendor plan.  
 [You can go through the **User Guide** of this Feature App for app understanding.](/zenith/featured-app/connector/shopify-magento-connector).
 
-Shopify Prestashop Connector
+Wix Prestashop Connector
 ----------------------------
 
 [![PrestaShop connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/prestaconnector.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/prestaconnector.webp)
 
-If the sellers registered on admin’s marketplace have their stores on Prestashop and they want to connect their stores with admin’s Shopify store then,
+If the sellers registered on admin’s marketplace have their stores on Prestashop and they want to connect their stores with admin’s Wix store then,
 
 this can be achieved using **PrestaShop Connector** Feature App.
 
 [You can go through the **User Guide** of this Feature App for app understanding.](/zenith/featured-app/connector/shopify-prestashop-connector).
 
-Shopify Etsy Connector
+Wix Etsy Connector
 ----------------------
 
 [![Etsy connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/etsyconnector.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/etsyconnector.webp)
@@ -1054,7 +1054,7 @@ Squareup Connector
 
 [![Screenshot-55](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/squareup.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/squareup.webp)
 
-[**Square up**](/zenith/featured-app/connector/squareup-connector) is now integrated with the Multi-vendor Marketplace app for Wix. This integration will help your sellers to connect their Square POS to the admin’s Shopify store.
+[**Square up**](/zenith/featured-app/connector/squareup-connector) is now integrated with the Multi-vendor Marketplace app for Wix. This integration will help your sellers to connect their Square POS to the admin’s Wix store.
 
 Thus, the marketplace sellers can manage products, inventory, pricing at a single location.
 
@@ -1065,7 +1065,7 @@ Squarespace connector
 
 **[Square space](https://www.squarespace.com/ecommerce-website)** is now integrated with the Multi-vendor Marketplace app for Wix.
 
-This integration will help your sellers to connect their Squarespace store to the admin’s Shopify store.
+This integration will help your sellers to connect their Squarespace store to the admin’s Wix store.
 
 The sellers will be able to sync their products with the marketplace panel and have the orders created in their Squarespace store.
 
@@ -1114,7 +1114,7 @@ Through PayPal Adaptive, once the customer pays amount for the order via PayPal 
 
 And seller account as per the share is configured on the basis of commission.
 
-[User Guide](https://webkul.com/blog/shopify-multivendor-marketplace-app-paypal-adaptive/) 
+[User Guide](https://webkul.com/blog/wix-multivendor-marketplace-app-paypal-adaptive/) 
 
 PAYPAL MARKETPLACE
 ------------------
@@ -1172,7 +1172,7 @@ Sellers will add Nexus address on their end on the basis of which sales tax calc
 
 Admin can activate this feature by approving an additional charge of $10 per month
 
-[User Guide](https://webkul.com/blog/shopify-multivendor-marketplace-taxjar/) 
+[User Guide](https://webkul.com/blog/wix-multivendor-marketplace-taxjar/) 
 
 <!-- HYPERLOCAL MARKETPLACE
 ----------------------
@@ -1324,7 +1324,7 @@ Multi Location Inventory
 
 With this featured app, both merchants and sellers can track inventory on multiple locations and manage orders accordingly.
 
-The merchant first needs to “Enable Inventory at Locations” and add various locations from the Shopify store backend.
+The merchant first needs to “Enable Inventory at Locations” and add various locations from the Wix store backend.
 
 There is no need to pay an additional charge to install this featured app as it is just Free of Cost.
 
@@ -1351,11 +1351,11 @@ Customer Order Management
 
 [![customer order management](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/Feature-Apps-Admin-12.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/Feature-Apps-Admin-12.png)
 
-You might be using the [Multi-vendor Marketplace app](/zenith/introduction/) on your Shopify store.
+You might be using the [Multi-vendor Marketplace app](/zenith/introduction/) on your Wix store.
 
 Till now, your customers had no option to manage orders on their own once they purchase any seller’s products.
 
-Keeping this in mind, we have integrated the [Customer Order Management App](https://webkul.com/blog/shopify-customer-order-management/) in the Multi-vendor Marketplace App.
+Keeping this in mind, we have integrated the [Customer Order Management App](https://webkul.com/blog/wix-customer-order-management/) in the Multi-vendor Marketplace App.
 
 Now, you can allow sellers to let customers manage orders. Sellers, on the other hand, update the order status from their respective seller panels.
 
@@ -1373,7 +1373,7 @@ Hyperlocal Marketplace
 
 [![hyperlocal marketplace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/hyperlocal.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/hyperlocal.webp)
 
-[Multi-Vendor Marketplace for Wix](https://webkul.com/blog/shopify-multivendor-marketplace-app-new-upgraded-features/) is here with another feature app called **Hyperlocal Marketplace.**
+[Multi-Vendor Marketplace for Wix](https://webkul.com/blog/wix-multivendor-marketplace-app-new-upgraded-features/) is here with another feature app called **Hyperlocal Marketplace.**
 
 In a hyperlocal marketplace, the merchant can restrict their service area to a particular geographical region.
 
@@ -1414,7 +1414,7 @@ ZOHO Integration
 
 [![screenshot_1691577503232](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/zoho.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/zoho.webp)
 
-**Zoho Integration For Shopify Multi-vendor** is an efficient tool that sets up a connection between your Shopify Store and Zoho.
+**Zoho Integration For Wix Multi-vendor** is an efficient tool that sets up a connection between your Wix Store and Zoho.
 
 This module facilitates the store admin to synchronize their store’s data such as seller’s information 
 
@@ -1444,5 +1444,5 @@ To know more about this feature app, do refer to the [**user guide.**](/zenith/f
 In case of any query regarding any of the feature apps, email at support@webkul.com
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

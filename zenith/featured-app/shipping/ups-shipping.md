@@ -17,7 +17,7 @@ This feature of the Multivendor app will charge you an additional amount of USD 
 
 This feature app is available only with the Multivendor Max Plan ($100/month).
 
-> To make UPS shipping feature work, you need to choose the Shopify store plan which supports the **“Real-Time Carrier-Calculated Shipping”.**
+> To make UPS shipping feature work, you need to choose the Wix store plan which supports the **“Real-Time Carrier-Calculated Shipping”.**
 
 **Important Note**:- “UPS Feature is available only in the Multivendor Max Plan ($100/month)** Plan **+** You need to enable the “[Shipping” Feature App](/zenith/featured-app/overview) which is **FREE** of cost.”
 
@@ -98,11 +98,11 @@ Then you can enable "DEFAULT PICK UP ADDRESS " from UPS configuration.
 
 To use this feature add-on, the admin needs to make the **Shipping** **address phone number mandatory** at the time of **checkout**.
 
-So, to do this, go to **Shopify Backend** > **Settings** > **Checkout** > Under **Form Options**, make **Shipping** **address phone number** as **Required**.
+So, to do this, go to **Wix Backend** > **Settings** > **Checkout** > Under **Form Options**, make **Shipping** **address phone number** as **Required**.
 
 Refer:-
 
-[![Shipping address phone number](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/Demo-Store-Settings-Shopify-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/Demo-Store-Settings-Shopify-1200x597.png)
+[![Shipping address phone number](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/Demo-Store-Settings-Wix-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/Demo-Store-Settings-Wix-1200x597.png)
 
  Seller Panel
 --------------------
@@ -207,4 +207,4 @@ This way, the order gets fulfilled and the product quantity will get updated at 
 DEMO
 ----
 
-Link to check the demo of Multi-vendor Marketplace app for Wix: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Link to check the demo of Multi-vendor Marketplace app for Wix: [https://webkul.bookingcommerce.com/en/wixsupport](https://webkul.bookingcommerce.com/en/wixsupport)

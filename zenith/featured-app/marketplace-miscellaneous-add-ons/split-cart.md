@@ -53,7 +53,7 @@ Once you approve the charge for this app, the feature will be installed in your 
 --------------
 As soon as the admin installs this feature app, the next step is to enable the Split Cart functionality on their store.
 
-After that, they also need to add an additional script from the Shopify backend to complete the setup.
+After that, they also need to add an additional script from the Wix backend to complete the setup.
 
 [![Split cart configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/configsplitcart.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/configsplitcart.webp)
 
@@ -77,7 +77,7 @@ In the Split Cart configuration menu of the app, you will get the option to enab
 
 [![Add Product properties](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/propertiesfororder.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/propertiesfororder.webp)
 
-To make this functionality work for the buyers at the time of order processing, the admin needs to add an additional script from Shopify Backend.
+To make this functionality work for the buyers at the time of order processing, the admin needs to add an additional script from Wix Backend.
 
 Follow the process below:
 -------------------------
@@ -98,18 +98,18 @@ Firstly, you need to paste this code {% include 'wk-splitcart' %} in the theme.l
 
 Follow the below path to add the code:
 
-[![Split Cart4](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/12/Demo-Store-Settings-Shopify.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/12/Demo-Store-Settings-Shopify.png)
+[![Split Cart4](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/12/Demo-Store-Settings-Wix.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/12/Demo-Store-Settings-Wix.png)
 
-Go to **Settings** (Shopify Backend)  
+Go to **Settings** (Wix Backend)  
 Click on **Checkout**.
 
 Now, Scroll down to the bottom and visit the "**Order Processing"** section.
 
 Paste the "**Additional Script**" and SAVE the details.
 
-[![Split Cart 5](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/12/Demo-Store-Checkout-Shopify.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/12/Demo-Store-Checkout-Shopify.png)
+[![Split Cart 5](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/12/Demo-Store-Checkout-Wix.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/12/Demo-Store-Checkout-Wix.png)
 
-Once you add the additional script from Shopify backend, buyers will see the changes in the checkout process.
+Once you add the additional script from Wix backend, buyers will see the changes in the checkout process.
 
  <!-- Discount Feature
 ------------
@@ -124,7 +124,7 @@ With this feature, you can allow sellers to create discounts on products or orde
 
 Once enabled, the sellers will get the option to create discounts at their respective seller panel of the multi-vendor app.
 
-Know more about the [Split Cart Discount Feature](https://webkul.com/blog/split-cart-discount-feature-in-multi-vendor-marketplace-for-shopify/) -->
+Know more about the [Split Cart Discount Feature](https://webkul.com/blog/split-cart-discount-feature-in-multi-vendor-marketplace-for-wix/) -->
 
  Buyer End
 -------------
@@ -136,7 +136,7 @@ Thus, the buyer will choose a cart at a time and proceed further for checkout.
 
 #### Translation
 
-In case you want to change the translation of the cart page, you can do it by editing the “**wk-cart.liquid**” in your Shopify theme files.
+In case you want to change the translation of the cart page, you can do it by editing the “**wk-cart.liquid**” in your Wix theme files.
 
 [![Split Cart Buyer End](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/12/Your-Shopping-Cart-–-online-dev.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/12/Your-Shopping-Cart-–-online-dev.png)
 
@@ -149,13 +149,13 @@ Merchant can allow the sellers to add discounts to selected products or overall 
 
 Thus, customers will get discounts on products.
 
-[Explore](https://webkul.com/blog/split-cart-discount-feature-in-multi-vendor-marketplace-for-shopify/)! -->
+[Explore](https://webkul.com/blog/split-cart-discount-feature-in-multi-vendor-marketplace-for-wix/)! -->
 
  Allow Store Pick Up on Cart
 -----------------
 **SPLIT CART+ STORE PICKUP**
 
-You might have used the [Store Pickup](https://webkul.com/blog/shopify-multivendor-marketplace-store-pickup/) feature in the multivendor app on your store to let customers pick up their orders from the seller’s store.
+You might have used the [Store Pickup](https://webkul.com/blog/wix-multivendor-marketplace-store-pickup/) feature in the multivendor app on your store to let customers pick up their orders from the seller’s store.
 
 Now, you can use this feature with the split cart. This means that you can now display the store pickup & delivery option on the cart page(split vendor-wise).
 
@@ -225,9 +225,9 @@ So, using the split cart feature app, you can now restrict customer’s purchase
 
 **You can refer below given link to check the Demo of Split Cart Feature App:**
 
-[https://wk-split-cart-demo.myshopify.com/pages/split-cart-vendor-wise](https://wk-split-cart-demo.myshopify.com/pages/split-cart-vendor-wise)
+[https://wk-split-cart-demo.mywix.com/pages/split-cart-vendor-wise](https://wk-split-cart-demo.mywix.com/pages/split-cart-vendor-wise)
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

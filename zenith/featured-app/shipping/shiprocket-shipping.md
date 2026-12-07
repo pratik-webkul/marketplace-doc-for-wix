@@ -19,7 +19,7 @@ This feature app comes will charge you **$11 per month** in addition to your cu
 
 **Note**:- “Shiprocket feature is available only in the Multivendor Max Plan ($100/month)** Plan and you need to enable the [**Shipping Feature App**](/zenith/featured-app/overview)" that is **FREE** of cost.”
 
-To make the shipping feature work, you need to choose the Shopify store plan which supports the **“Real-Time Carrier-Calculated Shipping”**
+To make the shipping feature work, you need to choose the Wix store plan which supports the **“Real-Time Carrier-Calculated Shipping”**
 
 THIS SHIPPING FEATURE APP IS USED **ONLY FOR FULFILLMENT**.
 
@@ -173,4 +173,4 @@ That’s all about the Shiprocket Shipping Feature App.
 ### Demo
 
 Link to check the demo of Multi-vendor Marketplace app for Wix:   
-[https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+[https://webkul.bookingcommerce.com/en/wixsupport](https://webkul.bookingcommerce.com/en/wixsupport)

@@ -120,5 +120,5 @@ Now, simply go to your SMTP configuration page, enter the Client ID, Client Secr
 Once you finalize the Google OAuth SMTP configuration, the newly configured Google OAuth SMTP server will send all future emails.
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

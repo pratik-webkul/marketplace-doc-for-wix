@@ -19,7 +19,7 @@ NOTE:- This J&T Express shipping feature app is available only with the Multive
 
 Moreover, you need to enable the **[Shipping](/zenith/featured-app/shipping/marketplace-shipping)** Add-on for FREE from the ‘Feature Apps’ section of the app.
 
-Also, Access to Shipping requires your Shopify store to be on the plan that supports [**Real-Time Carrier-Calculated Shipping**.](https://help.shopify.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)
+Also, Access to Shipping requires your Wix store to be on the plan that supports [**Real-Time Carrier-Calculated Shipping**.](https://help.wix.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)
 
 **NOTE:- The featured app is available only for Singapore shipments.**
 
@@ -63,9 +63,9 @@ Moreover, to allow sellers to generate the shipping labels automatically on fulf
 ----------------------
 To use this feature add-on, the admin needs to make the **Shipping** **address phone number mandatory** at the time of **checkout**.
 
-To do this, You need to go to Shopify Backend > Settings > Checkout > Under Form Options, make Shipping address phone number as **Required**.
+To do this, You need to go to Wix Backend > Settings > Checkout > Under Form Options, make Shipping address phone number as **Required**.
 
-[![J&T Express Shipping](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Shopify-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Shopify-1200x597.png)
+[![J&T Express Shipping](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Wix-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Wix-1200x597.png)
 
 **SELLER PANEL**
 -------------------
@@ -108,4 +108,4 @@ Shipping Label via J&T Express
 DEMO
 ----
 
-Link to check the demo of Multi-vendor Marketplace app for Wix: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Link to check the demo of Multi-vendor Marketplace app for Wix: [https://webkul.bookingcommerce.com/en/wixsupport](https://webkul.bookingcommerce.com/en/wixsupport)

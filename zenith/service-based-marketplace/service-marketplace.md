@@ -47,7 +47,7 @@ With the Booking Product featured app:
 This makes it suitable for service providers who require structured booking instead of standard product purchases.
 
 **Booking App Overview:**  
-[Shopify Booking App Blog](https://webkul.com/blog/shopify-booking-app/)
+[Wix Booking App Blog](https://webkul.com/blog/wix-booking-app/)
 
 
 
@@ -84,5 +84,5 @@ For detailed guidance on how to create and manage a **service-based marketplace*
 ---
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

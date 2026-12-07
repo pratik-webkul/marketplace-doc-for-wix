@@ -25,11 +25,11 @@ This serves as a powerful way to **attract customers** and **boost your store’
 *   Sellers will be able to add deals to their products.
 *   Admin can set the number of days for which he wants the deals to go on.
 *   Store's Admin can also set commissions on Daily Deals products.
-*   Daily Deal products can be viewed by the Admin from the lightning deals app in their Shopify store.
+*   Daily Deal products can be viewed by the Admin from the lightning deals app in their Wix store.
 
  INSTALLATION
 --------------
-To use this feature app, the **admin must first install the Lightning Deals App for Wix from the **official Shopify App Store**.
+To use this feature app, the **admin must first install the Lightning Deals App for Wix from the **official Wix App Store**.
 
 After installing the app, the **admin navigates to the Featured Apps section** from the **Multivendor Marketplace admin panel**. (Refer to the image below.)
 
@@ -86,9 +86,9 @@ Furthermore, he needs to enter the percentage value for daily deals commission a
 
  Where will the Admin find deals created by the Sellers?
 --------------
-From Lightning Deals app (Admin's Shopify Store backend):
+From Lightning Deals app (Admin's Wix Store backend):
 
-[![Multivendor Marketplace for Wix by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/wk-daily-deals-Apps-Shopify-e1552039671733.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/wk-daily-deals-Apps-Shopify-e1552039671733.png)
+[![Multivendor Marketplace for Wix by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/wk-daily-deals-Apps-Wix-e1552039671733.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/wk-daily-deals-Apps-Wix-e1552039671733.png)
 
 Admin needs to go to the Lightning Deals section of the app and filter his search for the specific Vendor which he is looking for:
 
@@ -98,7 +98,7 @@ After clicking on the _Product Vendor_, _select a value_ i.e., the name of the V
 
 A list of Daily Deals of that particular Vendor will be listed below in the table.
 
-[![Multivendor Marketplace for Wix by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/wk-daily-deals-Lightning-Deals-Shopify-e1552039744616.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/wk-daily-deals-Lightning-Deals-Shopify-e1552039744616.png)
+[![Multivendor Marketplace for Wix by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/wk-daily-deals-Lightning-Deals-Wix-e1552039744616.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/wk-daily-deals-Lightning-Deals-Wix-e1552039744616.png)
 
 This is all from the Admin's end, let's move on to Seller's end.
 
@@ -134,9 +134,9 @@ On this page, Seller can see the details of the product added on the deal. Click
 ------------
 To make the deals visible on the frontend, Admin needs to configure the frontend settings of the Lightning Deals app.
 
-From _Shopify store > App section > Lightning Deals app_:
+From _Wix store > App section > Lightning Deals app_:
 
-[![daily deals for shopify by webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/wk-daily-deals-Lightning-Deals-Shopify-1-e1552039787546.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/wk-daily-deals-Lightning-Deals-Shopify-1-e1552039787546.png)
+[![daily deals for wix by webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/wk-daily-deals-Lightning-Deals-Wix-1-e1552039787546.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/wk-daily-deals-Lightning-Deals-Wix-1-e1552039787546.png)
 
 Click on _Configure Front_ option on the top right.
 
@@ -158,9 +158,9 @@ This is how Seller's Product on Daily Deals will be visible:
 
 ### Multivendor Marketplace Daily Deals: Demo
 
-Moreover, check out the daily deals demo using the link: [https://wk-daily-deals.myshopify.com/pages/daily-deals](https://wk-daily-deals.myshopify.com/pages/daily-deals)
+Moreover, check out the daily deals demo using the link: [https://wk-daily-deals.mywix.com/pages/daily-deals](https://wk-daily-deals.mywix.com/pages/daily-deals)
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

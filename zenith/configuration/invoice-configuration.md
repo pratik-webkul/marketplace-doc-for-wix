@@ -238,7 +238,7 @@ So from here, sellers can generate the bulk invoice's for multiple orders at onc
 
 You can now send the order invoice in the fulfillment reminder mails sent to the customers from the respective seller.
 
-Once a seller fulfills the customer's order from the seller panel, the customer will receive a fulfillment mail with the order invoice attached to it. **[Know More](https://webkul.com/blog/shopify-multivendor-marketplace-app-new-upgraded-features/#attach-invoice-seller-to-customer-to-the-order-fulfillment-mail)**
+Once a seller fulfills the customer's order from the seller panel, the customer will receive a fulfillment mail with the order invoice attached to it. **[Know More](https://webkul.com/blog/wix-multivendor-marketplace-app-new-upgraded-features/#attach-invoice-seller-to-customer-to-the-order-fulfillment-mail)**
 
 [![Mail-Configuration-Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/inv6.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/inv6.webp)
 
@@ -409,5 +409,5 @@ Refer to the screenshots below:
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

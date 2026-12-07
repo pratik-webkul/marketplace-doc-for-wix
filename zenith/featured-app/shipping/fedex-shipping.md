@@ -24,7 +24,7 @@ This feature will have an additional charge of **USD 11 per month** over & above
 
 **NOTE:**
 
-Above all, access to Shipping requires your Shopify store to be on the plan that supports **Real-Time Carrier-Calculated Shipping**.
+Above all, access to Shipping requires your Wix store to be on the plan that supports **Real-Time Carrier-Calculated Shipping**.
 
 Currently, the FedEx Shipping feature app will only work for **US Merchants**.
 
@@ -39,9 +39,9 @@ The admin needs to visit the **multi-vendor marketplace admin panel** > click o
 
 Furthermore, **agree** & **approve** the charges:
 
-[![123](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Approve-fees-Shopify-2.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Approve-fees-Shopify-2.png)
+[![123](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Approve-fees-Wix-2.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Approve-fees-Wix-2.png)
 
-Shopify Backend (Admin End)
+Wix Backend (Admin End)
 
 Configuration: Admin End
 ------------------------
@@ -145,11 +145,11 @@ Make **Shipping** **Address Phone Number** Mandatory
 
 To use this feature add-on, the admin needs to make the **Shipping** **address phone number mandatory** at the time of **checkout**.
 
-So, to do this, go to **Shopify Backend** > **Settings** > **Checkout** > Under **Form Options**, make **Shipping** **address phone number** as **Required**:
+So, to do this, go to **Wix Backend** > **Settings** > **Checkout** > Under **Form Options**, make **Shipping** **address phone number** as **Required**:
 
-[![133](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Shopify-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Shopify-1200x597.png)
+[![133](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Wix-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Wix-1200x597.png)
 
-Shopify Backend (Admin End)
+Wix Backend (Admin End)
 
  Configuration: Seller End
 ------------------------
@@ -195,7 +195,7 @@ So, go to **Multi-vendor marketplace seller panel** > **Products** >**Produc
 
 MultiVendor Marketplace Seller End
 
-Shopify Store Frontend
+Wix Store Frontend
 ----------------------
 
 Likewise, the customer will have an option to select the shipping method as **FedEx** after entering the information:
@@ -253,5 +253,5 @@ The seller can view the pickup request details & also, can cancel the request.
 The seller can delete the pickup request only before the **FedEx Ready time** set by him while creating the request. Once created, the pickup request can't be generated or edited again.
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

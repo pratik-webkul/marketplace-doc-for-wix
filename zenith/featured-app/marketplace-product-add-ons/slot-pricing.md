@@ -122,7 +122,7 @@ It **does not prompt the seller to add prices based on product quantity**.
 
 [![AwesomeScreenshot-Edit-Variant-Seller-Multivendor-MarketPlace-2019-07-18-15-07-62](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/slotpricingnine.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/slotpricingnine.webp)
 
-Similarly, on frontend (Product Description Page) the slot price listing table will not be visible. The Shopify product price will be updated to the fixed price set by the Admin.
+Similarly, on frontend (Product Description Page) the slot price listing table will not be visible. The Wix product price will be updated to the fixed price set by the Admin.
 
 **Frontend View:**
 
@@ -336,7 +336,7 @@ Here, you’ll have a code that you need to paste in the **product-template.liq
 
 How to find the **product-template.liquid** file?
 
-1.  From your Shopify admin, go to **Online Store** > **Themes**.
+1.  From your Wix admin, go to **Online Store** > **Themes**.
 2.  Further, click on **Actions** > **Edit code**.
 
 Search the file name and paste this code. Refer:
@@ -345,7 +345,7 @@ Search the file name and paste this code. Refer:
 ```liquid
 <div id="min\_purchase\_quantity\_div" data-productid="{{ product.id }}"></div>
 ```
-[![multivendor-marketplace-5-Edit-Debut-Shopify-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/multivendor-marketplace-5-Edit-Debut-Shopify-2-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/multivendor-marketplace-5-Edit-Debut-Shopify-2-1200x597.png)
+[![multivendor-marketplace-5-Edit-Debut-Wix-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/multivendor-marketplace-5-Edit-Debut-Wix-2-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/multivendor-marketplace-5-Edit-Debut-Wix-2-1200x597.png)
 
 This is how it appears on the product page of your store:
 
@@ -477,9 +477,9 @@ That's all about the Slot Pricing Feature App.
 DEMO
 ----
 
-Follow the below links to Check the demo of Slot Pricing Feature app: [https://multivendor-slot-pricing.myshopify.com/pages/multivendor-slot-pricing](https://multivendor-slot-pricing.myshopify.com/pages/multivendor-slot-pricing)
+Follow the below links to Check the demo of Slot Pricing Feature app: [https://multivendor-slot-pricing.mywix.com/pages/multivendor-slot-pricing](https://multivendor-slot-pricing.mywix.com/pages/multivendor-slot-pricing)
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

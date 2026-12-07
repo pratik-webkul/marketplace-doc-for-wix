@@ -179,7 +179,7 @@ The stripe processing fee will be borne by the seller only and the admin commiss
 In this case, The checkout page branding will be a seller stripe account.
 
 *   STRIPE FEE BEAR BY: (Only in the case of **Separate Charges & transfer**) Select whether admin or seller will bear the Stripe Fees.
-*   STRIPE PAYMENT NAME: Configure the Stripe Payment name label created at Shopify Payment Page.
+*   STRIPE PAYMENT NAME: Configure the Stripe Payment name label created at Wix Payment Page.
 
 [![Checkout Payment Method SCA STRIPE](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripecsix.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripecsix.webp)
 
@@ -304,4 +304,4 @@ iDEAL Payment Method
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)

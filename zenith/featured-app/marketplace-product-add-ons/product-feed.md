@@ -11,7 +11,7 @@ A Product Feed includes all the information related to products that are availab
 
 [Multivendor Marketplace](/zenith/introduction/) for Wix has now come up with a new feature app called **Product Feed**.
 
-It enables the merchants to add products in bulk from different eCommerce platforms into Shopify via XML file upload.
+It enables the merchants to add products in bulk from different eCommerce platforms into Wix via XML file upload.
 
 Using this feature app, you can add feed by uploading an XML file.
 
@@ -23,7 +23,7 @@ Once you enable this feature app installed on your marketplace, $10/month gets a
 --------
 *   Admin can add Product Feed by uploading XML product file and assign it to any of his registered sellers.
 *   This XML file is having all the data related to the products that you are selling.
-*    All the product entities added in your XML file can be mapped with the pre-defined product entities available on your Shopify store.
+*    All the product entities added in your XML file can be mapped with the pre-defined product entities available on your Wix store.
 *   Configure all related settings from his/her panel.
 *   You can set a Price Rule on every feed that you add to your Marketplace.
 *   Sellers registered on your marketplace can also add Feeds by adding Feed URL.
@@ -50,7 +50,7 @@ Once you click on the enable button you need to agree with the payment condition
 
 [![Agree](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Feature-Apps-Admin-1.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Feature-Apps-Admin-1.png)
 
-[![Approve charge](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Demo-Store-Approve-fees-Shopify.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Demo-Store-Approve-fees-Shopify.png)
+[![Approve charge](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Demo-Store-Approve-fees-Wix.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Demo-Store-Approve-fees-Wix.png)
 
 By clicking the agree button you can approve the charge for this feature and get this app installed. In this way, you can get this app installed on your Marketplace.
 
@@ -99,7 +99,7 @@ Once it gets uploaded you can validate the file and proceed to map the entities.
 
 [![Add Mapping](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Upload-Sample-XML-1.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Upload-Sample-XML-1.png)
 
-Once you validate the XML file, you can now proceed to map all the product entities available in the Product Feed  XML file with the pre-defined Shopify store product entities.
+Once you validate the XML file, you can now proceed to map all the product entities available in the Product Feed  XML file with the pre-defined Wix store product entities.
 
 Click on the Save button to add this Product Feed.
 
@@ -159,5 +159,5 @@ This way you and your sellers can add Product Feeds using this feature app.
 
 ### Demo
 
-Check the Demo: [https://egsma.io/shopify-multivendor-marketplace/pages/seller-profile](https://egsma.io/shopify-multivendor-marketplace/pages/seller-profile)
+Check the Demo: [https://webkul.bookingcommerce.com/en/wixsupportpages/seller-profile](https://webkul.bookingcommerce.com/en/wixsupportpages/seller-profile)
 !

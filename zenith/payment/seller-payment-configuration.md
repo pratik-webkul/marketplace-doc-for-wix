@@ -177,7 +177,7 @@ This simplifies calculations and keeps things consistent.
 
 ### Wallet App Compatibility
 
-The [Wallet Management App](https://apps.shopify.com/wallet-management) is compatible with this discount flow. Discounts given through wallet will reflect in seller/customer invoices.
+The [Wallet Management App](https://apps.wix.com/wallet-management) is compatible with this discount flow. Discounts given through wallet will reflect in seller/customer invoices.
 
 **Important:**  
 If you've saved older invoice templates, reset or [request support](https://webkul.uvdesk.com/en/customer/login) to display "Pay via Wallet" properly.
@@ -225,4 +225,4 @@ We hope this guide helped you understand the complete flow of seller payment con
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)

@@ -7,7 +7,7 @@ author: Chirag Tyagi
 
 # User Guide for Subscription App Connector
 
-Subscription App Connector: We have introduced an additional feature app in our [multivendor marketplace app](https://store.webkul.com/Shopify-Multi-Vendor-Marketplace.html) through which your seller can also allow their products on subscription.
+Subscription App Connector: We have introduced an additional feature app in our [multivendor marketplace app](https://store.webkul.com/Wix-Multi-Vendor-Marketplace.html) through which your seller can also allow their products on subscription.
 
 Allow your sellers to create their own Subscription on a weekly, monthly basis.
 
@@ -16,7 +16,7 @@ Allow your sellers to create their own Subscription on a weekly, monthly basis.
 
 Sellers can add subscription plans to their products and have the authority to create and manage these plans independently.
 
-Admins can also create [product subscription](https://webkul.com/blog/webkul-product-subscription-app-for-shopify/) plans, either for all sellers or for specific sellers. Sellers can then choose and apply these plans to their products.
+Admins can also create [product subscription](https://webkul.com/blog/webkul-product-subscription-app-for-wix/) plans, either for all sellers or for specific sellers. Sellers can then choose and apply these plans to their products.
 
 Enhance your product's sales growth by introducing a subscription model and incorporating special offers to boost customer engagement and retention.
 
@@ -33,7 +33,7 @@ hover over the three dots (...), select 'Feature App, ' search for 'Subscription
 
 After clicking on the enable button, just click on agree to proceed.
 
-**Note:** You can enable the Subscription App Connector only after installing the Webkul Subscription App from the Shopify App Store on your Shopify store.
+**Note:** You can enable the Subscription App Connector only after installing the Webkul Subscription App from the Wix App Store on your Wix store.
 
 Admin End
 ---------
@@ -156,5 +156,5 @@ If they want to see more details about a specific subscription, they can click o
 [![Product Subscription feature -view-order](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/04/subscription-view-order-1200x626.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/04/subscription-view-order-1200x626.webp)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

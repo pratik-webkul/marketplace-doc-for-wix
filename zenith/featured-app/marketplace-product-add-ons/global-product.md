@@ -143,7 +143,7 @@ Multivendor Seller Panel > Global Products > Unlist
 
 #### **Please Make A Note:**
 
-> The admin can’t add more than 100 variants to a product & each product can have only 3 option. (This is according to Shopify’s limitations.)
+> The admin can’t add more than 100 variants to a product & each product can have only 3 option. (This is according to Wix’s limitations.)
 
  Allow Sellers To Manage Global Product Price
 ------------
@@ -201,7 +201,7 @@ To enable, Admin needs to navigate to the Admin panel of marketplace>> Configura
 
 [![Create Seller Global Product Handle With Seller Shop Name](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc3.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc3.webp)
 
-To see the seller shop on the seller global product handle, Admin needs to navigate to the Shopify backend >> Product >> select seller's Global product >>
+To see the seller shop on the seller global product handle, Admin needs to navigate to the Wix backend >> Product >> select seller's Global product >>
 
 you can see the seller shop name in the URL handle.
 
@@ -259,7 +259,7 @@ Also, **we recommend** to download the sample CSV from the app, edit the CSV fil
 
 This way, you can add global products via CSV. In case you need help with the CSV upload, please feel free connect via **support@webkul.com**.
 
-[AVOID MISTAKES WHILE PREPARIN](https://webkul.com/blog/multi-vendor-marketplace-for-shopify-guide-to-upload-products-via-csv/)[G](https://webkul.com/blog/multi-vendor-marketplace-for-shopify-guide-to-upload-products-via-csv/) [CSV](https://webkul.com/blog/multi-vendor-marketplace-for-shopify-guide-to-upload-products-via-csv/)
+[AVOID MISTAKES WHILE PREPARIN](https://webkul.com/blog/multi-vendor-marketplace-for-wix-guide-to-upload-products-via-csv/)[G](https://webkul.com/blog/multi-vendor-marketplace-for-wix-guide-to-upload-products-via-csv/) [CSV](https://webkul.com/blog/multi-vendor-marketplace-for-wix-guide-to-upload-products-via-csv/)
 
  Display the Global Product having the Lowest Price
 ----------------
@@ -330,7 +330,7 @@ Have a look:
 
 [![Global Product19](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttyone.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttyone.webp)
 
-**NOTE:-** If you want to assign your pre-existing Shopify store product as a Global Product then do refer the below-given procedure:
+**NOTE:-** If you want to assign your pre-existing Wix store product as a Global Product then do refer the below-given procedure:
 
 Multivendor Admin Panel>>Visit Products section>>Click on "Import Products">>Select the product
 
@@ -375,7 +375,7 @@ The global product supports the following [commission types](/zenith/commission/
 > 
 > product price will get auto-updated for sellers as per the product commission configured for the global product.
 
-**[CLICK HERE](https://webkul.com/blog/shopify-multivendor-marketplace-commissions-new-theme/)** to know more about commissions in the multi-vendor app.
+**[CLICK HERE](https://webkul.com/blog/wix-multivendor-marketplace-commissions-new-theme/)** to know more about commissions in the multi-vendor app.
 
 [![global product price](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc7-scaled.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc7-scaled.webp)
 
@@ -469,13 +469,13 @@ Once you disable the Global Product feature, you will get two options. You will 
 
 [![Screenshot19-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc8.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc8.webp)
 
-Once you choose to "Delete seller global products", you can choose if you want to delete the products from Shopify too or not. Select the option and click the **Deactivate** button.
+Once you choose to "Delete seller global products", you can choose if you want to delete the products from Wix too or not. Select the option and click the **Deactivate** button.
 
 [![Screenshot-2020-10-09T134432.793](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc9.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc9.webp)
 
- Allow Shopify connector sellers to sell **global product**
+ Allow Wix connector sellers to sell **global product**
 ---------------
-This feature enables sellers using Shopify connector to sell global products. To activate this, simply navigate to the global product configuration section.
+This feature enables sellers using Wix connector to sell global products. To activate this, simply navigate to the global product configuration section.
 
 Admin needs to enable “ Map Global Product with Normal Product” 
 
@@ -483,13 +483,13 @@ Admin needs to enable “ Map Global Product with Normal Product” 
 
 Upon enabling this configuration, you will get the option to enable/disable the configuration "Seller can sell only global product"
 
-Enabling this configuration the Admin can make it mandatory for the Shopify connector sellers to sell only global products.
+Enabling this configuration the Admin can make it mandatory for the Wix connector sellers to sell only global products.
 
- Sync Seller Country to Shopify Product Metafield
+ Sync Seller Country to Wix Product Metafield
 -------------------
 We’ve introduced a new configuration in the **Global Product** feature of the Multivendor Marketplace app.
 
-When "Sync Seller Country to Shopify Product Metafield" is enabled, the seller's country is automatically added to the metafield wk\_origin\_country.seller\_country whenever they list a product for sale.
+When "Sync Seller Country to Wix Product Metafield" is enabled, the seller's country is automatically added to the metafield wk\_origin\_country.seller\_country whenever they list a product for sale.
 
 [![sync seller country](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gftwo.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gftwo.webp)
 
@@ -507,7 +507,7 @@ Once disabled, the seller profile will no longer be linked to the Global Product
 
  Seller Panel
 --------------
-Shopify connector sellers will import the products from their shopify store. Products imported will only be approved once they are mapped with the Admin's global product.
+Wix connector sellers will import the products from their wix store. Products imported will only be approved once they are mapped with the Admin's global product.
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc10.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc10.webp)
 
@@ -556,7 +556,7 @@ Below is a sample of how you can utilize this API in your code to fetch this inf
     }
     </style>
     <script>
-      fetch('https://mvmapi.webkul.com/api/v2/public/global-product.json?limit=50&page=0&sort_by=name_ascending&shop_name={shop_name}&product_id={shopify_product_id}&variant_id={shopify_variant_id}')
+      fetch('https://mvmapi.webkul.com/api/v2/public/global-product.json?limit=50&page=0&sort_by=name_ascending&shop_name={shop_name}&product_id={wix_product_id}&variant_id={wix_variant_id}')
       .then(async(response) => {
         if (response.ok) {
           var data_res  = await response.json(); 
@@ -635,8 +635,8 @@ To search for a Global Product:
 
 ### Get the Demo Links
 
-Follow the below links and credentials to check the demo of the Global Product Feature app: [https://multivendor-global-product.myshopify.com/pages/demo](https://multivendor-global-product.myshopify.com/pages/demo)
+Follow the below links and credentials to check the demo of the Global Product Feature app: [https://multivendor-global-product.mywix.com/pages/demo](https://multivendor-global-product.mywix.com/pages/demo)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

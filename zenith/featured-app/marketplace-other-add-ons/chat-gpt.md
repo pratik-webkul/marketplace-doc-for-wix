@@ -75,5 +75,5 @@ This is one of the major advantage of **OpenAI** as it generates unique response
 [![screenshot_1676272813649](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/chatgptproadddd-1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/chatgptproadddd-1.webp)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

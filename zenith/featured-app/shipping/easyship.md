@@ -20,7 +20,7 @@ Considering these traits, Webkul is here with a new feature app called Easyship 
 *   The Easyship feature app is available only with the Multivendor **MAX** **Plan**. Moreover, you need to enable the **[Shipping](This feature app is available only with the Multivendor **MAX** **Plan** ($100/month). Moreover, you need to enable the [**Shipping**](/zenith/featured-app/overview) add-on (free) from the ‘featured apps’ section of the app.
 )** Add-on for FREE from the ‘Feature Apps’ section of the app.
 
-*   Also, Access to Shipping requires your Shopify store to be on the plan that supports [**Real-Time Carrier-Calculated Shipping**.](https://help.shopify.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)
+*   Also, Access to Shipping requires your Wix store to be on the plan that supports [**Real-Time Carrier-Calculated Shipping**.](https://help.wix.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)
 
  How to Enable Easyship in Multivendor Marketplace App?
 ----------------------
@@ -39,7 +39,7 @@ then click on the **Enable** button to activate it in your [multivendor marketpl
 After clicking on Enable button, you need to click on Agree button to proceed with approving the feature app's charges.
 
 
-You can easily approve the charges by simply clicking on the "Approve" button in Shopify.
+You can easily approve the charges by simply clicking on the "Approve" button in Wix.
 
 
   
@@ -121,9 +121,9 @@ In this way, the webhook will get added to your Easyship account.
 ----------------------------
 To use this feature add-on, the admin needs to make the **Shipping** **address and phone number mandatory** at the time of **checkout**.
 
-To do this, You need to go to Shopify Backend > Settings > Checkout > Under Form Options, make the Shipping address and phone number as **Required**.
+To do this, You need to go to Wix Backend > Settings > Checkout > Under Form Options, make the Shipping address and phone number as **Required**.
 
-[![demo-store-Checkout-Shopify-1200x597-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/05/demo-store-Checkout-Shopify-1200x597-1.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/05/demo-store-Checkout-Shopify-1200x597-1.png)
+[![demo-store-Checkout-Wix-1200x597-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/05/demo-store-Checkout-Wix-1200x597-1.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/05/demo-store-Checkout-Wix-1200x597-1.png)
 
  Configuration: Seller's End
 -----------------------
@@ -143,7 +143,7 @@ When adding or editing products, sellers have the option to select the desired s
 
 Need to configure Width, height, length, girth, and weight.
 
-**SHOPIFY STORE FRONTEND:-** After entering their information, the customer will be able to select a shipping method that has been configured in the backend.
+**WIX STORE FRONTEND:-** After entering their information, the customer will be able to select a shipping method that has been configured in the backend.
 
 [![image-14-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/05/image-14-2-1200x543.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/05/image-14-2-1200x543.png)
 
@@ -175,5 +175,5 @@ To check other Shipping Services integrated with the App, [**Click Here**](/zen
 Thank you for taking the time to read our blog. To stay up-to-date with our latest articles, please stay connected with us.
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

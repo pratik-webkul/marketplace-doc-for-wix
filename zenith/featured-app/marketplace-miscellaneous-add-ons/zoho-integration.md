@@ -7,7 +7,7 @@ author: Chirag Tyagi
 
 # User Guide for Zoho Integration
 
-**Zoho Integration For Shopify Multi-vendor** is an efficient tool that sets up a connection between your Shopify Store and Zoho.
+**Zoho Integration For Wix Multi-vendor** is an efficient tool that sets up a connection between your Wix Store and Zoho.
 
 This module facilitates the store admin to synchronize their store’s data
 
@@ -97,5 +97,5 @@ But if an admin clicks on the reject tab it saves the data but will not create a
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

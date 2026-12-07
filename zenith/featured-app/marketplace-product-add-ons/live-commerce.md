@@ -6,7 +6,7 @@ author: Chirag Tyagi
 
 # User Guide for Live Commerce
 
-**[Live](https://apps.shopify.com/webkul-live-commerce)** [**Commerce**](https://apps.shopify.com/webkul-live-commerce) turns shopping into an engaging, real-time experience, allowing sellers and customers to interact instantly within a Live Commerce multi-vendor marketplace.
+**[Live](https://apps.wix.com/webkul-live-commerce)** [**Commerce**](https://apps.wix.com/webkul-live-commerce) turns shopping into an engaging, real-time experience, allowing sellers and customers to interact instantly within a Live Commerce multi-vendor marketplace.
 
 Instead of relying only on static images and descriptions, brands can showcase products through live video streams and shoppable recordings.
 
@@ -32,7 +32,7 @@ Sellers will be able to take advantage of the features listed below:
 How to activate this feature app?
 ---------------------------------
 
-To get this feature, you need to install the Live Commerce App on your Shopify store.
+To get this feature, you need to install the Live Commerce App on your Wix store.
 
 Once done, visit the Feature App section in the Multivenodre Marketplace and activate this featured app.
 
@@ -57,7 +57,7 @@ You can grant permissions to sellers from the admin portal, allowing them to **e
 
 **Note: Please note that any changes made to the Live Commerce configuration will apply only to newly onboarded sellers. Existing sellers who are already using**
 
-**Live Commerce will not be affected. If you want to update permissions for existing sellers, you can do so directly from the Staff section within the Webkul Live Commerce Shopify app.**
+**Live Commerce will not be affected. If you want to update permissions for existing sellers, you can do so directly from the Staff section within the Webkul Live Commerce Wix app.**
 
 **Seller Panel**
 
@@ -235,5 +235,5 @@ Your customers will see your real-time shopping information on the same page.
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

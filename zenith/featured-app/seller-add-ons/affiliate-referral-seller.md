@@ -17,7 +17,7 @@ Ultimately, they foster a positive community impact while strengthening customer
 
 We’ll explore how e-commerce businesses can support nonprofit organizations or affiliates, such as churches or NGOs.
 
-This can be done by contributing a portion of their earnings through the Affiliate/Referral Sellers feature in the [**Multivendor Marketplace app**](https://store.webkul.com/Shopify-Multi-Vendor-Marketplace.html).
+This can be done by contributing a portion of their earnings through the Affiliate/Referral Sellers feature in the [**Multivendor Marketplace app**](https://store.webkul.com/Wix-Multi-Vendor-Marketplace.html).
 
 Enabling this feature allows businesses to easily share a percentage of their revenue with these causes.
 
@@ -248,5 +248,5 @@ During seller registration, the seller must select a membership plan. The affili
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

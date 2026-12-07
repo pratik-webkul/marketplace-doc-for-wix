@@ -1,52 +1,52 @@
 ---
-title: SELLER SHOPIFY STORE CONNECTOR
-description: SELLER SHOPIFY STORE CONNECTOR
+title: SELLER WIX STORE CONNECTOR
+description: SELLER WIX STORE CONNECTOR
 date: 2025-07-20
 author: Chirag Tyagi
 ---
 
-# User Guide for Seller Shopify Store Connector
+# User Guide for Seller Wix Store Connector
 
-Here is the solution to allow them to sync their Shopify store products with your Shopify store. "Create an app for your sellers" by enabling the Seller Shopify store Connector feature app.
+Here is the solution to allow them to sync their Wix store products with your Wix store. "Create an app for your sellers" by enabling the Seller Wix store Connector feature app.
 
-If your sellers also have Shopify stores, and they want to add products from their respective stores to the Admin Shopify Store
+If your sellers also have Wix stores, and they want to add products from their respective stores to the Admin Wix Store
 
-Then you can use the Seller Shopify store connector, a featured app of the [Multi-vendor Marketplace app](/zenith/introduction/overview.html).
+Then you can use the Seller Wix store connector, a featured app of the [Multi-vendor Marketplace app](/zenith/introduction/overview.html).
 
 You can get this featured app at a monthly subscription of $40 (USD) in addition to your current multivendor app plan.
 
  Features
 -------------
-*   Let the marketplace sellers sync their Shopify store products with the admin's Shopify store.
-*   Also, the Seller’s Shopify store’s inventory will be synced with the admin Shopify store.
-*   Further, the seller needs to create a private app on their Shopify store and configure the details in his/her seller panel.
-*   Order and inventory sync automatically on both the admin and seller Shopify stores.
+*   Let the marketplace sellers sync their Wix store products with the admin's Wix store.
+*   Also, the Seller’s Wix store’s inventory will be synced with the admin Wix store.
+*   Further, the seller needs to create a private app on their Wix store and configure the details in his/her seller panel.
+*   Order and inventory sync automatically on both the admin and seller Wix stores.
 *   Moreover, sellers can now update products in bulk from the “products” section of the seller app.
 *   The sellers can register webbooks on their own based on their permission.
 *   Compatible with the **[Partial Fulfilment](/zenith/order/partial-fulfillment)** feature.
-*   Smart collections can now be imported from the seller's Shopify store into the Multi-vendor app via this Seller Shopify store connector add-on. Know About the [Collection Sync Process](/zenith/products/collection-sync.html)
+*   Smart collections can now be imported from the seller's Wix store into the Multi-vendor app via this Seller Wix store connector add-on. Know About the [Collection Sync Process](/zenith/products/collection-sync.html)
 *   Tags can be mapped via a CSV file upload.
 
-Check the video below for the Seller Shopify Store Connector:
+Check the video below for the Seller Wix Store Connector:
 
 
  Activate the Feature App
 ------------------
-To get this feature app, go to the Feature App section & get the "Seller Shopify store connector" feature app.
+To get this feature app, go to the Feature App section & get the "Seller Wix store connector" feature app.
 
-[![Screenshot-96](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/shopifyconnector.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/shopifyconnector.webp)
+[![Screenshot-96](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/wixconnector.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/wixconnector.webp)
 
-Click the **Enable** button to activate the **Seller Shopify Store Connector** feature app.
+Click the **Enable** button to activate the **Seller Wix Store Connector** feature app.
 
 Approve the charge & get the feature to your marketplace.
 
-Now, as soon as the Seller Shopify Connector feature app is Active, the sellers will get a new menu to the configuration menu of their respective Seller panels.
+Now, as soon as the Seller Wix Connector feature app is Active, the sellers will get a new menu to the configuration menu of their respective Seller panels.
 
 [![Dashboard-Seller-•-Multivendor-MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/sellersyncapp-1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/sellersyncapp-1.webp)
 
   NEW WORKFLOW
 -------------
-To use the features of the seller Shopify connector app, the seller needs to create a custom app for their Shopify store.
+To use the features of the seller Wix connector app, the seller needs to create a custom app for their Wix store.
 
 Click here to watch the video ⬇️ 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px;">
@@ -64,13 +64,13 @@ Click here to watch the video ⬇️
 
 ### How to create a custom app?
 
-Seller have to log in to their dev dashboard through [dev.shopify.com](http://dev.shopify.com/) and then log in to the store.
+Seller have to log in to their dev dashboard through [dev.wix.com](http://dev.wix.com/) and then log in to the store.
 
 [![devlogin](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/devlogin-1-1200x545.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/devlogin-1-1200x545.webp)
 
 After logging in to the dev dashboard with your store, click on the create app button.
 
-[![create app for seller shopify store connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/createapp-1-1200x545.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/createapp-1-1200x545.webp)
+[![create app for seller wix store connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/createapp-1-1200x545.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/createapp-1-1200x545.webp)
 
 Enter the name and click on the create button.
 
@@ -78,7 +78,7 @@ Enter the name and click on the create button.
 
 You will be redirected to the Create a version page, where you have to fill in the necessary details.
 
-[![create a version page for seller shopify store connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/createaversionspage-1155x1024.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/createaversionspage-1155x1024.webp)
+[![create a version page for seller wix store connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/createaversionspage-1155x1024.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/createaversionspage-1155x1024.webp)
 
 Now, scroll down and fill in the URLs section.
 
@@ -88,7 +88,7 @@ Follow these steps to find the App URL and Preference URL:-
 
 [![capy app url seller ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/1appurl.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/1appurl.webp)
 
-And, paste the link here and uncheck the "Embed app in Shopify admin" option.
+And, paste the link here and uncheck the "Embed app in Wix admin" option.
 
 [![paste url](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/sellersideurlpaste-1200x545.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/sellersideurlpaste-1200x545.webp)
 
@@ -164,13 +164,13 @@ Paste it here in the "Secret Key" block.
 
 [![paste secret key](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/4sectrekey.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/4sectrekey.webp)
 
-And now paste the seller's Shopify store URL here. Please make sure to enter the default Shopify store URL provided by Shopify (e.g., your-store.myshopify.com) instead of your custom domain.
+And now paste the seller's Wix store URL here. Please make sure to enter the default Wix store URL provided by Wix (e.g., your-store.mywix.com) instead of your custom domain.
 
 [![store url](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/5storeurl.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/5storeurl.webp)
 
 And, click on the "save and install" button at the bottom.
 
-After clicking on the "save and install" button, you will be redirected to the seller shopify store to install the app.
+After clicking on the "save and install" button, you will be redirected to the seller wix store to install the app.
 
 But, if you get an error message like shown in this image below, then follow the process given below the image.
 
@@ -178,7 +178,7 @@ But, if you get an error message like shown in this image below, then follow the
 
  ### Follow this process if you get the error shown in the above image:-
 
-Go back to your Shopify partner account >> navigate to "App distribution" >> All apps >> then click on the custom app you created.
+Go back to your Wix partner account >> navigate to "App distribution" >> All apps >> then click on the custom app you created.
 
 [![app distribution](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/appdistribution-1-1200x545.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/appdistribution-1-1200x545.webp)
 
@@ -193,29 +193,29 @@ After this, you will be redirected to this page, and you have to ignore this pag
 Then, go back to your **Multivendor seller panel** and navigate to the **“**Seller sync app configuration**”** section under the **Configuration** menu.
 
 After filling in all the required details, click on **“Save & Install”**.  
-Once you complete this step, the system redirects you to your Shopify store. Click on the **Install** button, and the system installs the app successfully.
+Once you complete this step, the system redirects you to your Wix store. Click on the **Install** button, and the system installs the app successfully.
 
 [![install ](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/installapp-1200x545.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/installapp-1200x545.webp)
 
  LEGACY WORKFLOW (Old)
 ------------------
-To make the product sync features work, the seller first needs to create a custom app on their Shopify store.
+To make the product sync features work, the seller first needs to create a custom app on their Wix store.
 
-Step 1: The seller needs to log in to their Shopify account and create a custom app from the "apps" section.
+Step 1: The seller needs to log in to their Wix account and create a custom app from the "apps" section.
 
-[![screenshot-sagar-satti-store.myshopify.com-2022.02.09-11_37_35](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.myshopify.com-2022.02.09-11_37_35-1200x581.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.myshopify.com-2022.02.09-11_37_35-1200x581.png)
+[![screenshot-sagar-satti-store.mywix.com-2022.02.09-11_37_35](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.mywix.com-2022.02.09-11_37_35-1200x581.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.mywix.com-2022.02.09-11_37_35-1200x581.png)
 
 Step 2: Click on "create an app" and enter the name of the app.
 
-[![screenshot-sagar-satti-store.myshopify.com-2022.02.09-11_40_42](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.myshopify.com-2022.02.09-11_40_42-1200x581.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.myshopify.com-2022.02.09-11_40_42-1200x581.png)
+[![screenshot-sagar-satti-store.mywix.com-2022.02.09-11_40_42](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.mywix.com-2022.02.09-11_40_42-1200x581.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.mywix.com-2022.02.09-11_40_42-1200x581.png)
 
 After entering the name of the app, click on "Create app".
 
-[![screenshot-sagar-satti-store.myshopify.com-2022.02.09-11_44_40](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.myshopify.com-2022.02.09-11_44_40.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.myshopify.com-2022.02.09-11_44_40.png)
+[![screenshot-sagar-satti-store.mywix.com-2022.02.09-11_44_40](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.mywix.com-2022.02.09-11_44_40.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.mywix.com-2022.02.09-11_44_40.png)
 
 Step 3: After creating the custom app, the seller needs to configure Admin APIs by clicking on "configure Admin API scopes.
 
-[![screenshot-sagar-satti-store.myshopify.com-2022.02.09-11_49_55](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.myshopify.com-2022.02.09-11_49_55-1200x581.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.myshopify.com-2022.02.09-11_49_55-1200x581.png)
+[![screenshot-sagar-satti-store.mywix.com-2022.02.09-11_49_55](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.mywix.com-2022.02.09-11_49_55-1200x581.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.mywix.com-2022.02.09-11_49_55-1200x581.png)
 
 Now, the seller needs to provide the required permission for the custom app.  
   
@@ -259,41 +259,41 @@ _Note: These permissions are mandatory for Sales Channel Configuration._
 
 After providing the required permission, click on Save.
 
-[![screenshot-sagar-satti-store.myshopify.com-2022.02.09-12_06_39](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.myshopify.com-2022.02.09-12_06_39-823x1024.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.myshopify.com-2022.02.09-12_06_39-823x1024.png)
+[![screenshot-sagar-satti-store.mywix.com-2022.02.09-12_06_39](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.mywix.com-2022.02.09-12_06_39-823x1024.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.mywix.com-2022.02.09-12_06_39-823x1024.png)
 
 Once the permissions are saved, the seller will get an option to install the custom app.
 
 The seller needs to install the app by clicking on the "install app" button.
 
-[![screenshot-sagar-satti-store.myshopify.com-2022.02.09-12_13_09](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.myshopify.com-2022.02.09-12_13_09-1200x581.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.myshopify.com-2022.02.09-12_13_09-1200x581.png)
+[![screenshot-sagar-satti-store.mywix.com-2022.02.09-12_13_09](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.mywix.com-2022.02.09-12_13_09-1200x581.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.mywix.com-2022.02.09-12_13_09-1200x581.png)
 
 Step 4: After installing the app, the seller will get the access token, API key, and secret key.
 
 Now, the seller needs to copy the access token, API key, and secret key and paste them into the "seller sync app configuration" on their Multi-vendor seller panel
 
-[![screenshot-sagar-satti-store.myshopify.com-2022.02.09-12_14_16](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.myshopify.com-2022.02.09-12_14_16-1200x801.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.myshopify.com-2022.02.09-12_14_16-1200x801.png)
+[![screenshot-sagar-satti-store.mywix.com-2022.02.09-12_14_16](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.mywix.com-2022.02.09-12_14_16-1200x801.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-sagar-satti-store.mywix.com-2022.02.09-12_14_16-1200x801.png)
 
-NOTE: Ignore the flow explained below, as the private apps are now deprecated by Shopify. Please skip to the "[seller panel](https://webkul.com/blog/seller-shopify-store-connector-multi-vendor-marketplace-for-shopify/#seller-panel)" section below
+NOTE: Ignore the flow explained below, as the private apps are now deprecated by Wix. Please skip to the "[seller panel](https://webkul.com/blog/seller-wix-store-connector-multi-vendor-marketplace-for-wix/#seller-panel)" section below
 
-To make the product sync features work, the sellers first need to create a private app on their respective Shopify stores.
+To make the product sync features work, the sellers first need to create a private app on their respective Wix stores.
 
 Then, the sellers will get all the app details to configure for syncing products with the admin’s store.
 
  How does the Seller Create a Private App? (LEGACY WORKFLOW)
 -----------------------
-To create a Private App, firstly, the seller needs to visit the “**Apps**” section of his/her Shopify Store.
+To create a Private App, firstly, the seller needs to visit the “**Apps**” section of his/her Wix Store.
 
 Then, scrolling down to the bottom, you will get the “**Manage Private Apps**” option. Click on it to create a new Private app.
 
-[![Seller App](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/01/Shopify-1200x576.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/01/Shopify-1200x576.png)
+[![Seller App](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/01/Wix-1200x576.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/01/Wix-1200x576.png)
 
 [**Know how to create a Private App**](https://webkul.com/blog/how-to-create-js-sdk-token/#panel-0)
 
-[![seller shopify store connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/05/screenshot-rohit-jha-store18.myshopify.com-2021.05.17-17_06_49-1200x549.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/05/screenshot-rohit-jha-store18.myshopify.com-2021.05.17-17_06_49-1200x549.png)
+[![seller wix store connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/05/screenshot-rohit-jha-store18.mywix.com-2021.05.17-17_06_49-1200x549.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/05/screenshot-rohit-jha-store18.mywix.com-2021.05.17-17_06_49-1200x549.png)
 
-This way, the seller can create a private app from his/her Shopify store.
+This way, the seller can create a private app from his/her Wix store.
 
-[![seller shopify store connector API](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/05/screenshot-rohit-jha-store18.myshopify.com-2021.05.17-17_02_15-1200x549.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/05/screenshot-rohit-jha-store18.myshopify.com-2021.05.17-17_02_15-1200x549.png)
+[![seller wix store connector API](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/05/screenshot-rohit-jha-store18.mywix.com-2021.05.17-17_02_15-1200x549.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/05/screenshot-rohit-jha-store18.mywix.com-2021.05.17-17_02_15-1200x549.png)
 
 Now, the seller will configure all the details from his seller panel.
 
@@ -329,7 +329,7 @@ Products _**(Read and write)**_
 
  Seller Panel
 --------------
-After installing the custom app on the seller's Shopify store, the seller has got the access token, API key, and secret key, which he/she needs to paste in the "seller sync app configuration".
+After installing the custom app on the seller's Wix store, the seller has got the access token, API key, and secret key, which he/she needs to paste in the "seller sync app configuration".
 
 Seller panel >> configuration >> seller sync app configurations
 
@@ -337,11 +337,11 @@ Seller panel >> configuration >> seller sync app configurations
 
 Enter the access token, API key, and secret key >> save.
 
-[![screenshot-shopify-trunk.webkul.com-2022.02.09-12_36_19](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/apidetails.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/apidetails.webp)
+[![screenshot-wix-trunk.webkul.com-2022.02.09-12_36_19](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/apidetails.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/apidetails.webp)
 
 After saving the details, the seller can now start with importing the products.
 
-[![screenshot-shopify-trunk.webkul.com-2022.02.09-12_44_13](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/importproduct.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/importproduct.webp)
+[![screenshot-wix-trunk.webkul.com-2022.02.09-12_44_13](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/importproduct.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/importproduct.webp)
 
  Admin Panel: Seller Supported App Configuration
 ----------------------
@@ -354,13 +354,13 @@ After saving the details, the seller can now start with importing the products.
 
 **SYNC ONLY PAID ORDERS**
 
-With this configuration, you can sync only paid orders with the seller's Shopify store.
+With this configuration, you can sync only paid orders with the seller's Wix store.
 
 [![download-20-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/synconlypaid.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/synconlypaid.webp)
 
 ### Create Orders on Seller Store
 
-You will now have an option to create orders on your seller's Shopify store.
+You will now have an option to create orders on your seller's Wix store.
 
 For this, Go to Orders>>Order Listing>>View Order>>More Action>>Create Order on Seller Store.
 
@@ -368,19 +368,19 @@ For this, Go to Orders>>Order Listing>>View Order>>More Action>>Create Order on 
 
 [![download-22-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/proceed.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/proceed.webp)
 
-**Note:-** Even, the admin will get a reference order number like below that will be shown order section of seller's Shopify store.
+**Note:-** Even, the admin will get a reference order number like below that will be shown order section of seller's Wix store.
 
 [![screenshot_from_2022_12_27_12_51_33](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/refeorder.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/refeorder.webp)
 
  Manual Sync Orders
 ------------------------
-In case an order is placed on the admin's store and is not synced with the seller's Shopify store then, then seller can sync the order manually from the seller panel.
+In case an order is placed on the admin's store and is not synced with the seller's Wix store then, then seller can sync the order manually from the seller panel.
 
 To sync the order manually, the seller need to visit the Multi-vendor **Seller Panel**\>>Go to **Orders**\>>**View Order**\>>On Order Detail Page-In **More Action**\-Click **Sync Order** button.
 
 [![download-15](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/createordersellerside.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/createordersellerside.webp)
 
-This way, orders can be synced manually with the seller Shopify store connector.
+This way, orders can be synced manually with the seller Wix store connector.
 
  Sync Order Refund
 ---------------
@@ -399,7 +399,7 @@ By enabling this tab, you can sync customer details in order with the seller's s
 
 CASE 1: Sync Customer Details tab is **ON** (**enabled**):
 
-Once a customer places an order, the customer is there on the seller's Shopify store with complete shipping and billing details.
+Once a customer places an order, the customer is there on the seller's Wix store with complete shipping and billing details.
 
 Also, the customers will receive an email from the seller's store regarding the same.
 
@@ -422,7 +422,7 @@ You can configure the settings as per the requirements.
 
  TRACK PRODUCT INVENTORY
 --------------------
-If the admin enables this option from their end, the **inventory tracking status** from the seller’s Shopify store will be synced to the Multivendor Marketplace (MVM).
+If the admin enables this option from their end, the **inventory tracking status** from the seller’s Wix store will be synced to the Multivendor Marketplace (MVM).
 
 Configuration>>Seller Support App Feature>>Product Details Configuration>>Track Product Inventory
 
@@ -438,7 +438,7 @@ So seller can only sync a certain number of images which is set by the Admin.
 
  Import Product Meta Field
 -----------------
-You can now import product meta fields from the seller's Shopify store into your marketplace.
+You can now import product meta fields from the seller's Wix store into your marketplace.
 
 For this, you need to enable the below-given option from the Seller App Configuration>>**Product Details Configuration**.
 
@@ -446,7 +446,7 @@ For this, you need to enable the below-given option from the Seller App Configur
 
 ### Update Product Video
 
-A new option is available that allows you to control whether the product video is updated in the multivendor app when the seller updates the product video in their Shopify store.
+A new option is available that allows you to control whether the product video is updated in the multivendor app when the seller updates the product video in their Wix store.
 
 For this, you need to enable the below-given option from the Seller App Configuration >> **Product Details Configuration**.
 
@@ -454,7 +454,7 @@ For this, you need to enable the below-given option from the Seller App Configur
 
  Manage Product Collection
 ----------------
-A new configuration option has been added to manage whether product Collection updates from the seller’s Shopify store are synced with the Multivendor app.
+A new configuration option has been added to manage whether product Collection updates from the seller’s Wix store are synced with the Multivendor app.
 
 For this, you need to enable the below-given option from the Seller App Configuration >> **Product Details Configuration**.
 
@@ -470,7 +470,7 @@ You can do this by navigating to the **Multivendor Admin Panel >> Configuration 
 ----------------
 If the seller has disabled the Auto Sync New Products Tab:-
 
-Once the seller makes any changes in the products on his/her Shopify store, he/she will get info on the multi-vendor seller dashboard to update all products.
+Once the seller makes any changes in the products on his/her Wix store, he/she will get info on the multi-vendor seller dashboard to update all products.
 
 Now, clicking the “**View the products**” button, redirect your sellers to a page where all the products will be listed that are not yet updated on the admin’s store.
 
@@ -488,7 +488,7 @@ Once processed, the product will get unlisted from this section.
 
 [![Bulk-Product-Update-Details-Seller-•-Multivendor-MarketPlace-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/779363478464.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/779363478464.webp)
 
-Now, before the sellers start importing products from their respective Shopify stores into the app, please ask your sellers to firstly**, Map The Products then, Import Products**.
+Now, before the sellers start importing products from their respective Wix stores into the app, please ask your sellers to firstly**, Map The Products then, Import Products**.
 
  Sales channel configuration : Seller panel
 -------------
@@ -525,7 +525,7 @@ Pic 2
 
  Map Product Type and Collection
 ----------------------
-The seller will have the option to map the admin’s store product type & collection with the product type & collection of their Shopify store.
+The seller will have the option to map the admin’s store product type & collection with the product type & collection of their Wix store.
 
 Note:- Make sure that the admin has restricted the product type & collection from the admin panel. Also, add types and collections to the admin's marketplace.
 
@@ -539,9 +539,9 @@ Now, on the seller panel, here is the option to map product types & collections 
 
 **MAP PRODUCT TYPE**
 -------------------
-Similarly, sellers can map the product type of their respective stores with the product type of your Shopify store.
+Similarly, sellers can map the product type of their respective stores with the product type of your Wix store.
 
-Thus, clicking the Map Type, the seller will have the option to choose once product type from the admin's store and map the same with the product type of his/her Shopify store.
+Thus, clicking the Map Type, the seller will have the option to choose once product type from the admin's store and map the same with the product type of his/her Wix store.
 
 [![Seller-App-Configuration-Details-Seller-•-Multivendor-MarketPlace-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/typemapping.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/typemapping.webp)
 
@@ -549,7 +549,7 @@ Thus, clicking the Map Type, the seller will have the option to choose once prod
 
  Map Product Tags
 ----------------------
-You can now allow sellers to map the product tags of their respective stores with the product tag of your Shopify store.
+You can now allow sellers to map the product tags of their respective stores with the product tag of your Wix store.
 
 [![screenshot-ravikant-sh.webkul.com-2021.07.09-13_00_27](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/tagmapping.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/tagmapping.webp)
 
@@ -565,13 +565,13 @@ The seller can map product tag via CSV file upload.
 ---------------------
 Admin needs to enable this configuration from the **Admin panel > configuration > restrict configuration > enable the restrict product tags tab.**
 
-[![seller shopify store connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/restricttag.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/restricttag.webp)
+[![seller wix store connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/restricttag.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/restricttag.webp)
 
 Once the admin enables this configuration, then the admin can allow or restrict the products tag, **seller wise** at the edit seller section. as shown below.
 
 **Admin panel > seller > seller listing > edit seller.**
 
-[![seller shopify store connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/restricttagseller.webp )](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/restricttagseller.webp )
+[![seller wix store connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/restricttagseller.webp )](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/restricttagseller.webp )
 
 If the above configuration is enabled then the seller needs to do mapping but if the admin disables this tab,
 
@@ -579,9 +579,9 @@ it means the admin allows the seller to import the product along with their prod
 
 The seller will not be able to see the tag mapping option at the time of importing the products if the above tab is disabled.
 
- Import Products from Seller’s Shopify Store
+ Import Products from Seller’s Wix Store
 -----------------
-Now, by clicking on the Import Products button, the seller can import products from his/her Shopify store to the admin’s Shopify store.
+Now, by clicking on the Import Products button, the seller can import products from his/her Wix store to the admin’s Wix store.
 
 Seller will have three methods to import products:-
 
@@ -611,19 +611,19 @@ Now, the admin can view a new menu added under the **Configuration** menu of t
 
 Case 1: Sync Order tab is **OFF**
 
-When the order is placed on the admin's store and **Sync Order** Tab is disabled then, Order will not create on the seller's Shopify store. However inventory will be managed on the seller's store.
+When the order is placed on the admin's store and **Sync Order** Tab is disabled then, Order will not create on the seller's Wix store. However inventory will be managed on the seller's store.
 
 Case 2: Sync Order tab is **ON**
 
-Once an order is placed on the admin's store and **Sync Order** Tab is ON then, the same order will be created on the seller's Shopify store too.
+Once an order is placed on the admin's store and **Sync Order** Tab is ON then, the same order will be created on the seller's Wix store too.
 
 Thus, update inventory and manage product quantity accordingly on the seller's store.
 
-Merchants don't need to update the inventory each time when an order is placed on the admin's Shopify store.
+Merchants don't need to update the inventory each time when an order is placed on the admin's Wix store.
 
 **ORDER CREATION ON SELLER'S STORE**
 
-Once an order is placed on the seller's Shopify store, only product inventory will be managed on the admin end i.e. product quantity gets updated on the admin's store.
+Once an order is placed on the seller's Wix store, only product inventory will be managed on the admin end i.e. product quantity gets updated on the admin's store.
 
 In case any seller's product (listed on the admin's store) is not synced with the seller's store then,
 
@@ -641,7 +641,7 @@ both the admin and the seller can sync products manually from the **Product List
 ------------------
 In case any of your sellers are using a third-party app, Oberlo for drop shipping then,
 
-products synced from Oberlo to seller’s Shopify store can easily be synced with the admin’s store at his store’s primary location.
+products synced from Oberlo to seller’s Wix store can easily be synced with the admin’s store at his store’s primary location.
 
 [![Multivendor Marketplace App for Wix- Seller Product Sync](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Screenshot-54.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Screenshot-54.png)
 
@@ -671,7 +671,7 @@ Accordingly, your seller’s product price calculates once a customer places an 
 
 **PRICE RULE**
 
-In the price rule menu, the seller can create a price rule to manage the price of the product on your Shopify store. The seller has to set the price rule:
+In the price rule menu, the seller can create a price rule to manage the price of the product on your Wix store. The seller has to set the price rule:
 
 *   The seller has to enable or disable the price rule status to configure the settings.
 *   Select the price rule, either to increase or decrease.
@@ -682,7 +682,7 @@ In the price rule menu, the seller can create a price rule to manage the price o
 
  Allow Sellers to Register Webhook
 -------------------
-**PURPOSE**:- The seller requires certain [permission](https://webkul.com/blog/seller-shopify-store-connector-multi-vendor-marketplace-for-shopify/#required-permissions-to-create-a-private-app) to create a private app to make the sync process work.
+**PURPOSE**:- The seller requires certain [permission](https://webkul.com/blog/seller-wix-store-connector-multi-vendor-marketplace-for-wix/#required-permissions-to-create-a-private-app) to create a private app to make the sync process work.
 
 In case the seller has missed enabling any permission and created the private app, still, he/she will 
 
@@ -692,7 +692,7 @@ The seller can visit the **Seller Sync App Configuration** where there is a list
 
 Using the seller store connector, the admin can now allow sellers to view/register webhooks from the seller panels based on the permission provided.
 
-Seller Panel>>Seller Sync App Configuration>>Click **Shopify Webhooks**
+Seller Panel>>Seller Sync App Configuration>>Click **Wix Webhooks**
 
 [![register webhook](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/weebhooks.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/weebhooks.webp)
 
@@ -706,9 +706,9 @@ The seller can unregister/delete webhook and can anytime register it again.
 
  Map Product With Connected Stores
 ---------------------------
-Sellers can now map products with their connected Shopify stores.
+Sellers can now map products with their connected Wix stores.
 
-In case a seller wants to map a product with a specific product of his/her Shopify store, then the variant will be mapped automatically.
+In case a seller wants to map a product with a specific product of his/her Wix store, then the variant will be mapped automatically.
 
 Now, the seller can map the products from the Product Listing>>Edit product>>**Map Product** button.
 
@@ -718,19 +718,19 @@ Clicking the Map Product button, the seller can choose whether to map the produc
 
 [![Screenshot-2020-10-09T172100.279](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/779359619537.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/779359619537.webp)
 
-**On selecting the "Map Product Automatic" option**:- The seller needs to choose a product from his/her Shopify store and then, choose the Map Type as "Map with SKUs" or "Map with Option Name".
+**On selecting the "Map Product Automatic" option**:- The seller needs to choose a product from his/her Wix store and then, choose the Map Type as "Map with SKUs" or "Map with Option Name".
 
 [![Screenshot20-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/779359689126.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/779359689126.webp)
 
 **On selecting "Map Product Manually" option**:-
 
-Once you choose this option, the seller simply needs to select his/her Shopify store product with which you need to map the seller's marketplace product.click the **Submit** button.
+Once you choose this option, the seller simply needs to select his/her Wix store product with which you need to map the seller's marketplace product.click the **Submit** button.
 
 [![Screenshot-2020-10-09T173753.254](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/779359723455.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/779359723455.webp)
 
- Sync Order On Seller Shopify Store
+ Sync Order On Seller Wix Store
 ----------------
-In case the order created in the app, not synced with the seller's Shopify store then, the seller can manually create an order on his/her Shopify store.
+In case the order created in the app, not synced with the seller's Wix store then, the seller can manually create an order on his/her Wix store.
 
 For this, the seller will visit the seller panel>>Order>>Edit Order>>Click the **"Sync Order"** button in the More Action menu.
 
@@ -738,7 +738,7 @@ For this, the seller will visit the seller panel>>Order>>Edit Order>>Click the *
 
  Update Marketplace Shipping Labels
 -----------------
-You can now allow sellers to change the marketplace shipping labels to their respective Shopify store's shipping labels.
+You can now allow sellers to change the marketplace shipping labels to their respective Wix store's shipping labels.
 
 For this, visit the Seller Supported App Configuration & enable the tab.
 
@@ -754,9 +754,9 @@ The seller can enable the option from the Seller Sync App Configuration menu:
 -------------------
 In case you are using the [Multi-location Inventory feature app](/zenith/featured-app/marketplace-miscellaneous-add-ons/multi-location-inventory) along with this connector add-on:-
 
-You can provide an option to let sellers choose the location of which they want to sync the product quantity with your Shopify store.
+You can provide an option to let sellers choose the location of which they want to sync the product quantity with your Wix store.
 
-There will be a list of the seller's Shopify store locations (seller's Shopify-admin) once you enable the tab.  
+There will be a list of the seller's Wix store locations (seller's Wix-admin) once you enable the tab.  
 For this, Go to Multi-vendor **Seller Panel**\>>**Configuration**\>>**Seller Sync App Configuration**.
 
 Now, sellers can enable the location on the seller panel and sync the product's quantity with the admin's marketplace.
@@ -765,7 +765,7 @@ Now, sellers can enable the location on the seller panel and sync the product's 
 
  Inventory Policy Sync
 ----------------------
-With this option, you can now verify the "Continue Selling Out of Stock" option on Shopify and allow customers to purchase the items accordingly.
+With this option, you can now verify the "Continue Selling Out of Stock" option on Wix and allow customers to purchase the items accordingly.
 
 [![Screenshot-2021-10-08T180822.481](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/Screenshot-2021-10-08T180822.481-1200x472.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/Screenshot-2021-10-08T180822.481-1200x472.png)
 
@@ -781,5 +781,5 @@ Thanks for reading this blog!!!
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

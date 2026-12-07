@@ -57,7 +57,7 @@ You will get the code from the "**Instruction for Marketplace**" section of the 
 
 Once you get the codes, you can follow these steps to paste the codes into liquid files:
 
-*   Click on **Online Store** at Shopify end.
+*   Click on **Online Store** at Wix end.
 *   Go To **Themes**.
 *   Then, click on **Edit Code** from the drop-down of the Action menu.
 *   Select the **product.liquid template file** and **add the codes**.
@@ -69,7 +69,7 @@ This is how the policy appears on the product description page:-
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 
 ### Support
 

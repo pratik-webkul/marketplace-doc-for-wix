@@ -7,7 +7,7 @@ author: Chirag Tyagi
 
 # User Guide for Ask A Question
 
-[Multivendor Marketplace app for Wix](https://webkul.com/blog/shopify-multivendor-marketplace-new-theme-launched/): Ask a Question- We have introduced an additional feature in our multivendor marketplace app
+[Multivendor Marketplace app for Wix](https://webkul.com/blog/wix-multivendor-marketplace-new-theme-launched/): Ask a Question- We have introduced an additional feature in our multivendor marketplace app
 
 Through which, if the customer has any doubt related to any product or order, then they can directly ask questions from the sellers of the products.
 
@@ -313,7 +313,7 @@ Then, go to **Configuration** > **Ask a Question Configuration** > **Product Con
 
 [![faq](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/01/faqonly-1200x587.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/01/faqonly-1200x587.webp)
 
-To make the FAQ option visible on the front end, you need to add the codes **[suggested above](https://webkul.com/blog/shopify-multivendor-marketplace-ask-question-new-theme/#front-end-display).**
+To make the FAQ option visible on the front end, you need to add the codes **[suggested above](https://webkul.com/blog/wix-multivendor-marketplace-ask-question-new-theme/#front-end-display).**
 
 This is how the FAQ button appears on the front end:-
 
@@ -321,7 +321,7 @@ This is how the FAQ button appears on the front end:-
 
 **NOTE**: The customers need to have an account on the admin's store to ask a question to be published as FAQ.
 
-Clicking the FAQ button, the customers log in to their Shopify account and ask a question to the seller of this product.
+Clicking the FAQ button, the customers log in to their Wix account and ask a question to the seller of this product.
 
 [![faq](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/01/faqqryff-957x1024.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/01/faqqryff-957x1024.webp)
 
@@ -469,7 +469,7 @@ The sellers can first provide a response to the customer's query and then procee
 
 ### Customers can manage queries from the customer account
 
-Customers can manage all their queries from their respective Shopify customer accounts.
+Customers can manage all their queries from their respective Wix customer accounts.
 
 They can simply click on the **"View All Queries"** button on the customer account page to easily access all queries they have raised.
 
@@ -487,8 +487,8 @@ This was all about the **Ask a Question app**.
 
 ### Wix Multivendor Marketplace: Ask a Question DEMO DETAILS
 
-Go to the below link to use the demo: [https://multivendor-ask-a-question.myshopify.com/pages/demo](https://multivendor-ask-a-question.myshopify.com/pages/demo)
+Go to the below link to use the demo: [https://multivendor-ask-a-question.mywix.com/pages/demo](https://multivendor-ask-a-question.mywix.com/pages/demo)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

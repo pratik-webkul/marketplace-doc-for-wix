@@ -6,9 +6,9 @@ author: Chirag Tyagi
 
 # User Guide for Delivery Boy Integration
 
-**[Delivery boy app by Webkul](https://webkul.com/blog/delivery-boy-app-for-shopify/)** is a simplified solution for admin to add agents as delivery boys, assign orders to them, and track orders assigned for deliveries.
+**[Delivery boy app by Webkul](https://webkul.com/blog/delivery-boy-app-for-wix/)** is a simplified solution for admin to add agents as delivery boys, assign orders to them, and track orders assigned for deliveries.
 
-Now, the **[Delivery boy app by Webkul](https://webkul.com/blog/delivery-boy-app-for-shopify/)** is integrated with the very popular **[Multi-vendor Marketplace app](/zenith/introduction/)** for Wix.
+Now, the **[Delivery boy app by Webkul](https://webkul.com/blog/delivery-boy-app-for-wix/)** is integrated with the very popular **[Multi-vendor Marketplace app](/zenith/introduction/)** for Wix.
 
 By enabling this featured app, the merchant can allow sellers to add warehouses and manage delivery agents and orders for sellers also.
 
@@ -16,7 +16,7 @@ The agents will manage the deliveries via the Android/iOS mobile app.
 
  Additional Features of this App
 -------------
-*   Add delivery agents to manage deliveries for the orders received on your Shopify store.
+*   Add delivery agents to manage deliveries for the orders received on your Wix store.
 *   Agents can easily access the orders received and manage deliveries via the Android/iOS mobile app.
 *   You will have a complete order history to check past deliveries.
 *   The delivery agent can accept/cancel order directly from the app.
@@ -207,11 +207,11 @@ In a similar way, **you can assign all ordered inline items to one delivery age
 --------------
 After assigning the order, the delivery agent can accept or reject the order, pick up the order, deliver the order and see other detail from his mobile app.
 
-[![screenshot_2022_07_01_12_03_50_924_com.shopifydeliveryboy.android](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/07/screenshot_2022_07_01_12_03_50_924_com.shopifydeliveryboy.android-473x1024.jpg)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/07/screenshot_2022_07_01_12_03_50_924_com.shopifydeliveryboy.android-473x1024.jpg)
+[![screenshot_2022_07_01_12_03_50_924_com.wixdeliveryboy.android](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/07/screenshot_2022_07_01_12_03_50_924_com.wixdeliveryboy.android-473x1024.jpg)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/07/screenshot_2022_07_01_12_03_50_924_com.wixdeliveryboy.android-473x1024.jpg)
 
-[![screenshot_2022_07_01_12_04_02_915_com.shopifydeliveryboy.android](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/07/screenshot_2022_07_01_12_04_02_915_com.shopifydeliveryboy.android-473x1024.jpg)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/07/screenshot_2022_07_01_12_04_02_915_com.shopifydeliveryboy.android-473x1024.jpg)
+[![screenshot_2022_07_01_12_04_02_915_com.wixdeliveryboy.android](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/07/screenshot_2022_07_01_12_04_02_915_com.wixdeliveryboy.android-473x1024.jpg)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/07/screenshot_2022_07_01_12_04_02_915_com.wixdeliveryboy.android-473x1024.jpg)
 
-[![screenshot_2022_07_01_12_04_15_844_com.shopifydeliveryboy.android](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/07/screenshot_2022_07_01_12_04_15_844_com.shopifydeliveryboy.android-473x1024.jpg)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/07/screenshot_2022_07_01_12_04_15_844_com.shopifydeliveryboy.android-473x1024.jpg)
+[![screenshot_2022_07_01_12_04_15_844_com.wixdeliveryboy.android](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/07/screenshot_2022_07_01_12_04_15_844_com.wixdeliveryboy.android-473x1024.jpg)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/07/screenshot_2022_07_01_12_04_15_844_com.wixdeliveryboy.android-473x1024.jpg)
 
 When the order is out for delivery then also the admin can track the agent to check that, whether the agent has reached to customer's location or not.
 
@@ -276,7 +276,7 @@ Additionally, you can create a demo for your shop on your mobile phone using the
 
 Now, you can use the app.
 
-This is all about how to allow delivery agents to manage the order process using the app on your Shopify store.
+This is all about how to allow delivery agents to manage the order process using the app on your Wix store.
 
 Let’s understand the delivery agent’s interface i.e. Delivery Boy Mobile App.
 
@@ -339,9 +339,9 @@ After clicking on the prompt, you can install the app on your iOS device.
 
 After installation: Go to **iPhone settings** → **General** → **Device Management** → Select **WEBKUL SOFTWARE PRIVATE LIMITED** → Click **TRUST**
 
-**[GET THE APP](https://apps.shopify.com/delivery-boy) NOW!**
+**[GET THE APP](https://apps.wix.com/delivery-boy) NOW!**
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

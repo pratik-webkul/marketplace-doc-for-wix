@@ -9,7 +9,7 @@ author: Chirag Tyagi
 
 [**Multivendor Marketplace**](/zenith/introduction/) App is here to introduce a new Feature App named **WooCommerce Connector**.
 
-Using this feature app, you can allow your sellers to sync their WooCommerce store's Products with your Shopify Store.
+Using this feature app, you can allow your sellers to sync their WooCommerce store's Products with your Wix Store.
 
 So, if your sellers have their online store on WooCommerce, they can easily import their products into the admin's store.
 
@@ -41,12 +41,12 @@ An email notification will be sent to the sellers for invalid variants in Import
 --------------------
 To import the products from seller's Woocommerce store into your marketplace, please ask your sellers to check if the product is eligible for all the following criteria or not:-
 
-Eligibility for a product to be imported into the multivendor app as well as on Shopify stores:-
+Eligibility for a product to be imported into the multivendor app as well as on Wix stores:-
 
 *   The product should be **published on the seller Woocommerce store**.
 *   The product should be either "**simple**" or "**variable**" product.
-*   There **cannot be more than 3 attributes/options** on a product because Shopify allows only up to 3 options from which you can create different variants.
-*   The number of **variants/variations cannot be more than 100** as Shopify allows only up to 100 variants.
+*   There **cannot be more than 3 attributes/options** on a product because Wix allows only up to 3 options from which you can create different variants.
+*   The number of **variants/variations cannot be more than 100** as Wix allows only up to 100 variants.
 *   The product should not be "**downloadable"** or **"virtual**".
 *   The product should be "**purchasable**" (Product should have quantity OR price).
 *   The Multi-vendor Marketplace app **server IPs must be whitelisted** -
@@ -86,7 +86,7 @@ So, once you click on the Enable button, you need to agree with the charges of U
 
 Now, you need to click on the "Approve Charges" button to approve the charge for this feature app.
 
-[![WooCommerce11](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/09/Demo-Store-Approve-fees-Shopify.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/09/Demo-Store-Approve-fees-Shopify.png)
+[![WooCommerce11](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/09/Demo-Store-Approve-fees-Wix.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/09/Demo-Store-Approve-fees-Wix.png)
 
 Once you will approve the charge, you can view the WooCommerce Connector feature app installed on your Marketplace.
 
@@ -124,7 +124,7 @@ Also, you can restock inventory in the seller's store when an order is refunded 
 
 This way, you can sync the customer details related to the order with the seller's store and also restock the inventory when the order is refunded on admin store.
 
-**Note:-** Once the order is created at the admin Shopify store for the connector product then the same order will be created on the seller's Woocommerce store also.
+**Note:-** Once the order is created at the admin Wix store for the connector product then the same order will be created on the seller's Woocommerce store also.
 
 Even, the admin will get a reference order number like below that will show order section of the seller's Woocommerce store.
 
@@ -138,7 +138,7 @@ Once you enable this feature on your marketplace, a new menu gets added in the c
 
 [![WooCommerce15](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/woocon8.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/woocon8.webp)
 
-Here in this section, Sellers need to provide their respective WooCommerce details so that they can sync their WooCommerce store's products to admin's Shopify Store.
+Here in this section, Sellers need to provide their respective WooCommerce details so that they can sync their WooCommerce store's products to admin's Wix Store.
 
 Your sellers need the following details:
 
@@ -217,7 +217,7 @@ This will be a One to Many Mapping.
 
  How to Add Webhooks?
 ------------------------------------------------------------------
-Once done, Seller needs to register Webhook to update the Product Inventory automatically on Shopify Store once any order is created on his/her WooCommerce Store.
+Once done, Seller needs to register Webhook to update the Product Inventory automatically on Wix Store once any order is created on his/her WooCommerce Store.
 
 In addition to it, if an order is edited/deleted on WooCommerce, the same will be updated/deleted on the Multivendor App too.
 
@@ -233,11 +233,11 @@ Follow the below-given Procedure:
 
 This is the complete configuration of this app.
 
-Once done, let's see how Sellers import Products from WooCommerce Store to admin's Shopify Store.
+Once done, let's see how Sellers import Products from WooCommerce Store to admin's Wix Store.
 
- Import Products from WooCommerce to Shopify
+ Import Products from WooCommerce to Wix
 ----------------------------------------
-Now, after the configuration, sellers can easily sync their WooCommerce Store's products to your Shopify store and thus on Marketplace.
+Now, after the configuration, sellers can easily sync their WooCommerce Store's products to your Wix store and thus on Marketplace.
 
 Once the seller configures WooCommerce details on his/her end, he/she will get an option to **Import Products**.
 
@@ -250,11 +250,11 @@ The seller can click on it to import the products from WooCommerce by using 3 di
 *   **Method 3.** Import Products by Product Slug.  
     Seller can enter the Product's slug and import that product.
 
-**Note:-** Product Slug in WooCommerce is Product Handle in Shopify.
+**Note:-** Product Slug in WooCommerce is Product Handle in Wix.
 
 [![WooCommerce18](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn16.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn16.webp)
 
-In this way, Sellers can import their Woo-Commerce Store's products to admin's Shopify Store.
+In this way, Sellers can import their Woo-Commerce Store's products to admin's Wix Store.
 
 Now, you can view the products in the Product Listing section of their respective panel.
 
@@ -299,5 +299,5 @@ So, this is all about Multivendor Marketplace WooCommerce Connector feature app.
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

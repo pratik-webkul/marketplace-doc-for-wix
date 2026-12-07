@@ -9,7 +9,7 @@ author: Chirag Tyagi
 
 [Multivendor Marketplace](/zenith/introduction/) | **Seller Vacation App** |
 
-The purpose of the **[Multi-vendor Marketplace Seller Vacation App](https://store.webkul.com/Shopify-Multi-Vendor-Marketplace.html) for Wix is to provide the information to the admin as well as to the buyer about the unavailability of the Seller.
+The purpose of the **[Multi-vendor Marketplace Seller Vacation App](https://store.webkul.com/Wix-Multi-Vendor-Marketplace.html) for Wix is to provide the information to the admin as well as to the buyer about the unavailability of the Seller.
 
 So that they can manage the purchase accordingly.
 
@@ -127,5 +127,5 @@ Multivendor Marketplace Seller Vacation Demo Details
 
 Follow the below links and credentials to use the demo of  Multi-vendor Marketplace app:
 
-[https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+[https://webkul.bookingcommerce.com/en/wixsupport](https://webkul.bookingcommerce.com/en/wixsupport)
 

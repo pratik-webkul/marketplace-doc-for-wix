@@ -1,7 +1,7 @@
 # Agent Management for Multivendor Marketplace Documentation
 
 ## Project Overview
-This is the documentation repository for the **Webkul Multivendor Marketplace for Shopify**. The project contains comprehensive documentation for the multivendor marketplace app, including:
+This is the documentation repository for the **Webkul Multivendor Marketplace for Wix**. The project contains comprehensive documentation for the multivendor marketplace app, including:
 
 - Featured app add-ons and pricing
 - Shipping configurations

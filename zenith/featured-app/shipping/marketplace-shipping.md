@@ -15,7 +15,7 @@ Below guidance will help you to know exactly how shipping works in the app & how
 
  **Why Shipping Feature App?**
 -----------------
-As we know by default, the shipping rates are set by the admin on his/her Shopify store which is shown to the customers on the checkout page and the admin can set for seller products also.
+As we know by default, the shipping rates are set by the admin on his/her Wix store which is shown to the customers on the checkout page and the admin can set for seller products also.
 
 But if you want your sellers to add their own shipping rates of their products then we have a featured app named **Shipping**.
 
@@ -25,14 +25,14 @@ In the Multi-vendor Marketplace app, Shipping is set in three ways: Country-wise
 ---------------------
 *   If your seller is shipping in different countries with different shipping rates then, you will choose Country-wise shipping.
 *   In case, your seller is shipping in different countries with the same shipping rate then, you will choose Zone wise shipping as the same shipping will be applied for all the countries added to a zone.
-*   And if your seller wants shipping according to postcode with different shipping rates then, you will choose postcode-wise shipping. To know more about **[postcode-wise shipping](https://webkul.com/blog/postcode-shipping-multi-vendor-marketplace-for-shopify/).**
+*   And if your seller wants shipping according to postcode with different shipping rates then, you will choose postcode-wise shipping. To know more about **[postcode-wise shipping](https://webkul.com/blog/postcode-shipping-multi-vendor-marketplace-for-wix/).**
 
 ### **PLEASE NOTE**
 
-1.  The Shipping feature is available in the Max Plan of Multivendor marketplace app. Also, to make this feature work, you need to have the **“[Real-Time Carrier-Calculated Shipping](https://help.shopify.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)”.**  
+1.  The Shipping feature is available in the Max Plan of Multivendor marketplace app. Also, to make this feature work, you need to have the **“[Real-Time Carrier-Calculated Shipping](https://help.wix.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)”.**  
     
 2.  The shipping Feature app **only supports a single shipping profile and a single location**.  
-    It is **not compatible with multiple shipping profiles** **& also** **with a single shipping profile plus multiple locations**. **[About Shopify Shipping Profiles](https://help.shopify.com/en/manual/shipping/setting-up-and-managing-your-shipping/shipping-profiles)**  
+    It is **not compatible with multiple shipping profiles** **& also** **with a single shipping profile plus multiple locations**. **[About Wix Shipping Profiles](https://help.wix.com/en/manual/shipping/setting-up-and-managing-your-shipping/shipping-profiles)**  
     
 3.  **A new Fulfillment API has been implemented in the multivendor marketplace app. Please update your multivendor marketplace app for the order fulfillment functionality to work.**
 
@@ -62,7 +62,7 @@ Let's understand the step-by-step process to install the Shipping feature app & 
 --------------------
 #### **STEP 1: Shipping Feature App Installation.**
 
-In order to get the app, first, you need to visit the **[Feature App](https://webkul.com/blog/shopify-multivendor-marketplace-feature-apps/#panel-0)** section of the multi-vendor app and search for the Shipping feature app. Now, click the **Enable** button and activate **Shipping**.
+In order to get the app, first, you need to visit the **[Feature App](https://webkul.com/blog/wix-multivendor-marketplace-feature-apps/#panel-0)** section of the multi-vendor app and search for the Shipping feature app. Now, click the **Enable** button and activate **Shipping**.
 
 [![Multi-vendor-Shipping Feature](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/mpshipping.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/mpshipping.webp)
 
@@ -89,7 +89,7 @@ Clicking the Configure Shipping button, you will be redirected to the Global Shi
 
 From the Global Shipping Configuration section, you can select whether you want to add single shipping or Multiple shipping.
 
-Then you need to choose and configure **Country-wise** or **Zone wise,** or **[Postcode shipping.](https://webkul.com/blog/postcode-shipping-multi-vendor-marketplace-for-shopify/)**
+Then you need to choose and configure **Country-wise** or **Zone wise,** or **[Postcode shipping.](https://webkul.com/blog/postcode-shipping-multi-vendor-marketplace-for-wix/)**
 
 ### **Country-wise Shipping**
 
@@ -122,11 +122,11 @@ To configure the Expected Shipping and Delivery Days, follow these steps:
 
 [![screenshot_1683727355304](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/6shippingdeliverydays.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/6shippingdeliverydays.webp)
 
-In order to display the expected shipping and delivery days on the front end, it is necessary to add the relevant section for that specific page through the Shopify backend configuration.
+In order to display the expected shipping and delivery days on the front end, it is necessary to add the relevant section for that specific page through the Wix backend configuration.
 
-To access the required Shopify backend settings, the admin should follow these steps:
+To access the required Wix backend settings, the admin should follow these steps:
 
-*   Go to the Shopify Admin Panel.
+*   Go to the Wix Admin Panel.
 *   Navigate to Online Store.
 *   Select Themes.
 *   Click on Customize button.
@@ -179,7 +179,7 @@ In case you choose **Multiple shipping**, you will have the option to add multip
 
 You need to choose whether you want to display the shipping on the cart page or on the checkout page.
 
-### **[Know About Multiple Shipping](https://webkul.com/blog/shopify-multiple-shipping/)**
+### **[Know About Multiple Shipping](https://webkul.com/blog/wix-multiple-shipping/)**
 
 [![Configuration-Admin-19](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/16createmultipleshipping.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/16createmultipleshipping.webp)
 
@@ -280,7 +280,7 @@ This is the case with **SINGLE SHIPPING** selected from the admin end.
 **Note**:- Until & unless the seller will enable the shipping status from the "**Marketplace Shipping**" as shown below
 
 then the seller won't get the Marketplace shipping option in the Shipping configuration.  
-Even if you have enabled [Multiple Shipping](https://webkul.com/blog/shopify-multiple-shipping/) from the admin panel.
+Even if you have enabled [Multiple Shipping](https://webkul.com/blog/wix-multiple-shipping/) from the admin panel.
 
 [![Shipping-Configuration-Seller-•-Multivendor-MarketPlace-4](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/33mpshipdisable.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/33mpshipdisable.webp)
 
@@ -427,7 +427,7 @@ From here, the seller will view the Shipping Method and Shipping Type selected. 
 
 [![Marketplace-Shipping-Seller-•-Multivendor-MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/52mpshippingview.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/52mpshippingview.webp)
 
-### **[Know How To Create Multiple Shipping](https://webkul.com/blog/shopify-multiple-shipping/)**
+### **[Know How To Create Multiple Shipping](https://webkul.com/blog/wix-multiple-shipping/)**
 
 This way, a seller can set different shipping rates for different countries based on the Price or weight of the product.
 
@@ -775,7 +775,7 @@ Front End
 ---------
 
 **Note** :  
-It is mandatory for customers to have an account on the admin's Shopify store.
+It is mandatory for customers to have an account on the admin's Wix store.
 
 If the customer's address is not added to the store, the customer will be asked to enter a new address first.
 
@@ -833,8 +833,8 @@ Now, scroll down and click the **Edit** button to configure Shipping Label:
 
 **You can refer to** below link to check the demo of the **Shipping Calculator Feature:-**
 
-[https://multivendor-shipping-calculator.myshopify.com/pages/demo-details](https://multivendor-shipping-calculator.myshopify.com/pages/demo-details)
+[https://multivendor-shipping-calculator.mywix.com/pages/demo-details](https://multivendor-shipping-calculator.mywix.com/pages/demo-details)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

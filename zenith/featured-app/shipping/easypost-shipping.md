@@ -19,7 +19,7 @@ NOTE:- This EasyPost shipping feature app is available only with the
 
 Multivendor Max Plan ($100/month). Moreover, you need to enable the **Shipping](/zenith/featured-app/overview)** Add-on for FREE from the ‘Feature Apps’ section of the app.
 
-Also, Access to Shipping requires your Shopify store to be on the plan that supports [**Real-Time Carrier-Calculated Shipping**.](https://help.shopify.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)
+Also, Access to Shipping requires your Wix store to be on the plan that supports [**Real-Time Carrier-Calculated Shipping**.](https://help.wix.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)
 
 EASYPOST SHIPPING FEATURE APP IS AVAILABLE for both **Rate Calculation** and **Fulfillment**.
 
@@ -109,9 +109,9 @@ RECEIVE PARCEL TO YOUR ADDRESS:- In case you want to receive the parcel at your
 -----------------------
 To use this feature add-on, the admin needs to make the **Shipping** **address phone number mandatory** at the time of **checkout**.
 
-To do this, You need to go to Shopify Backend > Settings > Checkout > Under Form Options, make the Shipping address phone number as **Required**.
+To do this, You need to go to Wix Backend > Settings > Checkout > Under Form Options, make the Shipping address phone number as **Required**.
 
-[![J&T Express Shipping](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Shopify-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Shopify-1200x597.png)
+[![J&T Express Shipping](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Wix-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Wix-1200x597.png)
 
  Configuration: SELLER END
 ---------------------------
@@ -191,6 +191,6 @@ That's all about the EasyPost Shipping feature app of the Multi-vendor Marketpla
 
 ### DEMO
 
-Link to check the demo of Multi-vendor Marketplace app for Wix: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Link to check the demo of Multi-vendor Marketplace app for Wix: [https://webkul.bookingcommerce.com/en/wixsupport](https://webkul.bookingcommerce.com/en/wixsupport)
 
 

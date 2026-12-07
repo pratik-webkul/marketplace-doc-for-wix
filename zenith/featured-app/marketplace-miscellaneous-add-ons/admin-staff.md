@@ -7,7 +7,7 @@ author: Chirag Tyagi
 
 # User Guide for Admin Staff
 
-We are here with another feature within [the Multivendor Marketplace App](https://store.webkul.com/Shopify-Multi-Vendor-Marketplace.html) for Wix called "**Admin Staff**".
+We are here with another feature within [the Multivendor Marketplace App](https://store.webkul.com/Wix-Multi-Vendor-Marketplace.html) for Wix called "**Admin Staff**".
 
 It enables the store owner to add members and assign different permissions to them in order to manage activities on admin panel.
 
@@ -115,19 +115,19 @@ Moreover, they can also change their account password as per their preference
 
 That is how, an added staff can manage the admin's account.
 
-Require Login for Shopify App access-
-** Enable this option to restrict Admin/Staff users from accessing the app through Shopify login. Once enabled, they must log in through the Admin Staff Login Panel using their credentials.**
+Require Login for Wix App access-
+** Enable this option to restrict Admin/Staff users from accessing the app through Wix login. Once enabled, they must log in through the Admin Staff Login Panel using their credentials.**
 
 https://cdnblog.webkul.com/blog/wp-content/uploads/2026/09/adminstaff.webp
 
 
-## Require Login for Shopify App Access
+## Require Login for Wix App Access
 
-Enable this option to restrict Admin/Staff users from accessing the app through Shopify login. Once enabled, they must log in through the Admin Staff Login Panel using their credentials.
+Enable this option to restrict Admin/Staff users from accessing the app through Wix login. Once enabled, they must log in through the Admin Staff Login Panel using their credentials.
 
 [![Admin Staff Login Panel](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/09/adminstaff.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/09/adminstaff.webp)
 
 ### Demo Link
 
-[https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+[https://webkul.bookingcommerce.com/en/wixsupport](https://webkul.bookingcommerce.com/en/wixsupport)
 

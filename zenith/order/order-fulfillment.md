@@ -94,7 +94,7 @@ his feature will help both the admin and the seller to manage the fulfillment in
 **USPS Shipping**
 -----------------
 
-The Admin can allow his sellers to ship their products using USPS and can allow them to generate shipping labels automatically using Stamps.com Integrationonce the order gets fulfilled. [Know More](https://webkul.com/blog/shopify-multivendor-marketplace-usps-shipping-new-theme/). -->
+The Admin can allow his sellers to ship their products using USPS and can allow them to generate shipping labels automatically using Stamps.com Integrationonce the order gets fulfilled. [Know More](https://webkul.com/blog/wix-multivendor-marketplace-usps-shipping-new-theme/). -->
 
 **Canada Post Shipping**
 ------------------------
@@ -124,23 +124,23 @@ MultiVendor Marketplace Seller Panel > Orders > Order Listing > View:
 
 The seller can only generate a customer invoice from the Order Details section.
 
-Coming to the Admin end, he can fulfill the order from Shopify backend.
+Coming to the Admin end, he can fulfill the order from Wix backend.
 
-Shopify Backend > Orders > All Orders > Click on the order ID:
+Wix Backend > Orders > All Orders > Click on the order ID:
 
-[![multivendor marketplace 4 Orders Shopify](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Orders-Shopify.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Orders-Shopify.png)
+[![multivendor marketplace 4 Orders Wix](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Orders-Wix.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Orders-Wix.png)
 
 On this page, the Admin will capture the payment & mark the order as fulfilled.
 
-[![multivendor marketplace 4 Orders 1038 Shopify](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Orders-1038-Shopify.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Orders-1038-Shopify.png)
+[![multivendor marketplace 4 Orders 1038 Wix](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Orders-1038-Wix.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Orders-1038-Wix.png)
 
 After clicking on the 'Mark as fulfilled' button, the Admin needs to enter the tracking number & shipping carrier. These are optional fields.
 
-If the Admin is using a carrier other than Shopify Shipping, then he needs to enter the tracking number given by his shipping provider. The tracking URL will appear in the customer's shipping confirmation and shipping update emails.
+If the Admin is using a carrier other than Wix Shipping, then he needs to enter the tracking number given by his shipping provider. The tracking URL will appear in the customer's shipping confirmation and shipping update emails.
 
 To send the shipping information to your customers right after the fulfillment, check the 'Send shipment details to your customers now' option.
 
-[![multivendor marketplace 4 Fulfillment Shopify](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Fulfillment-Shopify.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Fulfillment-Shopify.png)
+[![multivendor marketplace 4 Fulfillment Wix](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Fulfillment-Wix.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Fulfillment-Wix.png)
 
 The fulfillment details will auto-update on both Admin & Seller Panel.
 
@@ -174,4 +174,4 @@ This was all about the Order Fulfillment in MultiVendor Marketplace App.
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)

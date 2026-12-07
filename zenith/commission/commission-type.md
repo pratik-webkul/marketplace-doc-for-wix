@@ -100,4 +100,4 @@ To know more about commissions please also refer the user guide of [commissions]
 
 ### Commission Types Demo Details
 
-Check out: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Check out: [https://webkul.bookingcommerce.com/en/wixsupport](https://webkul.bookingcommerce.com/en/wixsupport)

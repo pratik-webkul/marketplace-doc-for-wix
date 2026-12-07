@@ -9,7 +9,7 @@ author: Chirag Tyagi
 
 Till now you must have switched to the new theme, or some of you have just installed the [Multivendor Marketplace App](/zenith/introduction/) and want to have the "Seller Membership" feature app, then do refer to this.
 
-This feature app allows the Admin/Store Owner to make plans for the Sellers and they need to subscribe to the plan in case they need to publish the products in the Admin Shopify Store.
+This feature app allows the Admin/Store Owner to make plans for the Sellers and they need to subscribe to the plan in case they need to publish the products in the Admin Wix Store.
 
  Features
 -----------------
@@ -93,7 +93,7 @@ While creating a plan, enable **Set Commission by Membership Plan** and enter a 
 
  Restrict Sellers to Add Staff in Membership Plan
 ----------------------
-If using the [Seller Staff App](https://webkul.com/blog/shopify-multivendor-marketplace-app-seller-staff/), restrict staff per membership plan.
+If using the [Seller Staff App](https://webkul.com/blog/wix-multivendor-marketplace-app-seller-staff/), restrict staff per membership plan.
 
 [![Add Membership Plan Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/restrictchanges.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/restrictchanges.webp)
 
@@ -251,5 +251,5 @@ Test with EcPay sandbox:
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

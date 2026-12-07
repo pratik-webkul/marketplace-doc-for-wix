@@ -209,6 +209,6 @@ This feature enables **marketplace owners to incentivize higher seller performan
 ###  Demo
 
 Explore a live demo of the Multivendor Marketplace:  
-[https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+[https://webkul.bookingcommerce.com/en/wixsupport](https://webkul.bookingcommerce.com/en/wixsupport)
 
 ---

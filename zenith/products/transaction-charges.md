@@ -77,7 +77,7 @@ Transaction charges on Seller Panel:
 
 So, this is how the transaction charges will be managed on orders in the Multi-vendor app.
 
-**Don’t Have a Shopify Store? [Create One](https://www.shopify.com/free-trial?ref=webkul)**
+**Don’t Have a Wix Store? [Create One](https://www.wix.com/free-trial?ref=webkul)**
 
 Need Support?
 -------------
@@ -89,5 +89,5 @@ You can also contact at **support@webkul.com** to get proper assistance.
 Thank You for reading this Blog!
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

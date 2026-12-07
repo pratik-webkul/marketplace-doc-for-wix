@@ -19,7 +19,7 @@ You can configure the shipping charges of the product with the same shipping flo
 
 **Important Note**:- “Ecom Express Shipping Feature is available only in the Multivendor Max Plan ($100/month)** Plan **+** You need to enable the “Shipping” Feature App which is **FREE** of cost.”
 
-Please Note:- To make Ecom Express shipping feature work, you need to choose the Shopify store plan which supports the **“Real-Time Carrier-Calculated Shipping”.**
+Please Note:- To make Ecom Express shipping feature work, you need to choose the Wix store plan which supports the **“Real-Time Carrier-Calculated Shipping”.**
 
 THE ECOM EXPRESS SHIPPING FEATURE APP IS AVAILABLE **ONLY FOR FULFILLMENT**.
 
@@ -124,4 +124,4 @@ That is how the Ecom Express Shipping feature app works to manage the order fulf
 
 ### Demo
 
-Please check the Demo here: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Please check the Demo here: [https://webkul.bookingcommerce.com/en/wixsupport](https://webkul.bookingcommerce.com/en/wixsupport)

@@ -9,11 +9,11 @@ author: Chirag Tyagi
 
 [BigCommerce](https://www.bigcommerce.com/), an eCommerce platform that provides software as a service to retailers is now integrated with the Multi-vendor Marketplace app for Wix.
 
-This integration will help the marketplace sellers to connect their BigCommerce stores with the admin’s Shopify store.
+This integration will help the marketplace sellers to connect their BigCommerce stores with the admin’s Wix store.
 
-Using the connector, sellers selling on BigCommerce can auto-sync their products with the admin’s marketplace. Also, the sellers can import their products from BigCommerce to Shopify.
+Using the connector, sellers selling on BigCommerce can auto-sync their products with the admin’s marketplace. Also, the sellers can import their products from BigCommerce to Wix.
 
-Accordingly, inventory will be managed at both ends once an order is created/updated for the seller’s product at BigCommerce or at Shopify.
+Accordingly, inventory will be managed at both ends once an order is created/updated for the seller’s product at BigCommerce or at Wix.
 
 You can enable the **BigCommerce Connector** from the “**Feature App**” section of the app.
 
@@ -41,7 +41,7 @@ From here, you can configure the settings.
 
 [![admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/bigg3.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/bigg3.webp)
 
-**Note:-** Once the order is created at admin shopify store for connector product then same order will be created on seller's bigcommerce store also.
+**Note:-** Once the order is created at admin wix store for connector product then same order will be created on seller's bigcommerce store also.
 
 Even, the admin will get a reference order number like below that will be shown order section of seller's Bigcommerce store.
 
@@ -50,13 +50,13 @@ Even, the admin will get a reference order number like below that will be shown 
 Product PreOrder Configuration
 ------------------------------
 
-We’re excited to introduce a new feature in the **BigCommerce Connector** for the **Shopify Multivendor Marketplace app by Webkul**—**Preorder Data Syncing**.
+We’re excited to introduce a new feature in the **BigCommerce Connector** for the **Wix Multivendor Marketplace app by Webkul**—**Preorder Data Syncing**.
 
-This feature allows merchants to sync product preorder data between BigCommerce and Shopify seamlessly.
+This feature allows merchants to sync product preorder data between BigCommerce and Wix seamlessly.
 
 [![product pre order admin panel ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/bigg5.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/bigg5.webp)
 
-Once enabled, the Multivendor Marketplace App saves the preorder data and automatically syncs it through a metafield on the Shopify admin side.
+Once enabled, the Multivendor Marketplace App saves the preorder data and automatically syncs it through a metafield on the Wix admin side.
 
 [![perorder admin side details](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/08/bigcommconnect.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/08/bigcommconnect.webp)
 
@@ -126,9 +126,9 @@ While creating an API account, enter the details and click the Save button. A po
 
 [![Get access token](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/09/DEMO-STORE-BigCommerce-Control-Panel-3-1200x549.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/09/DEMO-STORE-BigCommerce-Control-Panel-3-1200x549.png)
 
-Seller Importing Products - BigCommerce to Shopify
+Seller Importing Products - BigCommerce to Wix
 -------------------------------------------------
-After all these settings, the seller will proceed to import products from his/her BigCommerce store to the admin’s Shopify store.
+After all these settings, the seller will proceed to import products from his/her BigCommerce store to the admin’s Wix store.
 
 Clicking the **Import Product** button, the seller will have two methods to import products.
 
@@ -167,7 +167,7 @@ Now, enable the checkbox to update sync product’s price at the merchant’s st
 
 Sync Barcode
 ------------------------
-Now the admin can allow their sellers to sync the product's Barcodes (UPC, MPN, GTIN, etc) from their Bigcommerce store to the Admin's Shopify store.
+Now the admin can allow their sellers to sync the product's Barcodes (UPC, MPN, GTIN, etc) from their Bigcommerce store to the Admin's Wix store.
 
 To do this, first Admin needs to enable this Configuration from Admin Panel>> Configuration>> Connector Configuration>>Choose Bigcommerce Connector>>
 
@@ -177,12 +177,12 @@ Enable Product Barcode Option>>Save Changes.
 
 After this is enabled, the seller can select the Barcode( MPN, GTIN, UPC, etc)
 
-that he wants to sync with the Barcode field in Admin Shopify by navigating to Seller Panel>> BigCommerce Configuration>> Select Barcode>>Save.
+that he wants to sync with the Barcode field in Admin Wix by navigating to Seller Panel>> BigCommerce Configuration>> Select Barcode>>Save.
 
 [![bigcom-mpn-seller-side](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/big7.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/big7.webp)
 Demo Details
 ------------
 
-Follow the below link to use the demo of Multi-vendor Marketplace app: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Follow the below link to use the demo of Multi-vendor Marketplace app: [https://webkul.bookingcommerce.com/en/wixsupport](https://webkul.bookingcommerce.com/en/wixsupport)
 
 Thanks for reading !!

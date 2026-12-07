@@ -166,11 +166,11 @@ Now, while adding products to the marketplace (admin panel or seller panel), you
 
 [Know in-depth:](/zenith/configuration/minimum-purchase-quantity)
 
- SHOPIFY-MULTIVENDOR PRODUCT SYNC
+ WIX-MULTIVENDOR PRODUCT SYNC
 -----------------------
-If you make any changes to your products from Shopify end, you need to sync the products each time with the app to reflect the updates made at the multivendor end too.
+If you make any changes to your products from Wix end, you need to sync the products each time with the app to reflect the updates made at the multivendor end too.
 
-_**It is advisable to make any changes in the products at the multivendor end because this way the products get auto-updated at Shopify too. But not vice-versa.**_
+_**It is advisable to make any changes in the products at the multivendor end because this way the products get auto-updated at Wix too. But not vice-versa.**_
 
 Let's see the syncing process.
 
@@ -190,9 +190,9 @@ Go to **multivendor admin panel** > **products** > **product listing** > select 
 
  Sync Orders Updates
 -------------------------------
-When an item is purchased from your Shopify store, the inventory will only be synced with the app if the item is assigned to any seller registered on your marketplace.
+When an item is purchased from your Wix store, the inventory will only be synced with the app if the item is assigned to any seller registered on your marketplace.
 
-Now, to fetch orders into the app, you need to click the Sync Orders button and sync your Shopify orders with the app.
+Now, to fetch orders into the app, you need to click the Sync Orders button and sync your Wix orders with the app.
 
 [![Orders-Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/syncorder.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/syncorder.webp)
 
@@ -234,11 +234,11 @@ Now enter the ALT text and save.
 
 Similarly, you add alt text to multiple images of a product.
 
- IMPORT PRODUCTS FROM SHOPIFY
+ IMPORT PRODUCTS FROM WIX
 -------------------------
 By enabling the import product button from the product section of the configuration,
 
-And then visiting the imported product from Shopify from the main menu will enable the user to import the product either by selecting the period
+And then visiting the imported product from Wix from the main menu will enable the user to import the product either by selecting the period
 
 And entering to and from the date or it can be imported by uploading a CSV.
 
@@ -349,13 +349,13 @@ sellers can now **directly approve their own draft products** without waiting fo
 
 [![draft-product](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/enabledraftproduct.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/enabledraftproduct.webp)
 
- MVM Admin & Seller Draft product Reflected in Shopify's draft product List
+ MVM Admin & Seller Draft product Reflected in Wix's draft product List
 ---------------------------
-[![draft1](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/createdraftproductonshopify.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/createdraftproductonshopify.webp)
+[![draft1](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/createdraftproductonwix.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/createdraftproductonwix.webp)
 
-On admin panel ->Configuration-> Product Configuration then turn on '**CREATE PRODUCT AS DRAFT ON SHOPIFY**' configuration.
+On admin panel ->Configuration-> Product Configuration then turn on '**CREATE PRODUCT AS DRAFT ON WIX**' configuration.
 
-By allowing this configuration, When a product is created as a draft by the admin or seller in MVM, it will automatically appear in your Shopify product list for further editing or publishing.
+By allowing this configuration, When a product is created as a draft by the admin or seller in MVM, it will automatically appear in your Wix product list for further editing or publishing.
 
  Product Preview button for Draft Items (Admin & Seller)
 -----------------------------
@@ -370,9 +370,9 @@ Both MVM admin and seller panels now include a **Preview** **button** for draft 
 
 Now, Products uploaded via CSV by both sellers and admins have option to select product status either as **Draft** status or Active Status.
 
-**Shopify Taxonomy category added to the product form**
+**Wix Taxonomy category added to the product form**
 -------------------
-We've added a new option to the Product form: Shopify Taxonomy Category, making product categorization easier and more accurate.
+We've added a new option to the Product form: Wix Taxonomy Category, making product categorization easier and more accurate.
 
 To display this field in the product form, the Admin can enable the Product taxonomy category config.
 
@@ -390,7 +390,7 @@ Once these steps are completed, the field will appear in the product form.
 
 Additionally, this option has been added to **Dual Sync**.
 
-If the admin wants to sync product categories from **Shopify to Multivendor**, they can go to the **Dual Sync** section and select **Product Taxonomy Category** for syncing.
+If the admin wants to sync product categories from **Wix to Multivendor**, they can go to the **Dual Sync** section and select **Product Taxonomy Category** for syncing.
 
 [![Dual sync](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/producttaxonomydualsync.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/producttaxonomydualsync.webp)
 
@@ -411,5 +411,5 @@ Both the filter and search functionalities also work independently.
 However, admins and sellers can conveniently search using the “Search by” option.
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

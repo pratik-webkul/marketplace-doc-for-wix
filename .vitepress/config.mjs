@@ -4,8 +4,8 @@ import { defineConfig } from 'vitepress'
 export default defineConfig({
   base : '/',
   lang: 'en',
-  title: 'Multivendor Marketplace For Shopify',
-  description: 'This is the documentation regading webkul multivendor marketplace for shopify',
+  title: 'Multivendor Marketplace For Wix',
+  description: 'This is the documentation regading webkul multivendor marketplace for wix',
 markdown: {
   config(md) {
 
@@ -258,17 +258,17 @@ markdown: {
     ['link', { rel: 'icon', href: '/image/favicon.png' }],
     // ['script', { src: '/js/toggle-sidebar.js' }],
     ['script', { src: 'https://webkul.chatwhizz.com/chat-support/js/wk-chat-support.js'}],
-    ['meta', { name: 'title', content: 'Multi-Vendor Marketplace for Shopify' }],
-    ['meta', { name: 'description', content: 'Powerful Multi-Vendor Marketplace solution for Shopify store owners to convert their store into a fully functioning marketplace.' }],
+    ['meta', { name: 'title', content: 'Multi-Vendor Marketplace for Wix' }],
+    ['meta', { name: 'description', content: 'Powerful Multi-Vendor Marketplace solution for Wix store owners to convert their store into a fully functioning marketplace.' }],
     ['meta', { property: 'og:type', content: 'website' }],
-    ['meta', { property: 'og:title', content: 'Multi-Vendor Marketplace for Shopify' }],
-    ['meta', { property: 'og:description', content: 'Powerful Multi-Vendor Marketplace solution for Shopify store owners to convert their store into a fully functioning marketplace.' }],
+    ['meta', { property: 'og:title', content: 'Multi-Vendor Marketplace for Wix' }],
+    ['meta', { property: 'og:description', content: 'Powerful Multi-Vendor Marketplace solution for Wix store owners to convert their store into a fully functioning marketplace.' }],
     ['meta', { property: 'og:image', content: 'https://webkul.com/blog/ogimage/?ogid=MTAwMDIz' }],
     ['meta', { property: 'og:url', content: 'https://marketplace-doc.webkul.com/' }],  
     
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
-    ['meta', { name: 'twitter:title', content: 'Multi-Vendor Marketplace for Shopify' }],
-    ['meta', { name: 'twitter:description', content: 'Powerful Multi-Vendor Marketplace solution for Shopify store owners to convert their store into a fully functioning marketplace.' }],
+    ['meta', { name: 'twitter:title', content: 'Multi-Vendor Marketplace for Wix' }],
+    ['meta', { name: 'twitter:description', content: 'Powerful Multi-Vendor Marketplace solution for Wix store owners to convert their store into a fully functioning marketplace.' }],
     ['meta', { name: 'twitter:image', content: 'https://webkul.com/blog/ogimage/?ogid=MTAwMDIz' }],
   ],
   themeConfig: {
@@ -281,8 +281,8 @@ markdown: {
     nav: [
       // { text: 'Zenith Theme', link: '/zenith/introduction/' },
       { text: 'Webkul', link: 'https://webkul.com/' },
-      { text: 'Get App', link: 'https://apps.shopify.com/multi-vendor-marketplace' },
-      { text: 'Book a Demo', link: 'https://egsma.io/shopify-multivendor-marketplace/' },
+      { text: 'Get App', link: 'https://www.wix.com/app-market/multi-vendor-marketplace' },
+      { text: 'Book a Demo', link: 'https://webkul.bookingcommerce.com/en/wixsupport' },
       { text: 'Support', link: 'https://webkul.uvdesk.com/en/customer/create-ticket/' }
 
     ],
@@ -320,7 +320,7 @@ markdown: {
             { text: 'Product configuration', link: '/zenith/configuration/product-configration' },
             { text: 'Seller configuration', link: '/zenith/configuration/seller-configuration' },
             { text: 'Shipping Calculator', link: '/zenith/configuration/shipping-calculator' },
-            { text: 'Shopify custom apps', link: '/zenith/configuration/shopify-custom-apps' },
+            { text: 'Wix custom apps', link: '/zenith/configuration/wix-custom-apps' },
             // Add more configuration if needed 
           ]
         },
@@ -473,11 +473,11 @@ markdown: {
         //         { text: 'BigCommerce connector', link: '/zenith/featured-app/connector/bigcommerce-connector' },
         //         { text: 'Dytel POS connector', link: '/zenith/featured-app/connector/dytel-pos-connector' },
         //         { text: 'Linnworks connector', link: '/zenith/featured-app/connector/linnworks-connector' },
-        //         { text: 'Seller Shopify store connector', link: '/zenith/featured-app/connector/seller-shopify-store-connector' },
-        //         { text: 'Shopify eBay connector', link: '/zenith/featured-app/connector/shopify-ebay-connector' },
-        //         { text: 'Shopify Etsy connector', link: '/zenith/featured-app/connector/shopify-etsy-connector' },
-        //         { text: 'Shopify Magento connector', link: '/zenith/featured-app/connector/shopify-magento-connector' },
-        //         { text: 'Shopify Prestashop connector', link: '/zenith/featured-app/connector/shopify-prestashop-connector' },
+        //         { text: 'Seller Wix store connector', link: '/zenith/featured-app/connector/seller-wix-store-connector' },
+        //         { text: 'Wix eBay connector', link: '/zenith/featured-app/connector/wix-ebay-connector' },
+        //         { text: 'Wix Etsy connector', link: '/zenith/featured-app/connector/wix-etsy-connector' },
+        //         { text: 'Wix Magento connector', link: '/zenith/featured-app/connector/wix-magento-connector' },
+        //         { text: 'Wix Prestashop connector', link: '/zenith/featured-app/connector/wix-prestashop-connector' },
         //         { text: 'Soopos connector', link: '/zenith/featured-app/connector/soopos-connector' },
         //         { text: 'Squarespace connector', link: '/zenith/featured-app/connector/squarespace-connector' },
         //         { text: 'SquareUp connector', link: '/zenith/featured-app/connector/squareup-connector' },

@@ -21,7 +21,7 @@ This feature will allow you to ship your goods via multiple carrier shipping met
 **ShipStation** feature app is available only with the Multivendor **MAX** **Plan** ($100/month). Moreover, you need to enable the [**Shipping**](/zenith/featured-app/overview) add-on (free) from the 'feature apps' section of the app.
 
   
-Above all, access to Shipping requires your Shopify store to be on the plan that supports **Real-Time Carrier-Calculated Shipping**.
+Above all, access to Shipping requires your Wix store to be on the plan that supports **Real-Time Carrier-Calculated Shipping**.
 
 Also, you can enabled only one shipping method within ShipStation to calculate the shipping rates.
 
@@ -107,11 +107,11 @@ Make **Shipping** **Address Phone Number** Mandatory
 
 To use this feature add-on, the admin needs to make the **Shipping** **address phone number mandatory** at the time of **checkout**.
 
-So, to do this, go to **Shopify Backend** > **Settings** > **Checkout** > Under **Form Options**, make **Shipping** **address phone number** as **Required**:
+So, to do this, go to **Wix Backend** > **Settings** > **Checkout** > Under **Form Options**, make **Shipping** **address phone number** as **Required**:
 
-[![ShipStation integration ( making mobile no required ) ](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Shopify-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Shopify-1200x597.png)
+[![ShipStation integration ( making mobile no required ) ](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Wix-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Wix-1200x597.png)
 
-Shopify Backend (Admin End)
+Wix Backend (Admin End)
 
  Configuration: Seller End
 -------------------
@@ -163,7 +163,7 @@ So, from here, the seller can do the **SHIPPING PACKET CONFIGURATION**:
 
 **NOTE**: It is mandatory to add product weight while creating one.
 
-### Shopify Store Frontend
+### Wix Store Frontend
 
 Likewise, the customer will have an option to select the shipping method as per configured from the backend after entering the information:
 
@@ -351,5 +351,5 @@ The Order page displays inputs for box dimensions, dunnage dimensions, and contr
 [![ord](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/07/ones.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/07/ones.webp)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

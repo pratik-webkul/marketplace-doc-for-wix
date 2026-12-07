@@ -380,7 +380,7 @@ Moreover, you need to select the country and shipping method to fulfill the Prin
 
 Now, proceed to add categories. Go to Producta and choose **Print On Demand Category** sub-menu.
 
-[![screenshot-shopify-trunk.webkul.com-2021.08.20-09_42_05](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/wfxerfcercggrre.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/wfxerfcercggrre.webp)
+[![screenshot-wix-trunk.webkul.com-2021.08.20-09_42_05](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/wfxerfcercggrre.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/wfxerfcercggrre.webp)
 
 Click **Add Category** button and add Print On Demand product category.
 
@@ -406,5 +406,5 @@ That's all.
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

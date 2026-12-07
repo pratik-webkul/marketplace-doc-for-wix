@@ -81,7 +81,7 @@ Copy following code into **cart.liquid (or cart-template.liquid,** if exist) tem
 ```
 To Display Insurance Model at Customers/Order Page, copy the following code as first-line in **customers/order.liquid.**
 ```liquid
-    <header><script src="https://route-cdn.s3.amazonaws.com/route-widget-shopify/route-widget-static.min.js"></script></header>
+    <header><script src="https://route-cdn.s3.amazonaws.com/route-widget-wix/route-widget-static.min.js"></script></header>
 ```
 Copy following code into **customers/order.liquid** template, After your order details tabel code:
 ```liquid
@@ -109,5 +109,5 @@ This is how the Route Insurance Feature App works.
 Demo Details
 ------------
 
-You can check the demo of the Multivendor Marketplace App for Wix: [https://egsma.io/shopify-multivendor-marketplace/pages/seller-profile](https://egsma.io/shopify-multivendor-marketplace/pages/seller-profile)
+You can check the demo of the Multivendor Marketplace App for Wix: [https://webkul.bookingcommerce.com/en/wixsupportpages/seller-profile](https://webkul.bookingcommerce.com/en/wixsupportpages/seller-profile)
 

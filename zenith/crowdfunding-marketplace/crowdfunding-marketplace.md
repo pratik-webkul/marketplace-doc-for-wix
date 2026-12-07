@@ -7,7 +7,7 @@ author: Chirag Tyagi
 # About Crowdfunding Marketplace
 
 
-In days gone by, [Crowdfunding](https://apps.shopify.com/crowd-funding)considered a niche segment within the eCommerce industry. Today, it has evolved into a widely adopted business model that helps entrepreneurs, startups, creators, and businesses bring their ideas to life by connecting directly with supporters and potential customers.
+In days gone by, [Crowdfunding](https://apps.wix.com/crowd-funding)considered a niche segment within the eCommerce industry. Today, it has evolved into a widely adopted business model that helps entrepreneurs, startups, creators, and businesses bring their ideas to life by connecting directly with supporters and potential customers.
 
 With the growing demand for community-driven funding and pre-launch product validation, crowdfunding has become an effective way for businesses to raise capital, build brand awareness, and engage customers even before a product officially launches.
 
@@ -70,7 +70,7 @@ Building a marketplace platform from scratch is way too expensive, time-consumin
 
 For rescue comes the ready-to-use modules. It's best to go for **white label Softwares** as you can turn the platform into your own brand.
 
-To get your website up & running within weeks, go for **SAAS based products**. You don't need a team of developers if you are building up your website using **Shopify**.
+To get your website up & running within weeks, go for **SAAS based products**. You don't need a team of developers if you are building up your website using **Wix**.
 
 They have real-time support to help you on every step.
 
@@ -98,7 +98,7 @@ You need to set up multiple other things before the final launch as well. Once y
 
 ### Crowdfunding X Multi-Vendor Marketplace for Wix
 
-The [Multivendor Marketplace App](https://marketplace-doc.webkul.com/zenith/introduction/) is integrated with the [Crowd Funding App](https://webkul.com/blog/shopify-crowd-funding-app/) for Wix. Using this, you can allow multiple creators to add crowdfunding projects/campaigns and raise funds for the cause.
+The [Multivendor Marketplace App](https://marketplace-doc.webkul.com/zenith/introduction/) is integrated with the [Crowd Funding App](https://webkul.com/blog/wix-crowd-funding-app/) for Wix. Using this, you can allow multiple creators to add crowdfunding projects/campaigns and raise funds for the cause.
 
 Creators can register on your marketplace. From their panel, they just need to add their project title, image, goal amount, duration & description of the campaign.
 
@@ -118,5 +118,5 @@ You can drop your suggestions for further improving this module at support@webk
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

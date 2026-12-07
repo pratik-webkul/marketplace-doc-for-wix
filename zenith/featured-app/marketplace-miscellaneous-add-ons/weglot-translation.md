@@ -60,5 +60,5 @@ So now just change the language of your Multivendor Marketplace app at your conv
 
 ### DEMO
 
-Check out: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Check out: [https://webkul.bookingcommerce.com/en/wixsupport](https://webkul.bookingcommerce.com/en/wixsupport)
 

@@ -7,7 +7,7 @@ author: Chirag Tyagi
 
 # User Guide for How To Add Products
 
-The [**Multi-vendor Marketplace app**](https://marketplace-doc.webkul.com/zenith/introduction/) is dedicated to convert your [Shopify store](https://shopify.com/free-trial?ref=webkul) into a fully-functional marketplace.
+The [**Multi-vendor Marketplace app**](https://marketplace-doc.webkul.com/zenith/introduction/) is dedicated to convert your [Wix store](https://wix.com/free-trial?ref=webkul) into a fully-functional marketplace.
 
 It is a feature-rich eCommerce solution for every merchant to grow-up their online stores.
 
@@ -59,7 +59,7 @@ _However, if the image is smaller than 500kb, the original quality will be retai
 [![upload image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/adp4.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/adp4.webp)
 
 *   Shipping Details:- Enter product **weight**, choose "requires [shipping](/zenith/featured-app/shipping/marketplace-shipping)" in case of normal products & choose a **shipping method** for the product.
-*   Pricing Details:- Enter product **price** & [compare at price](https://help.shopify.com/en/manual/promoting-marketing/discount-codes/sales), if required. Choose to charge tax for the product.
+*   Pricing Details:- Enter product **price** & [compare at price](https://help.wix.com/en/manual/promoting-marketing/discount-codes/sales), if required. Choose to charge tax for the product.
 *   Inventory Details:- Enter **barcode** & product **SKU** to identify & track product inventory or stock.
 
 [![product details](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/adp5.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/adp5.webp)
@@ -262,5 +262,5 @@ Proceed to the **Products** section and select the variant that you wish to add 
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

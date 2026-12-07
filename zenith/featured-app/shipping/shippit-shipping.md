@@ -20,7 +20,7 @@ This feature will allow you to ship your goods via multiple carrier shipping met
 
 The **Shippit** feature app is available only with the Multivendor **MAX** **Plan** ($100/month). Moreover, you need to enable the [**Shipping**](/zenith/featured-app/overview) add-on (free) from the ‘feature apps’ section of the app.
 
-Above all, access to Shipping requires your Shopify store to be on the plan that supports **Real-Time Carrier-Calculated Shipping**.
+Above all, access to Shipping requires your Wix store to be on the plan that supports **Real-Time Carrier-Calculated Shipping**.
 
 Also, you can enable only one shipping method within Shippit to calculate the shipping rates.
 
@@ -136,7 +136,7 @@ Additionally, kindly mark the Required Shipping mandatory for all the products, 
 
 [![Required Shipping](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/12/tets-1200x559.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/12/tets-1200x559.webp)
 
-Shopify Store Frontend
+Wix Store Frontend
 ----------------------
 
 The customers will have the option to choose a shipping method based on the configurations set in the backend after providing their information.
@@ -179,5 +179,5 @@ Additionally, It is the same for the print Manifest, click on Actions > Print Ma
 [![Manifest report](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/12/jkl-3.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/12/jkl-3.webp)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

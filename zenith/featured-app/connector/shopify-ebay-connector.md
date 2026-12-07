@@ -1,25 +1,25 @@
 ---
-title: SHOPIFY EBAY CONNECTOR
-description: SHOPIFY EBAY CONNECTOR
+title: WIX EBAY CONNECTOR
+description: WIX EBAY CONNECTOR
 date: 2025-07-25
 author: Chirag Tyagi
 ---
 
-# User Guide for Shopify Ebay Connector
+# User Guide for Wix Ebay Connector
 
-The Shopify eBay Connector allows sellers to integrate their eBay products into your marketplace, simplifying inventory management across both platforms.
+The Wix eBay Connector allows sellers to integrate their eBay products into your marketplace, simplifying inventory management across both platforms.
 
 You're likely familiar with [eBay](https://www.ebay.com/), a prominent global e-commerce platform where individuals and businesses trade a wide range of goods and services.
 
-If your sellers already have stores on eBay and wish to integrate their eBay products into your marketplace, the **Shopify eBay Connector** feature app is the solution.
+If your sellers already have stores on eBay and wish to integrate their eBay products into your marketplace, the **Wix eBay Connector** feature app is the solution.
 
 Admin can activate this feature by approving an additional charge of up to $200 per month depending on their seller count.
 
 This enables sellers to seamlessly import their eBay store products into the Multivendor Marketplace, ensuring streamlined inventory management across both platforms.
 
-**Note:** Currently, this app supports one-way sync, which means that any product updates made on eBay will reflect in your Shopify store,
+**Note:** Currently, this app supports one-way sync, which means that any product updates made on eBay will reflect in your Wix store,
 
-but changes made in your Shopify store will not update the product details on eBay.
+but changes made in your Wix store will not update the product details on eBay.
 
 However, inventory updates will be synchronized on eBay when an order is placed on the multivendor marketplace.
 
@@ -27,23 +27,23 @@ However, inventory updates will be synchronized on eBay when an order is placed 
 
 Let's delve into the detailed features.
 
-Features of Shopify eBay connector
+Features of Wix eBay connector
 ----------------------------------
 
-1.  **Real-time Inventory Sync:** Ensure your product inventory is always up-to-date between your eBay store and your Shopify marketplace.
+1.  **Real-time Inventory Sync:** Ensure your product inventory is always up-to-date between your eBay store and your Wix marketplace.
 2.  **Custom Pricing Rules:** Set different pricing rules for products imported from eBay to match your marketplace strategy.
 
 Admin End
 ---------
 
-To enable the Shopify eBay Connector feature app, admins can follow these steps within the Multivendor app:
+To enable the Wix eBay Connector feature app, admins can follow these steps within the Multivendor app:
 
-[![feature app Shopify eBay connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/ebayconn1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/ebayconn1.webp)
+[![feature app Wix eBay connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/ebayconn1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/ebayconn1.webp)
 
-[![shopify ebay connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/ebayconnector.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/ebayconnector.webp)
+[![wix ebay connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/ebayconnector.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/ebayconnector.webp)
 
 1.  Navigate to the "**Feature Apps**" section.
-2.  Search for "**Shopify-Ebay Connector** app."
+2.  Search for "**Wix-Ebay Connector** app."
 3.  Click on the "**Enable**" button to activate the feature.
 4.  Now, you will need to choose the plan that suits your requirements.
 5.  Tap "**Agree**" to proceed and approve the additional charge.
@@ -54,22 +54,22 @@ Admin end Configuration
 
 Now let's look at the admin configuration section:
 
-To configure the Shopify eBay Connector feature app on the admin end:
+To configure the Wix eBay Connector feature app on the admin end:
 
-[![connector configuration Shopify eBay connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/ebayconn3.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/ebayconn3.webp)
+[![connector configuration Wix eBay connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/ebayconn3.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/ebayconn3.webp)
 
 1.  Go to your Admin Dashboard.
 2.  Navigate to Configuration.
 3.  Select Connector Configuration.
-4.  In the dropdown menu for the connector feature app, choose "Shopify eBay Connector."
+4.  In the dropdown menu for the connector feature app, choose "Wix eBay Connector."
 
-[![connector feature app Shopify eBay connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/ebayconn4.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/ebayconn4.webp)
+[![connector feature app Wix eBay connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/ebayconn4.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/ebayconn4.webp)
 
 From here, you can enable or disable various tabs and settings within this section as needed. This allows you to customize and manage settings according to your preferences.
 
 You can see the "Allow Seller to Choose Environment" settings.
 
-[![allow seller to choose environment Shopify eBay connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/enviroment-scaled.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/enviroment-scaled.webp)
+[![allow seller to choose environment Wix eBay connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/enviroment-scaled.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/enviroment-scaled.webp)
 
 Admins can enable this option to allow sellers to select between the testing environment and the production environment.
 
@@ -86,7 +86,7 @@ You can choose to:
 *   Charge Tax as on Seller's Store.
 *   Never Charge Tax on Products.
 
-[![charge tax on product Shopify eBay connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/ebayconn6.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/ebayconn6.webp)
+[![charge tax on product Wix eBay connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/ebayconn6.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/ebayconn6.webp)
 
 Once you've made your selection, remember to click on "Save Changes."
 
@@ -97,9 +97,9 @@ Collection Mapping Settings
 
 In the admin panel, there is an additional setting available by navigating to Configuration > Restriction Configuration.
 
-[![restriction configuration Shopify eBay connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/ebayconn7-1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/ebayconn7-1.webp)
+[![restriction configuration Wix eBay connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/ebayconn7-1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/ebayconn7-1.webp)
 
-[![restrict collection Shopify eBay connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/ebayconn8.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/ebayconn8.webp)
+[![restrict collection Wix eBay connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/ebayconn8.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/ebayconn8.webp)
 
 1.  Enable the "Restrict Collection Settings" option.
 2.  Click on "Save Changes."
@@ -111,13 +111,13 @@ Next, let's explore how sellers can manage their configurations to connect their
 Seller end Configuration
 ------------------------
 
-Once the admin installs the Shopify-Ebay Connector feature app within the Multivendor Marketplace App, sellers can access a new sub-menu in their Configuration panel.
+Once the admin installs the Wix-Ebay Connector feature app within the Multivendor Marketplace App, sellers can access a new sub-menu in their Configuration panel.
 
 Sellers can navigate this by following Configuration > eBay Configuration
 
-[![ebay configuration Shopify eBay connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/ebayconfig.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/ebayconfig.webp)
+[![ebay configuration Wix eBay connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/ebayconfig.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/ebayconfig.webp)
 
-To set up the "Shopify eBay Connector App Configuration," sellers need to enter the following details:
+To set up the "Wix eBay Connector App Configuration," sellers need to enter the following details:
 
 *   eBay User Name
 *   App Client ID
@@ -129,12 +129,12 @@ To set up the "Shopify eBay Connector App Configuration," sellers need to enter 
 *   Weight unit of your eBay Store
 *   Currency
 
-[![ebay store details Shopify eBay connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/ebayconfig-1-scaled.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/ebayconfig-1-scaled.webp)
+[![ebay store details Wix eBay connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/ebayconfig-1-scaled.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/ebayconfig-1-scaled.webp)
 
 **Auto-sync Product Configuration**
 -----------------------------------
 
-Auto Sync product configuration makes managing your products easier by automatically adding any new item listed on eBay to your Shopify store.
+Auto Sync product configuration makes managing your products easier by automatically adding any new item listed on eBay to your Wix store.
 
 When a seller adds a product to their connected eBay account, it will be auto-imported on your marketplace
 
@@ -235,9 +235,9 @@ Collection Mapping
 
 Now, the seller can map collections by navigating to the Collection Mapping section.
 
-[![map collection Shopify eBay connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/mapcollection.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/mapcollection.webp)
+[![map collection Wix eBay connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/mapcollection.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/mapcollection.webp)
 
-[![map collection details Shopify eBay connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/maptwo.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/maptwo.webp)
+[![map collection details Wix eBay connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/maptwo.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/maptwo.webp)
 
 To map their collection:
 
@@ -255,7 +255,7 @@ To manage these mappings, you can disable or delete any mapping by clicking on t
 Import Products
 ---------------
 
-To import products from eBay store to Shopify, sellers can follow these steps:
+To import products from eBay store to Wix, sellers can follow these steps:
 
 1.  Go to the Seller Panel.
 2.  Navigate to Configuration > eBay Configuration.
@@ -296,8 +296,8 @@ To edit product details, sellers need to follow these steps:
 5.  Make the necessary changes to the product details.
 6.  Click on "Save."
 
-That’s all about the Shopify eBay Connector Feature App, which allows admins to easily enable their sellers to connect their eBay stores with the admin’s Shopify store.
+That’s all about the Wix eBay Connector Feature App, which allows admins to easily enable their sellers to connect their eBay stores with the admin’s Wix store.
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

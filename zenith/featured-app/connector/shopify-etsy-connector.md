@@ -1,11 +1,11 @@
 ---
-title: SHOPIFY ETSY CONNECTOR
-description: SHOPIFY ETSY CONNECTOR
+title: WIX ETSY CONNECTOR
+description: WIX ETSY CONNECTOR
 date: 2025-07-20
 author: Chirag Tyagi
 ---
 
-# User Guide for Shopify Etsy Connector
+# User Guide for Wix Etsy Connector
 
 With [Multivendor Marketplace](/zenith/introduction/) App, You can convert your store into a marketplace where multiple sellers can register and sell their products all over the globe.
 
@@ -23,7 +23,7 @@ Let's Explore the Features in detail.
 
 ### Additional Features
 
-*   Admin can allow the marketplace sellers to connect their Etsy stores with the admin's Shopify store.
+*   Admin can allow the marketplace sellers to connect their Etsy stores with the admin's Wix store.
 *   Further, the seller will create an app on his/her Etsy store and get the API & Secret key as Etsy store details.
 *   Products created on Etsy can be imported using the product's listing ID(s) with "approval pending state".
 *   The seller can import products in bulk using CSV files having multiple product listing IDs.
@@ -38,10 +38,10 @@ Let's Explore the Features in detail.
 
 ### Limitations of the Etsy Connector app
 
-*   Only Physical products will be imported from Etsy to Shopify.
+*   Only Physical products will be imported from Etsy to Wix.
 *   Variations should be less than OR equal to 100.
 *   The option name should be less than OR equal to 3.
-*   Imported Products will not be updated automatically at the Shopify end.
+*   Imported Products will not be updated automatically at the Wix end.
 *   100 Orders will be imported by selecting "Order Status" and the rest of the orders will be imported by "receipt IDs".
 
 ### Seller End
@@ -50,7 +50,7 @@ To get this feature app, the admin needs to visit the "**Feature Apps**" section
 
 [![S1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/etsyconnector.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/etsyconnector.webp)
 
-In Feature Apps section, Search for "**Shopify-Etsy Connector** app".
+In Feature Apps section, Search for "**Wix-Etsy Connector** app".
 
 Further, click on the "**Install**" button to get this feature app.
 
@@ -75,7 +75,7 @@ Now, he can enable/disable other tabs for this section:
 
 From the Connector Configuration, you can choose how you want to charge taxes on products synced with the seller's Etsy store.
 
-You can choose to charge tax on products. You can select whether the tax rates will be applied from your Shopify store or from the seller's Etsy store.
+You can choose to charge tax on products. You can select whether the tax rates will be applied from your Wix store or from the seller's Etsy store.
 
 Also, You can choose "not to charge taxes" on the products.
 
@@ -89,7 +89,7 @@ And let's see how the Sellers manage the configuration to connect their Etsy sto
 
 [![S2](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/etsycon5.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/etsycon5.webp)
 
-As soon as the admin installs the Shopify-Etsy Connector feature app in the Multivendor Marketplace App. Furthermore, the Configuration menu in the Seller Panel gains a new sub-menu.
+As soon as the admin installs the Wix-Etsy Connector feature app in the Multivendor Marketplace App. Furthermore, the Configuration menu in the Seller Panel gains a new sub-menu.
 
 ### Etsy App Configuration
 
@@ -125,7 +125,7 @@ Clicking on "Tag Mapping," sellers will have the option to map product tags. Sel
 
 Once the Seller authenticates the Etsy Connector app, the system adds an "Import Products" button to the same page.
 
-Further, by clicking on the "Import Product" button, the Seller will get two methods to import his Etsy store's product to Shopify.
+Further, by clicking on the "Import Product" button, the Seller will get two methods to import his Etsy store's product to Wix.
 
 ### **Method 1: Using single or comma-separated Listing ID(s)**
 
@@ -187,12 +187,12 @@ Further, enable the checkbox to update the already synced product’s price at t
 
 This way, sellers can create price rules from their respective seller panels based on which product price of the seller’s store will be calculated at the merchant’s store.
 
-That's all about the Shopify-Etsy Connector Feature App using which the admin can allow his/her sellers to connect their Etsy Store with the admin's Shopify store with ease.
+That's all about the Wix-Etsy Connector Feature App using which the admin can allow his/her sellers to connect their Etsy Store with the admin's Wix store with ease.
 
 Demo Details
 ------------
 
 Moreover, follow the below links and credentials to use the demo of the Multivendor Marketplace app:
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

@@ -1,21 +1,21 @@
 ---
-title: SHOPIFY MAGENTO CONNECTOR
-description: SHOPIFY MAGENTO CONNECTOR
+title: WIX MAGENTO CONNECTOR
+description: WIX MAGENTO CONNECTOR
 date: 2025-07-20
 author: Chirag Tyagi
 ---
 
-# User Guide for Shopify Magento Connector
+# User Guide for Wix Magento Connector
 
-We have now introduced the most awaited feature app i.e. **Shopify-Magento Connector** in [Multivendor Marketplace](/zenith/introduction/) app for Wix.
+We have now introduced the most awaited feature app i.e. **Wix-Magento Connector** in [Multivendor Marketplace](/zenith/introduction/) app for Wix.
 
 The feature app is available for Magento 2.
 
-Using this featured app, you can sellers to connect their Magento store with your Shopify store.
+Using this featured app, you can sellers to connect their Magento store with your Wix store.
 
-Thus, sellers can easily auto-sync their Magento store's products with Shopify. Else, they can import the products from Magento via SKU's CSV file.
+Thus, sellers can easily auto-sync their Magento store's products with Wix. Else, they can import the products from Magento via SKU's CSV file.
 
-Accordingly, manage inventories at both the ends. Once an order is created/updated for the Seller's product at Magento or at Shopify.
+Accordingly, manage inventories at both the ends. Once an order is created/updated for the Seller's product at Magento or at Wix.
 
 You can visit the "**Feature App**" section and approve the additional charge of $25 USD/month and above your current plan of the Multivendor app.
 
@@ -29,20 +29,20 @@ Moreover, Magento is an Open source platform. That is, Seller will get the compl
 
 Let's Explore this Feature App in detail.
 
- Features of Shopify-Magento Connector
+ Features of Wix-Magento Connector
 ------------------------
 *   Admin can allow the marketplace sellers to connect their Magento stores with the admin's store.
 *   Also, products created at Magento and auto-sync is turned "ON" then the product will be created at Multivendor App with "approval pending" state.
 *   The Seller can import products from their Magento store by SKU(s) and by uploading SKU(s) CSV file.
-*   When the synced product will be ordered at Shopify, the same order will be created at Magento end.
-*   Also, when the synced product will be ordered at Magento and that order will be updated at Magento then, Quantity will be managed at Multivendor app as well as Shopify.
-*   When the synced products will be updated at Magento, Products & Variant details with their image will also be updated at the Multivendor app as well as at Shopify end.
-*   Once any product is deleted at Magento, the same product will be deleted at Shopify also.
+*   When the synced product will be ordered at Wix, the same order will be created at Magento end.
+*   Also, when the synced product will be ordered at Magento and that order will be updated at Magento then, Quantity will be managed at Multivendor app as well as Wix.
+*   When the synced products will be updated at Magento, Products & Variant details with their image will also be updated at the Multivendor app as well as at Wix end.
+*   Once any product is deleted at Magento, the same product will be deleted at Wix also.
 *   Moreover, **[Slot Pricing](/zenith/featured-app/marketplace-product-add-ons/slot-pricing) is compatible** with this connector.
 *   Both admin & seller can now sync the seller’s products in any state from the “Product Listing” section of their respective panels.
 *   Also, this feature app is available for Magento 2.
 
-[![Shopify Magento Connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/syncwithsellerstore-1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/syncwithsellerstore-1.webp)
+[![Wix Magento Connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/syncwithsellerstore-1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/syncwithsellerstore-1.webp)
 
  Limitations
 -----------------
@@ -50,17 +50,17 @@ Let's Explore this Feature App in detail.
 *   If the Seller changes the product type other than "Simple" or "Configurable" on Magento store, those products will be disabled at Multivendor App.
 *   Variations should be less than OR equal to 100.
 *   Also, the option name should be less than OR equal to 3.
-*   Visibility of Simple Products created under any Configurable product can be selected as "Not Visible Individually" at Magento end as those products will be imported as Variants at Shopify.
-*   Admin can import maximum of 250 Products at once from Magento to Shopify.
+*   Visibility of Simple Products created under any Configurable product can be selected as "Not Visible Individually" at Magento end as those products will be imported as Variants at Wix.
+*   Admin can import maximum of 250 Products at once from Magento to Wix.
 *   Also, the admin cannot sync the Sales Tax.
 
  How to Activate?
 ------------------
-To activate the Shopify-Magento Connector feature app, first, you need to visit the Feature Apps section of the Multivendor App.
+To activate the Wix-Magento Connector feature app, first, you need to visit the Feature Apps section of the Multivendor App.
 
 [![Admin Dashboard](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/featuredapps.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/featuredapps.webp)
 
-There, you will get the app named “Shopify Magento Connector".
+There, you will get the app named “Wix Magento Connector".
 
 [![Magento Connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/magentoconnector.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/magentoconnector.webp)
 
@@ -120,7 +120,7 @@ You can configure the settings as per the requirements with Seller's Magento sto
 
 [![off](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/magentothird.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/magentothird.webp)
 
-**Note:-** Once the order is created at the admin Shopify store for the connector product then the same order will be created on seller's magento store also.
+**Note:-** Once the order is created at the admin Wix store for the connector product then the same order will be created on seller's magento store also.
 
 Even, the admin will get a reference order number like below that will be shown order section of the seller's magento store.
 
@@ -133,7 +133,7 @@ Even, the admin will get a reference order number like below that will be shown 
 
 [![A1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/magentofourth.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/magentofourth.webp)
 
-Once the admin enables the Shopify-Magento feature app from his/her end, there will be a new sub-menu in the Configuration menu of the Seller Panel i.e. **Magento Configuration**. 
+Once the admin enables the Wix-Magento feature app from his/her end, there will be a new sub-menu in the Configuration menu of the Seller Panel i.e. **Magento Configuration**. 
 
 From this section of the app, Seller will configure all the details related to his Magento store.
 
@@ -164,9 +164,9 @@ Click on Add New Integration.
 
 [![M2](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/12/Screenshot-9.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/12/Screenshot-9.png)
 
-[![Shopify-Magento ](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/12/Screenshot-30-1.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/12/Screenshot-30-1.png)
+[![Wix-Magento ](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/12/Screenshot-30-1.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/12/Screenshot-30-1.png)
 
-[![Shopify-Magento Connector2](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/12/Screenshot-32.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/12/Screenshot-32.png)
+[![Wix-Magento Connector2](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/12/Screenshot-32.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/12/Screenshot-32.png)
 
 Now, enter your Shop Name, Shop Email ID and Password>>Save.
 
@@ -182,7 +182,7 @@ Lastly, get the access token from there and paste it in the "Magento Configurati
 
 This way Magento Seller will get the Access Token.
 
- Import Products from Magento to Shopify
+ Import Products from Magento to Wix
 ------------------------
 If the Seller has enabled the "Auto Sync to seller" tab from "Magento Configuration" section of the Multivendor app,
 
@@ -190,7 +190,7 @@ then once the Seller creates any product at Magento the same will be created at 
 
 [![csv](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/magentosixth.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/magentosixth.webp)
 
-But if the seller wants to import some selected products from his/her Magento store to Shopify then you can achieve it with the "Import Product" option.
+But if the seller wants to import some selected products from his/her Magento store to Wix then you can achieve it with the "Import Product" option.
 
 Now, clicking on the Import Products button, the seller can import the maximum of 250 products at a time via product SKU(s).
 
@@ -233,11 +233,11 @@ Moreover, once the admin enables the product, product will get approved on selle
 
  Orders
 ------------------------
-Once you place an order at the Shopify store for the seller product, you will have the same order on the Magento store also. 
+Once you place an order at the Wix store for the seller product, you will have the same order on the Magento store also. 
 
 Further, manage inventory at both the ends i.e. at Magento as well as at Multivendor App.
 
-**Please Note:-** At Magento, the Order amount visible to the seller will be exclusive of the Taxes applied at Shopify end i.e. Sales Tax will not be synced.
+**Please Note:-** At Magento, the Order amount visible to the seller will be exclusive of the Taxes applied at Wix end i.e. Sales Tax will not be synced.
 
 [![MVO1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/magentotwelve.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/magentotwelve.webp)
 
@@ -256,7 +256,7 @@ Furthermore, Seller can view the complete order updates at his/her Magento Store
 
  Create Price Rule
 ----------------------
-Moreover, you can allow sellers to create price rule to manage product price of their Magento store to the merchant’s Shopify store.
+Moreover, you can allow sellers to create price rule to manage product price of their Magento store to the merchant’s Wix store.
 
 [![Price rule ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/magentothirteen.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/magentothirteen.webp)
 
@@ -276,5 +276,5 @@ That's all about Multivendor Marketplace for Wix-Magento Connector feature app.
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

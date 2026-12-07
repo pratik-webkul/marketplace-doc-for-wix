@@ -118,4 +118,4 @@ Once generated, the seller can view the fulfillment details from the Order detai
 DEMO
 ----
 
-Link to check the demo of Multi-vendor Marketplace app for Wix: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Link to check the demo of Multi-vendor Marketplace app for Wix: [https://webkul.bookingcommerce.com/en/wixsupport](https://webkul.bookingcommerce.com/en/wixsupport)

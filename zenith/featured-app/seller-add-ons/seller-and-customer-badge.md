@@ -154,7 +154,7 @@ Refer:
 Where to find this liquid file?
 -------------------------------
 
-1.  From your **Shopify** **admin**, go to **Online Store** > **Themes**.
+1.  From your **Wix** **admin**, go to **Online Store** > **Themes**.
 2.  Click **Actions** > **Edit code**.
 3.  Further, search for the '**product-template.liquid**' file & paste the code.
 
@@ -164,5 +164,5 @@ This is how the seller badges will look on the product description page:
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

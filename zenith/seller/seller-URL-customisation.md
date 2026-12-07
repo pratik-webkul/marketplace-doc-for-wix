@@ -18,11 +18,11 @@ Steps to Customize Seller Login URL:
 
 ### In case you are using any other Web hosting Services other than Cloudflare
 
-You need to create a CNAME record through your web hosting platform, such as GoDaddy, Shopify, Domain Factory, etc.
+You need to create a CNAME record through your web hosting platform, such as GoDaddy, Wix, Domain Factory, etc.
 
-As an example, we will use Shopify here:
+As an example, we will use Wix here:
 
-Visit your **Shopify backend** > **Setting** \> **Domains**.
+Visit your **Wix backend** > **Setting** \> **Domains**.
 
 Select the Domain.
 
@@ -63,5 +63,5 @@ Next, enter the required details, such as the **Name**, and set the **Target** t
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

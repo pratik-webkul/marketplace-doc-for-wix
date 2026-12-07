@@ -9,7 +9,7 @@ author: Chirag Tyagi
 
 
 
-In our [Multivendor Marketplace app for Wix](https://store.webkul.com/Shopify-Multi-Vendor-Marketplace.html), we have introduced an additional feature name "Multilevel collection"
+In our [Multivendor Marketplace app for Wix](https://store.webkul.com/Wix-Multi-Vendor-Marketplace.html), we have introduced an additional feature name "Multilevel collection"
 
 Which allows the admin to create subcategories of a particular collection for the Product page.
 
@@ -69,4 +69,4 @@ So this way admin, as well as seller, can use Multilevel Collection at the produ
 
 ### DEMO DETAILS
 
-Check out: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Check out: [https://webkul.bookingcommerce.com/en/wixsupport](https://webkul.bookingcommerce.com/en/wixsupport)

@@ -7,7 +7,7 @@ author: Chirag Tyagi
 
 # User Guide for Make An Offer
 
-We are here with another featured app "Make an offer" within the [Multivendor Marketplace for Wix](https://store.webkul.com/Shopify-Multi-Vendor-Marketplace.html).
+We are here with another featured app "Make an offer" within the [Multivendor Marketplace for Wix](https://store.webkul.com/Wix-Multi-Vendor-Marketplace.html).
 
 You can create "Make an Offer" products and get the request quotes from the customers on any of those products within the [Multivendor Marketplace for Wix](/zenith/introduction/).
 
@@ -73,7 +73,7 @@ Once you create the 'Make an Offer' product, the system lists it on the 'Product
 
  Front End Display
 ------------
-In order to apply this “Make an offer” feature on the products, seller end and on the customer end, simply copy and paste the following codes in the respective liquid files on your Shopify store.
+In order to apply this “Make an offer” feature on the products, seller end and on the customer end, simply copy and paste the following codes in the respective liquid files on your Wix store.
 
 1. To display the “Make an offer” button on the front end
 
@@ -357,8 +357,8 @@ Check the Demo
 --------------
 
 Check the Demo of Make an Offer App:  
-[https://multivendor-makeanoffer.myshopify.com/products/travel-bags-1](https://multivendor-makeanoffer.myshopify.com/products/travel-bags-1)
+[https://multivendor-makeanoffer.mywix.com/products/travel-bags-1](https://multivendor-makeanoffer.mywix.com/products/travel-bags-1)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

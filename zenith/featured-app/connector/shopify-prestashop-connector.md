@@ -1,11 +1,11 @@
 ---
-title: SHOPIFY PRESTASHOP CONNECTOR
-description: SHOPIFY PRESTASHOP CONNECTOR
+title: WIX PRESTASHOP CONNECTOR
+description: WIX PRESTASHOP CONNECTOR
 date: 2025-07-20
 author: Chirag Tyagi
 ---
 
-# User Guide for Shopify Prestashop Connector
+# User Guide for Wix Prestashop Connector
 
 [Multivendor Marketplace](/zenith/introduction/overview.html) App for Wix is here with yet another connector. This time it's for the sellers having stores on Prestashop!
 
@@ -13,13 +13,13 @@ If the sellers register on admin's marketplace have their stores on Prestashop a
 
 this can be achieve using **PrestaShop Connector** Feature App.
 
-With Shopify-Prestashop Connector, You as a Store Owner can allow your sellers to import their products from Prestashop to admin's Shopify store.
+With Wix-Prestashop Connector, You as a Store Owner can allow your sellers to import their products from Prestashop to admin's Wix store.
 
 To make this feature work, Seller needs to install a **Module** on Prestashop. Both admin & seller can download the Module from Multivendor App.
 
-After installing the module, Products created on PrestaShop will be auto-update on Shopify while the pre-existing products will be imported within the app.
+After installing the module, Products created on PrestaShop will be auto-update on Wix while the pre-existing products will be imported within the app.
 
-Once the customer orders any imported products on Shopify, the same order will create on Prestashop. And if an order is created on PrestaShop, inventory will be updated on Shopify.
+Once the customer orders any imported products on Wix, the same order will create on Prestashop. And if an order is created on PrestaShop, inventory will be updated on Wix.
 
 To install this feature app, the admin needs to visit the "Feature App" section and approve the charge of $25 USD in addition to the Multivendor App plan.
 
@@ -30,9 +30,9 @@ To install this feature app, the admin needs to visit the "Feature App" section 
 *   Moreover, seller needs to map their Prestashop store's Collection with admin's Store's collection.
 *   the seller can easily enable the auto-sync for the new products.
 *   Also, Seller can map product type & product tags of Prestashop with admin's Store.
-*   When imported product will be ordered on Shopify, the same order will be created on Prestashop.
-*   When imported product will be ordered on Prestashop, inventory will updatevon Shopify.
-*   Once a product is created at PrestaShop, the same will be updated automatically on Shopify as well.
+*   When imported product will be ordered on Wix, the same order will be created on Prestashop.
+*   When imported product will be ordered on Prestashop, inventory will updatevon Wix.
+*   Once a product is created at PrestaShop, the same will be updated automatically on Wix as well.
 *   **[Slot Pricing](/zenith/featured-app/marketplace-product-add-ons/slot-pricing) is compatible** with this connector. 
 *   Both admin & seller can now sync the seller’s products in any state from the “Product Listing” section of their respective panels.
 
@@ -40,15 +40,15 @@ To install this feature app, the admin needs to visit the "Feature App" section 
 
  Limitations
 ---------------------
-*   Sellers can import only Standard Products from PrestaShop to Shopify.  
+*   Sellers can import only Standard Products from PrestaShop to Wix.  
     \-**Simple Product**  
     \-**Product with Combinations**
-*   Admin can import a maximum of 250 Products at once from PrestaShop to Shopify.
+*   Admin can import a maximum of 250 Products at once from PrestaShop to Wix.
 *   Variations should be less than OR equal to 100.
 *   Also, Option name should be less than OR equal to 3.
 *   It is mandatory to enable the visibility of the product available for order on PrestaShop.
 *   Tax & Discounts **can't be manage** on Orders. Thus, the order amount at PrestaShop may differ from the actual order amount visible to the seller on the Multivendor App.
-*   The default currency set on admin's Shopify store and seller's PrestaShop **should be the same**.
+*   The default currency set on admin's Wix store and seller's PrestaShop **should be the same**.
 *   It is mandatory to enable "Guest Checkout" on PrestaShop as customers purchasing imported products on the store will add as "Guest" on PrestaShop.
 
 **Note:-** Suppose a country (where the seller has to ship the order) is disabled from the Countries section of seller's PrestaShop store.**(International>>Locations>>Countries)**.
@@ -102,23 +102,23 @@ order\_histories
 
  How to Install
 ----------------
-Admin can follow below-given steps to install the Shopify-Prestashop Connector App:
+Admin can follow below-given steps to install the Wix-Prestashop Connector App:
 
 **Step 1:** Visit the **Feature Apps** Section.
 
-[![Shopify-Prestashop 1](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/featuredapps.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/featuredapps.webp)
+[![Wix-Prestashop 1](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/featuredapps.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/featuredapps.webp)
 
-**2nd Step:** Filter the Category by "**Connector**" and find the **Shopify PrestaShop Connector** Feature App and Click on the **Enable** button.
+**2nd Step:** Filter the Category by "**Connector**" and find the **Wix PrestaShop Connector** Feature App and Click on the **Enable** button.
 
-[![Shopify-Prestashop Connector 2](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/prestaconnector.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/prestaconnector.webp)
+[![Wix-Prestashop Connector 2](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/prestaconnector.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/prestaconnector.webp)
 
 **Step 3:** Click on the "**Agree**" button and proceed further to **Approve** the Charge.
 
-This way, admin can install the Shopify-Prestashop Connector Feature App.
+This way, admin can install the Wix-Prestashop Connector Feature App.
 
 [![Instruction](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prestashopone.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prestashopone.webp)
 
-As soon as you install the Shopify-Prestashop feature app, You need to share a **Delivery URL,** **SID** and a **Prestashop Module** with your sellers.
+As soon as you install the Wix-Prestashop feature app, You need to share a **Delivery URL,** **SID** and a **Prestashop Module** with your sellers.
 
 Go to the “Instruction for Marketplace” section of the Multivendor app & get the URL and download the module from there.
 
@@ -165,7 +165,7 @@ You can configure the settings as per the requirements with Seller’s PrestaSho
 
 [![off](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/magentothird.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/magentothird.webp)
 
-**Note:-** Once the order is created at the admin Shopify store for the connector product then the same order will be created on seller's Prestashop store also.
+**Note:-** Once the order is created at the admin Wix store for the connector product then the same order will be created on seller's Prestashop store also.
 
 Even, the admin will get a reference order number like below that will be shown the order section of the seller's Prestashop store.
 
@@ -194,7 +194,7 @@ Steps to Upload the Module:
 
 This way, a seller can install the module on his/her PrestaShop and configure it following the given instruction.
 
-As soon as the seller installs the module, the products created at PrestaShop will be auto-updated on Shopify. Seller needs to import the existing products from the app.  
+As soon as the seller installs the module, the products created at PrestaShop will be auto-updated on Wix. Seller needs to import the existing products from the app.  
 
  How to Generate Access Token?
 -----------------------------------
@@ -274,7 +274,7 @@ For **Payment Method Module**, do refer the below-given screenshot:
 By saving the details, Seller will move forward to map Collection, Product Type & Product Tag.
 
 **\-Category Mapping**  
-From this section, Seller will map admin’s pre-defined Shopify store collections with seller’s PrestaShop Collection.
+From this section, Seller will map admin’s pre-defined Wix store collections with seller’s PrestaShop Collection.
 
 **Note**:- Make sure that admin has enabled the “Restrict Collection” tab from MV admin panel.
 
@@ -285,7 +285,7 @@ Clicking on the Map Collection, the seller will get the option to select collect
 [![PrestaShop22](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prestashopseven.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prestashopseven.webp)
 
 **\-Tag Mapping**   
-Seller will map all the Product’s Tags of admin’s Shopify store with the tags of his/her PrestaShop.
+Seller will map all the Product’s Tags of admin’s Wix store with the tags of his/her PrestaShop.
 
 **Note**:- Make sure that admin has enabled the “Restrict Product Tag” tab from MV admin panel.
 
@@ -296,7 +296,7 @@ Clicking on the Map Tags button, Seller will enter the product tag created by ad
 [![PrestaShop 44](http://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prstashopnine.webp)](http://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prstashopnine.webp)
 
 **\-Type Mapping**  
-Seller will map the product type of admin’s Shopify store with product type of his own PrestaShop store. This will be a One to One Mapping.
+Seller will map the product type of admin’s Wix store with product type of his own PrestaShop store. This will be a One to One Mapping.
 
 **Note**:- Make sure that admin has enabled the “Restrict Product Type” tab from MV admin panel.
 
@@ -306,7 +306,7 @@ Moreover, the seller can enable/disable or delete the mapped Product Tag & Produ
 
  Seller Importing Products
 ---------------------------
-As soon as the Seller Configures the PrestaShop details, Seller will get the option to import his/her PrestaShop’s products to admin’s Shopify Store.
+As soon as the Seller Configures the PrestaShop details, Seller will get the option to import his/her PrestaShop’s products to admin’s Wix Store.
 
 Clicking on the “Import Product” button added in the seller panel, Seller can import products using any of the three methods.
 
@@ -321,7 +321,7 @@ Using this method, Seller will enter the range of product IDs of his/her PrestaS
 
 [![PrestaShop55](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prestashopeleven.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prestashopeleven.webp)
 
-This way, Seller can import their PrestaShop Products to admin’s Shopify Store.
+This way, Seller can import their PrestaShop Products to admin’s Wix Store.
 
  Product Listing
 ------------------------
@@ -337,14 +337,14 @@ Once the admin approves the product, the same will reflect at seller side too.
 
  Orders
 ---------------------------
-Once an order is placed at the Shopify store for the seller product, then the same order will be created on PrestaShop also. 
+Once an order is placed at the Wix store for the seller product, then the same order will be created on PrestaShop also. 
 
 Accordingly, inventory will be managed at both the ends i.e. at PrestaShop as well as at Multivendor App.
 
 Once an order is Shipped on PrestaShop, the same will be fulfilled on Multivendor App.  
 An order delivered on PrestaShop will be updated on Multivendor App.
 
-If an order is canceled or refunded on Shopify, the order state will be updated on PrestaShop.Accordingly, you can update the inventory manually on PrestaShop.
+If an order is canceled or refunded on Wix, the order state will be updated on PrestaShop.Accordingly, you can update the inventory manually on PrestaShop.
 
 [![Seller End](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/magentotwelve.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/magentotwelve.webp)
 
@@ -386,7 +386,7 @@ This way, sellers can create price rule from their respective seller panels base
 
  Sync Barcode
 -----------------------
-Now the admin can allow their sellers to sync the product's Barcodes (UPC, MPN, GTIN, etc) from their Prestashop store to the Admin's Shopify store.
+Now the admin can allow their sellers to sync the product's Barcodes (UPC, MPN, GTIN, etc) from their Prestashop store to the Admin's Wix store.
 
 To do this, first Admin needs to enable this Configuration from Admin Panel>> Configuration>> Connector Configuration>>Choose Prestashop Connector>>Enable Product Barcode Option>>Save Changes.
 
@@ -394,19 +394,19 @@ To do this, first Admin needs to enable this Configuration from Admin Panel>> Co
 
 After this is enabled, the seller can select the Barcode( MPN, GTIN, UPC, etc)
 
-That he wants to sync with the Barcode field in Admin Shopify by navigating to Seller Panel>> Prestashop Configuration>> Select Barcode>>Save.
+That he wants to sync with the Barcode field in Admin Wix by navigating to Seller Panel>> Prestashop Configuration>> Select Barcode>>Save.
 
 [![prestashop-seller-panel](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prestashopfifteen.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prestashopfifteen.webp)
 
  Option Name Mapping
 -----------------
-Now admin can map the Prestashop option names with Shopify option names.
+Now admin can map the Prestashop option names with Wix option names.
 
 Admin can do this by navigating to the product listing section in the Admin Panel>>Select the product>>Edit>>Scroll down to the variant details section>> Click on the edit(pencil) icon
 
 [![Prestshop-option-name-mapping](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prestashopsixteen.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prestashopsixteen.webp)
 
-the option names can be then mapped with their desired Shopify option names.
+the option names can be then mapped with their desired Wix option names.
 
 [![option-name-mapping](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prestashopseventeen.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/prestashopseventeen.webp)
 
@@ -441,5 +441,5 @@ the option names can be then mapped with their desired Shopify option names.
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

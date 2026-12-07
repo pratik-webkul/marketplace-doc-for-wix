@@ -279,7 +279,7 @@ Yes, now you and your sellers can add the video on the place of the banner on th
 [![Marketplace100](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellervideo.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellervideo.webp)
 
 Let’s know more about Multivendor Marketplace Seller Profile Video Feature.  
-**[Click here](https://webkul.com/blog/shopify-multivendor-marketplace-seller-profile-video-feature-new-theme/)** for details.
+**[Click here](https://webkul.com/blog/wix-multivendor-marketplace-seller-profile-video-feature-new-theme/)** for details.
 
 Seller Profile Page showing Video Banner:-
 
@@ -322,13 +322,13 @@ Go to the admin panel of the Multi-vendor app.
 *   Visit the **Configuration**.
 *   Click **Instruction for Marketplace**.
 *   Get the option to display the seller's store logo carousel.
-*   Click the "**Generate**" button to generate liquid files on the Shopify end.
+*   Click the "**Generate**" button to generate liquid files on the Wix end.
 
 [![Instruction](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellerlogo.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellerlogo.webp)
 
-This will create a **Seller Listing** section in the theme editor of your Shopify store. So, add it to the homepage and drag & drop the carousel anywhere on the home page.
+This will create a **Seller Listing** section in the theme editor of your Wix store. So, add it to the homepage and drag & drop the carousel anywhere on the home page.
 
-Shopify backend>>Online Stores>>**Theme**\>>**Customize** Theme>>**Add** Section>>Seller Listing appears (Sellers)>>**Add** it to the Homepage.
+Wix backend>>Online Stores>>**Theme**\>>**Customize** Theme>>**Add** Section>>Seller Listing appears (Sellers)>>**Add** it to the Homepage.
 
 [![customize theme](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/Screenshot-26-1200x599.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/Screenshot-26-1200x599.png)
 
@@ -439,11 +439,11 @@ Now, the Admin can see the Seller's "Created Date" and "Last Login" date on the 
 
 [![Seller Edit Page](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/ci8.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/ci8.webp)
 
- **Sync Seller data to Shopify MetaObjects**
+ **Sync Seller data to Wix MetaObjects**
 ------------------------------------
-Admins can now easily sync seller data directly into Shopify using metaobjects.
+Admins can now easily sync seller data directly into Wix using metaobjects.
 
-This feature streamlines seller data management and ensures that all essential information is centrally accessible within the Shopify dashboard.
+This feature streamlines seller data management and ensures that all essential information is centrally accessible within the Wix dashboard.
 
 **How to Enable Seller Data Sync:**
 
@@ -451,18 +451,18 @@ Go to: Admin dashboard>>Configuration>Seller configuration>>Enable Sync seller d
 
 [![Seller data sync](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellersyncdata-3.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellersyncdata-3.webp)
 
-Once enabled, the system will automatically push seller details into Shopify's metaobject section.  
+Once enabled, the system will automatically push seller details into Wix's metaobject section.  
   
 **Note: The new seller created after enabling this configuration will be synced automatically.**
 
-**However, to fetch the details of existing (old) sellers, you'll need to edit and save those sellers again; only then will the data be sent to Shopify.**
+**However, to fetch the details of existing (old) sellers, you'll need to edit and save those sellers again; only then will the data be sent to Wix.**
 
-Where to View Synced Seller Data in Shopify:  
+Where to View Synced Seller Data in Wix:  
 After syncing, the admin can view seller data by navigating to:  
-**Shopify dashboard>>Content>>Metaobject>>Seller**
+**Wix dashboard>>Content>>Metaobject>>Seller**
 
 [![Seller data](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/sellerdata2-1200x569.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/sellerdata2-1200x569.webp)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

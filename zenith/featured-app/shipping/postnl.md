@@ -15,7 +15,7 @@ NOTE:- This PostNL shipping feature app is available only with the
 
 Multivendor **MAX** **Plan** ($100/month). Moreover, you need to enable the **[Shipping](/zenith/featured-app/overview)** Add-on for FREE from the ‘Feature Apps’ section of the app.
 
-MARK:- Access to Shipping requires your Shopify store to be on the plan that supports **Real-Time Carrier-Calculated Shipping**.
+MARK:- Access to Shipping requires your Wix store to be on the plan that supports **Real-Time Carrier-Calculated Shipping**.
 
 This feature app will charge you a minimal amount of **$11 per month** over and above your current Multivendor plan.
 
@@ -138,5 +138,5 @@ That's all about the PostNL Shipping feature App.
 DEMO
 ----
 
-Link to check the demo of Multi-vendor Marketplace app for Wix: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Link to check the demo of Multi-vendor Marketplace app for Wix: [https://webkul.bookingcommerce.com/en/wixsupport](https://webkul.bookingcommerce.com/en/wixsupport)
 

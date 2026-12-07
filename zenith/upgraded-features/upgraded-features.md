@@ -8,7 +8,7 @@ author: Chirag Tyagi
 
 
 
-[Wix Multivendor Marketplace](https://store.webkul.com/Shopify-Multi-Vendor-Marketplace.html) App New & Upgraded Features: Yes, we are updating and introducing new features to our best featured Multivendor Marketplace app for Wix.
+[Wix Multivendor Marketplace](https://store.webkul.com/Wix-Multi-Vendor-Marketplace.html) App New & Upgraded Features: Yes, we are updating and introducing new features to our best featured Multivendor Marketplace app for Wix.
 
 _**Please keep following and tracking this section of ours to know about all the updates in the app.**_
 
@@ -61,7 +61,7 @@ Now, the seller can add up to 5 CC recipients to the order placed email.
 
  Manage Tip on Orders
 ----------------
-Shopify has included an option for customers to add a tip at checkout. **[KNOW MORE](https://help.shopify.com/en/manual/checkout-settings/tips)** Now, you can manage the tip earning in the app.
+Wix has included an option for customers to add a tip at checkout. **[KNOW MORE](https://help.wix.com/en/manual/checkout-settings/tips)** Now, you can manage the tip earning in the app.
 
 Visit the **Seller Payment Configuration** menu of the app and configure if you want to add the tip to the admin's earnings or the seller's earnings.
 
@@ -83,7 +83,7 @@ A customer entered a tip of $10 at the time of order then, the $8 Tip will be ad
 
 the $2 will be added to the Seller B earning i.e. $22 \[$20+$2(Tip)\] goes to seller B.
 
-In case of refund, you can return the tip to the customer from Shopify and update the same in the app.
+In case of refund, you can return the tip to the customer from Wix and update the same in the app.
 
 [![download-17](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/02/download-17-1200x515.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/02/download-17-1200x515.png)
 
@@ -282,7 +282,7 @@ Both admin and sellers can view the order analysis from their respective panels.
 
 [![download-18](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/80653384059.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/80653384059.webp)
 
-**[Know about Fraud Prevention](https://help.shopify.com/en/manual/payments/fraud-prevention)**
+**[Know about Fraud Prevention](https://help.wix.com/en/manual/payments/fraud-prevention)**
 
  Check the Mail Log
 ---------------
@@ -302,7 +302,7 @@ Also Note:- In case you are using other email service provider, you need to cont
 
  Sync Inventory & Image
 ---------------
-In the Multi-vendor Marketplace app, merchant/seller can now **manually sync** the Shopify **product inventory & images** 
+In the Multi-vendor Marketplace app, merchant/seller can now **manually sync** the Wix **product inventory & images** 
 
 with that of the marketplace from the **Edit product** section of their respective panels.
 
@@ -314,17 +314,17 @@ Go to the admin panel>>**Products**\>>Product Listing>>**Edit** product>>Sync In
 
 [![Edit-Product-Admin-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/upgradedfeatureseleven.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/upgradedfeatureseleven.webp)
 
-Click the **Proceed** button and replace the Shopify inventory with the Multi-vendor app inventory.
+Click the **Proceed** button and replace the Wix inventory with the Multi-vendor app inventory.
 
 [![Screenshot-2020-10-26T154051.322](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/upgradedfeaturestwelve.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/upgradedfeaturestwelve.webp)
 
-Similarly, you can replace the Shopify product image with that of the marketplace.
+Similarly, you can replace the Wix product image with that of the marketplace.
 
 [![Screenshot-2020-10-26T163900.975](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/upgradedfeaturesthirteen.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/upgradedfeaturesthirteen.webp)
 
 **SELLER END**
 
-Similarly, the sellers can manually sync the admin's Shopify product inventory & image with the marketplace inventory & product images.
+Similarly, the sellers can manually sync the admin's Wix product inventory & image with the marketplace inventory & product images.
 
 Go to the Seller Panel>>Products>>Product Listing>>Edit Product.
 
@@ -358,7 +358,7 @@ This way, you can add recipients to the emails.
  Seller Store Address in Mail
 ---------------
 
-We are excited to introduce a new enhancement to the **"Customer Items Fulfillment"** email in the **Shopify Multivendor Marketplace** app.
+We are excited to introduce a new enhancement to the **"Customer Items Fulfillment"** email in the **Wix Multivendor Marketplace** app.
 
 With this update, admins can now include detailed **seller store information** in the fulfillment emails sent to customers.
 
@@ -463,7 +463,7 @@ We have added another page **connector field mapping where seller can map the b
 
 [![brand-name](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/upgradedfeaturestwentyseven.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/upgradedfeaturestwentyseven.webp)
 
-**For shopify connector seller brand name field should be mapped with "vendor" field**.
+**For wix connector seller brand name field should be mapped with "vendor" field**.
 
 [![mapping](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/80652073856.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/80652073856.webp)
 
@@ -582,7 +582,7 @@ select the header and footer background color >> click on save button.
 ---------------------------------------------
 Moreover, the sellers can view the list of all the Commissions charged per product from each order.
 
-For this, go to Shopify Multivendor Marketplace Seller Panel > Orders > Commission Listing:
+For this, go to Wix Multivendor Marketplace Seller Panel > Orders > Commission Listing:
 
 [![Commissions Seller • Multivendor MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/upgradedfeaturesthirtysix.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/upgradedfeaturesthirtysix.webp)
 
@@ -730,13 +730,13 @@ To cancel when the seller rejects the order, turn on 'AUTO CANCEL ORDER ON REJEC
 
  Managed "Delivered" order status in MVM
 ------------------------------
-We’ve introduced a new enhancement in our Multi Vendor Marketplace app – **Delivered** status can now be **managed and updated directly within the MVM app**, similar to how Shopify handles order updates.
+We’ve introduced a new enhancement in our Multi Vendor Marketplace app – **Delivered** status can now be **managed and updated directly within the MVM app**, similar to how Wix handles order updates.
 
 Once an order is marked as **fulfilled**, sellers now get the option to **enter delivery details** **manually**.
 
 They can mark the item as “Delivered” and mention the **exact delivery date** using the **"Enter Delivery Details"** action.
 
-This brings better sync between the **Shopify order status** and the **MVM panel**, ensuring transparency and efficiency.
+This brings better sync between the **Wix order status** and the **MVM panel**, ensuring transparency and efficiency.
 
  Add Expected Delivery Date
 ---------------------------------------------
@@ -762,7 +762,7 @@ Note:- The expected delivery date variable is provided for the emails.
 
  Wallet App Compatible with Multi-vendor for Discount via Wallet Feature
 ------------------------------
-You might be using the [Wallet Management app](https://apps.shopify.com/wallet-management) to offer a discount to your customers via Webkul wallet.
+You might be using the [Wallet Management app](https://apps.wix.com/wallet-management) to offer a discount to your customers via Webkul wallet.
 
 Now, if the "**Manage Discount on Orders**" tab is ON from the Seller payment Configuration of the Multi-vendor app then
 
@@ -802,7 +802,7 @@ This is how the "Pay via Wallet" option will appear in the Order Invoice:
 ---------------------------------------------
 You can now allow your sellers to create orders on behalf of your customers in case the seller receives orders via call. You just need to enable the configuration in the app.
 
-**NOTE**:- Please make sure that the Account Email (on Shopify End) and Business Email (in the app) is the same to use the Draft Order feature.
+**NOTE**:- Please make sure that the Account Email (on Wix End) and Business Email (in the app) is the same to use the Draft Order feature.
 
 Login to Multi-vendor Admin Panel>>Go to **Configuration**\>>**Order Configuration**\>>Enable the option "Allow Sellers to create order">>Save Changes.
 
@@ -859,23 +859,23 @@ The configured default image will automatically be used for the custom item when
 ![Custom Product Default Image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/08/customdraft3.webp)
 
 
- Shopify Order Fulfillment Email
+ Wix Order Fulfillment Email
 ---------------------------------------------
-If you don't want customers to receive the order fulfillment emails from Shopify end then,
+If you don't want customers to receive the order fulfillment emails from Wix end then,
 
 here is an option in the app. Please visit the **Order Configuration** menu and disable this tab.
 
 [![Configuration_Admin-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/upgradedfeaturessixtyseven.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/upgradedfeaturessixtyseven.webp)
 
- Create Shopify Private Apps in MVM
+ Create Wix Private Apps in MVM
 ---------------------------------------------
 You can now add a maximum of 5 private apps to the Multi-vendor Marketplace app.
 
-You can create Shopify Private Apps and configure them in the app to resolve the API limit issue.
+You can create Wix Private Apps and configure them in the app to resolve the API limit issue.
 
 NOTE:-  
 From here, you can add **a maximum of 5 private apps** to the multi-vendor app.  
-Firstly, you need to **provide the required permissions** in the Shopify private app.
+Firstly, you need to **provide the required permissions** in the Wix private app.
 
 **PERMISSIONS REQUIRED**
 
@@ -888,26 +888,26 @@ Version Supported:- The webhook API version should be **2020-01**
 
 **MARK:- Be very specific about the permissions. If it is wrong, no data will be updated as no API gets hit.**
 
-To Add a Shopify Private App into the app, you need to visit the admin panel>>Configurations\>>click **Shopify Private App** sub-menu.
+To Add a Wix Private App into the app, you need to visit the admin panel>>Configurations\>>click **Wix Private App** sub-menu.
 
 [![Dashboard-Admin-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/upgradedfeaturessixtyeight.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/upgradedfeaturessixtyeight.webp)
 
-[![Shopify-Private-Apps-Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/upgradedfeaturessixtynine.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/upgradedfeaturessixtynine.webp)
+[![Wix-Private-Apps-Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/upgradedfeaturessixtynine.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/upgradedfeaturessixtynine.webp)
 
-Clicking the Add Shopify Private App button, you need to configure the details such as Private App Name, API key and Secret Key.
+Clicking the Add Wix Private App button, you need to configure the details such as Private App Name, API key and Secret Key.
 
-[![Add-Shopify-Private-App-Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/upgradedfeaturesseventy.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/upgradedfeaturesseventy.webp)
+[![Add-Wix-Private-App-Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/upgradedfeaturesseventy.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/upgradedfeaturesseventy.webp)
 
-Get the details from Shopify Manage Private App section.  
-**HOW TO CREATE PRIVATE APP ON SHOPIFY** and how to get the Admin API Details.
+Get the details from Wix Manage Private App section.  
+**HOW TO CREATE PRIVATE APP ON WIX** and how to get the Admin API Details.
 
-[![prince-store1-Edit-Shopify-MVM-1-Shopify](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/07/prince-store1-Edit-Shopify-MVM-1-Shopify-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/07/prince-store1-Edit-Shopify-MVM-1-Shopify-1200x597.png)
+[![prince-store1-Edit-Wix-MVM-1-Wix](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/07/prince-store1-Edit-Wix-MVM-1-Wix-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/07/prince-store1-Edit-Wix-MVM-1-Wix-1200x597.png)
 
-Also Note:- In case you want to delete the private app on Shopify, firstly you need to delete/disable the same in the app.
+Also Note:- In case you want to delete the private app on Wix, firstly you need to delete/disable the same in the app.
 
 Otherwise, the access token will get expired and no API call gets hit from the Multi-vendor app.
 
-[Explore more about shopify custom/private app in details](/zenith/configuration/shopify-custom-apps.html)
+[Explore more about wix custom/private app in details](/zenith/configuration/shopify-custom-apps.html)
 
  Avalara Avatax
 ------------------------------
@@ -915,8 +915,8 @@ Otherwise, the access token will get expired and no API call gets hit from the M
 
 There are a few restrictions to use this feature:-
 
-*   The merchant needs to install the Avalara Avatax app in the Shopify admin.
-*   The Avalara Avatax is available only with the Shopify Plus plan.
+*   The merchant needs to install the Avalara Avatax app in the Wix admin.
+*   The Avalara Avatax is available only with the Wix Plus plan.
 
 To enable the feature in the app, you need to visit the Product Configuration and enable the option AVALARA AVATAX.
 
@@ -1022,6 +1022,6 @@ A toggle button has been added to the **Listing and Edit pages**, allowing users
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 
 Keep following this blog of ours to know about all the recent updates.

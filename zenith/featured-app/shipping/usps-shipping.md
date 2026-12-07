@@ -9,7 +9,7 @@ author: Chirag Tyagi
 
 Currently, the **USPS App** is not available (****depreciated****).
 
-[Multivendor Marketplace App](https://webkul.com/blog/shopify-multivendor-marketplace-new-theme-launched/) for Wix has now come up with the updated USPS Shipping feature with **Stamps.com Integration.**
+[Multivendor Marketplace App](https://webkul.com/blog/wix-multivendor-marketplace-new-theme-launched/) for Wix has now come up with the updated USPS Shipping feature with **Stamps.com Integration.**
 
 Using this feature, you can allow sellers to ship their products using USPS. Moreover, allow them to generate shipping labels automatically using Stamps.com Integration on order fulfillment.
 
@@ -19,7 +19,7 @@ Please make sure that it is necessary for the admin to have an account on Stamp
 
 This feature of the Multivendor app will charge you an additional amount of USD 11 per month over and above your current Multivendor plan.
 
-Please Note:- To make the USPS shipping feature work, you need to choose the Shopify store plan which supports the **“Real-Time Carrier-Calculated Shipping”.**
+Please Note:- To make the USPS shipping feature work, you need to choose the Wix store plan which supports the **“Real-Time Carrier-Calculated Shipping”.**
 
 ### Additional Features of USPS Shipping
 
@@ -45,7 +45,7 @@ Then, you need to click on the "Enable" button to activate this feature within y
 
 After that, you can click on the "Agree" button and approve the additional charges.
 
-[![Approve charge](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/10/Demo-Store-Approve-fees-Shopify.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/10/Demo-Store-Approve-fees-Shopify.png)
+[![Approve charge](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/10/Demo-Store-Approve-fees-Wix.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/10/Demo-Store-Approve-fees-Wix.png)
 
 In this way, you can enable the USPS shipping feature within your Multivendor App.
 
@@ -179,4 +179,4 @@ DEMO
 
 Follow the below links and credentials to use the demo of the Multi-vendor Marketplace app for Wix:
 
-[https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+[https://webkul.bookingcommerce.com/en/wixsupport](https://webkul.bookingcommerce.com/en/wixsupport)

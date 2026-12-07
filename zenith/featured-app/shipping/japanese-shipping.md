@@ -139,5 +139,5 @@ Once the shipment is completed successfully, the order status will automatically
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/ergwergerg.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/ergwergerg.webp)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

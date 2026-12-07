@@ -7,11 +7,11 @@ author: Chirag Tyagi
 
 # User Guide for Amazon Connector
 
-Do your sellers also have their Amazon stores? If so, here is the solution to enable them to sync their Amazon store products with your Shopify store.
+Do your sellers also have their Amazon stores? If so, here is the solution to enable them to sync their Amazon store products with your Wix store.
 
 Enable the Seller Amazon Store Connector feature app.
 
-If your sellers have Amazon stores and wish to add products from their individual stores to the Admin Shopify Store.
+If your sellers have Amazon stores and wish to add products from their individual stores to the Admin Wix Store.
 
 You can utilize the Seller Amazon Store Connector featured app of the [Multi-vendor Marketplace](/zenith/introduction/overview.html).
 
@@ -57,7 +57,7 @@ You can now choose the product details you wish the seller can manually sync fro
 -------------------
 From the Connector Configuration, you can choose how you want to charge taxes on products synced with the seller’s Amazon store.
 
-You can choose to charge tax on products. You can choose whether to apply the tax rates from your Shopify store or from the seller’s Amazon store.
+You can choose to charge tax on products. You can choose whether to apply the tax rates from your Wix store or from the seller’s Amazon store.
 
 Also, You can choose “not to charge taxes” on the products.
 
@@ -169,7 +169,7 @@ Accordingly, your seller’s product price is calculated once a customer places 
 
 **PRICE RULE**
 
-In the price rule menu, the seller can create a price rule to manage the price of the product on your Shopify store. The seller has to set the price rule:
+In the price rule menu, the seller can create a price rule to manage the price of the product on your Wix store. The seller has to set the price rule:
 
 *   The seller has to enable or disable the price rule status to configure the settings.
 *   Select the price rule, either to increase or decrease.
@@ -179,5 +179,5 @@ In the price rule menu, the seller can create a price rule to manage the price o
 [![screenshot_1697042967585](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/acl.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/acl.webp)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

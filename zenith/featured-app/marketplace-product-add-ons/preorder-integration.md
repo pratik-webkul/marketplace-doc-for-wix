@@ -6,7 +6,7 @@ author: Chirag Tyagi
 
 # User Guide for Preorder Integration
 
-[PreOrder](https://webkul.com/blog/preorder-strategy-2020-rev-up-your-shopify-store-sales/) is a great approach to determine the product in high demand. You can allow pre-order on your marketplace products and earn even before the product release.
+[PreOrder](https://webkul.com/blog/preorder-strategy-2020-rev-up-your-wix-store-sales/) is a great approach to determine the product in high demand. You can allow pre-order on your marketplace products and earn even before the product release.
 
 The [Multi-vendor Marketplace app](/zenith/introduction/) for Wix is now integrated with the Pre-order Controller App.
 
@@ -32,7 +32,7 @@ The sellers can further edit the quantity from the seller panel. Also, disable t
 *   The **Pre-Order feature app** is also **compatible** with the [**Slot Pricing Feature App**](/zenith/featured-app/marketplace-product-add-ons/slot-pricing).
 *   This integration is compatible with the [Split Cart Feature app](/zenith/featured-app/marketplace-miscellaneous-add-ons/split-cart) of the Multi-vendor app.
 
-To make this feature work, you need to install the [Pre-Order Controller app](https://apps.shopify.com/pre-order-by-webkul) to your Shopify store. Once done, you can proceed to configure the settings.
+To make this feature work, you need to install the [Pre-Order Controller app](https://apps.wix.com/pre-order-by-webkul) to your Wix store. Once done, you can proceed to configure the settings.
 
  Admin Configuration
 -----------
@@ -152,13 +152,13 @@ That's all about the admin & the seller end configuration.
 
  Customer End
 --------------------
-To show the preorder details on your storefront, you need to **add the codes to the suggested liquid files**. **[CHECK THE COMPLETE GUIDE](https://webkul.com/blog/shopify-pre-order/#configure-front-end)**.
+To show the preorder details on your storefront, you need to **add the codes to the suggested liquid files**. **[CHECK THE COMPLETE GUIDE](https://webkul.com/blog/wix-pre-order/#configure-front-end)**.
 
 This is how the PreOrder Product appears on the product page:-
 
 [![Prorder product](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/11/Screenshot-2020-11-06T115316.893.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/11/Screenshot-2020-11-06T115316.893.png)
 
-Moreover, you can create a navigation menu from your Shopify end to list all your seller's preorder products on a single page.
+Moreover, you can create a navigation menu from your Wix end to list all your seller's preorder products on a single page.
 
 Once the customer order any product, he/she can view all the details in the “My Account” section.
 
@@ -176,5 +176,5 @@ That's all about the Multi-vendor Marketplace PreOrder Integration.
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

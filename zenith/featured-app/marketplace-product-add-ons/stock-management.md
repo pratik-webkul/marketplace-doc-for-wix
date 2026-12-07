@@ -90,7 +90,7 @@ Once the Order gets fulfilled, the details will be shown like this:-
 **Points To Be Noted:-**
 
 *   As per the Shipping Cost Distribution Configuration (Payment Configuration):- If the admin will fulfill any respective product's order then the admin will get the shipping cost. If the seller will fulfill any respective product's order then the shipping cost goes to the seller.
-*   In case of specific product fulfillment, if the admin fulfills any product's order from Shopify then, the complete order fulfillment will be managed by the admin only from Shopify end.
+*   In case of specific product fulfillment, if the admin fulfills any product's order from Wix then, the complete order fulfillment will be managed by the admin only from Wix end.
 
 You will have the Fulfillment Request menu on sellers menu as shown in the screenshot below:
 
@@ -198,7 +198,7 @@ Here admin would be able to see the order status and other details as shown belo
 
 [![list](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601632987.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601632987.webp)
 
- Shopify Store Front
+ Wix Store Front
 -------------
 If the seller selects the product "fulfilled by the admin" then it will be shown on the product page.  
 Please refer to the screenshot below:  
@@ -207,5 +207,5 @@ Please refer to the screenshot below:
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

@@ -6,7 +6,7 @@ author: Chirag Tyagi
 
 # User Guide for Easy Group Buy App
 
-The [Easy Group Buy app](https://webkul.com/blog/shopify-group-buy-app-documentaion/) is now integrated with the [Multi-vendor Marketplace App](/zenith/introduction/) for Wix.
+The [Easy Group Buy app](https://webkul.com/blog/wix-group-buy-app-documentaion/) is now integrated with the [Multi-vendor Marketplace App](/zenith/introduction/) for Wix.
 
 Enabling this feature app, you can allow the customer to create a group or join the existing groups to purchase the products at a discounted price.
 
@@ -27,18 +27,18 @@ First, the admin needs to enable the Easy Group buy feature app by navigating to
 
 [![Enable group buy feature app](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/esygrp1773291945371.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/esygrp1773291945371.webp)
 
-If you haven’t already installed the [Easy Group Buying app for Wix](https://webkul.com/blog/shopify-group-buy-app-documentaion/) you need to install it before enabling this feature application.
+If you haven’t already installed the [Easy Group Buying app for Wix](https://webkul.com/blog/wix-group-buy-app-documentaion/) you need to install it before enabling this feature application.
 
 
 [![enable group buy feature app](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/esygrp1773292013840.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/esygrp1773292013840.webp)
 
- **Admin Shopify Configuration:**
+ **Admin Wix Configuration:**
 --------------------
-For Admin Shopify end-related configuration Kindly refer to the user guide: [**Admin Shopify Documentation**](https://webkul.com/blog/shopify-group-buy-app-documentaion/)
+For Admin Wix end-related configuration Kindly refer to the user guide: [**Admin Wix Documentation**](https://webkul.com/blog/wix-group-buy-app-documentaion/)
 
 ### **Code Pasting for Online Store 2.0**
 
-If you are using [Online Store 2.0](https://www.shopify.com/partners/blog/shopify-online-store) (e.g., Dawn), **you will need** to follow the steps to add the codes.
+If you are using [Online Store 2.0](https://www.wix.com/partners/blog/wix-online-store) (e.g., Dawn), **you will need** to follow the steps to add the codes.
 
 **To display** the “Group Buy” widget on the product page, you can use either of the following methods:
 
@@ -109,7 +109,7 @@ Clicking the Create Group button, the customer will enter the group name, ente
 
  **Customer end**
 ---------------
-For customer end-related details kindly refer to this link: [Customer End- User Guide](https://webkul.com/blog/shopify-group-buy-app-documentaion/#customer-end)
+For customer end-related details kindly refer to this link: [Customer End- User Guide](https://webkul.com/blog/wix-group-buy-app-documentaion/#customer-end)
 
  Seller Panel
 ------------
@@ -131,5 +131,5 @@ You can access groups by navigating to Product >> Group Buy Groups.
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

@@ -7,13 +7,13 @@ author: Chirag Tyagi
 
 # User Guide for Soopos Connector
 
-The [Multi-vendor Marketplace](https://webkul.com/blog/shopify-multivendor-marketplace-new-theme-launched/) app has come up with yet another connector add-on i.e. **SooPOS Connector**.
+The [Multi-vendor Marketplace](https://webkul.com/blog/wix-multivendor-marketplace-new-theme-launched/) app has come up with yet another connector add-on i.e. **SooPOS Connector**.
 
-SooPOS \[Shopify+POS\] is a perfect Shopify POS inventory order management solution for online stores. **[Learn](https://soopos.com/)**
+SooPOS \[Wix+POS\] is a perfect Wix POS inventory order management solution for online stores. **[Learn](https://soopos.com/)**
 
-SooPOS connector helps to get the seller's products synced with the merchant's store if the seller's shop name will match the "vendor" field of the "Add Product" section of Shopify.
+SooPOS connector helps to get the seller's products synced with the merchant's store if the seller's shop name will match the "vendor" field of the "Add Product" section of Wix.
 
-Moreover, if the merchant will edit those SooPOS products from Shopify end then, the changes will get updated automatically in the multivendor app.
+Moreover, if the merchant will edit those SooPOS products from Wix end then, the changes will get updated automatically in the multivendor app.
 
 You can enable the **SooPOS connector** from the “**Feature App**” section of the app.
 
@@ -27,7 +27,7 @@ The connector will work with newly added products, if the below three important 
 
 1.  The sellers need to enable the "SooPOS Configuration" from their respective seller panels.
 2.  SooPOS tag must be assigned to the SooPOS products.
-3.  The seller shop name on the marketplace should match the "vendor" field under the "Add Product" section of your Shopify store.
+3.  The seller shop name on the marketplace should match the "vendor" field under the "Add Product" section of your Wix store.
 
 ### How to Activate?
 
@@ -59,28 +59,28 @@ Now, the merchant can import products with "SooPOS Tag" to the app, and then, th
 
 _**Please Note: It will work on newly added products only. For Old products, the Merchant needs to manually assign the products to sellers.**_
 
-[**Learn How To Import Products from Shopify To App**](https://webkul.com/blog/importing-products-from-shopify-to-multivendor-marketplace/)
+[**Learn How To Import Products from Wix To App**](https://webkul.com/blog/importing-products-from-wix-to-multivendor-marketplace/)
 
 **Before You Import Products:-**
 
 Make Sure the **"SooPOS" Tag i**s available on **the products** that you are going to import to the app.
 
-[![ravikant-store1-Products-Cup-Cake-Shopify](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/09/ravikant-store1-Products-Cup-Cake-Shopify-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/09/ravikant-store1-Products-Cup-Cake-Shopify-1200x597.png)
+[![ravikant-store1-Products-Cup-Cake-Wix](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/09/ravikant-store1-Products-Cup-Cake-Wix-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/09/ravikant-store1-Products-Cup-Cake-Wix-1200x597.png)
 
-Secondly, make sure that **the seller shop name in the app should match the "vendor" name** on Shopify.
+Secondly, make sure that **the seller shop name in the app should match the "vendor" name** on Wix.
 
 Below screenshot shows the seller shop name on the multi-vendor app:-
 
 [![Edit-Seller-Admin-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/soopos1779172731809.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/soopos1779172731809.webp)
 
-Below screenshot shows the "Vendor" field on Shopify end:-
+Below screenshot shows the "Vendor" field on Wix end:-
 
-[![ravikant-store1-Products-Cup-Cake-Shopify-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/09/ravikant-store1-Products-Cup-Cake-Shopify-1-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/09/ravikant-store1-Products-Cup-Cake-Shopify-1-1200x597.png)
+[![ravikant-store1-Products-Cup-Cake-Wix-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/09/ravikant-store1-Products-Cup-Cake-Wix-1-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/09/ravikant-store1-Products-Cup-Cake-Wix-1-1200x597.png)
 
 That's all you need to check before importing products.
 
 Now, proceed to import products and the "SooPOS" products auto-assigned to the sellers in the app.
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

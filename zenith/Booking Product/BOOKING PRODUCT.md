@@ -10,7 +10,7 @@ author: Chirag Tyagi
 
 **Multivendor Marketplace- Booking App Integration**
 
-[Multivendor Marketplace](/zenith/introduction/) App has come up with a new feature app called "**Booking Product**" which is now integrated with the "**[Booking App by Webkul](https://webkul.com/blog/shopify-booking-app/)**".
+[Multivendor Marketplace](/zenith/introduction/) App has come up with a new feature app called "**Booking Product**" which is now integrated with the "**[Booking App by Webkul](https://webkul.com/blog/wix-booking-app/)**".
 
 This feature app helps both admin and sellers to add bookings to products available on the marketplace.
 
@@ -77,7 +77,7 @@ First, visit the Multivendor Admin panel>>Products>>Click on "Products Listing">
 
 [![unnamed-file-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/unnamed-file-2-1200x378.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/unnamed-file-2-1200x378.png)
 
-Now, by Clicking on the "Add Booking" button you will be straight away redirected to the Booking App section of your Shopify store.
+Now, by Clicking on the "Add Booking" button you will be straight away redirected to the Booking App section of your Wix store.
 
 From here you need to choose a variant of your selected product and then click on the "Proceed" button to add booking on that product. 
 
@@ -103,7 +103,7 @@ you can choose booking types and create the slots for your booking products.
 
 Here, you can set the dates between which your bookings will be available and also select the days on which booking product will be available.
 
-[![appointment type bookings](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/screencapture-multivendor-booking-demo-myshopify-admin-apps-6043cafc33a5367e6b33e0d516701a03-booking-management-web-en-app-member-booking-products-edit-booking-product-4636-2019-05-30-16_42_42-e1559222575983.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/screencapture-multivendor-booking-demo-myshopify-admin-apps-6043cafc33a5367e6b33e0d516701a03-booking-management-web-en-app-member-booking-products-edit-booking-product-4636-2019-05-30-16_42_42-e1559222575983.png)
+[![appointment type bookings](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/screencapture-multivendor-booking-demo-mywix-admin-apps-6043cafc33a5367e6b33e0d516701a03-booking-management-web-en-app-member-booking-products-edit-booking-product-4636-2019-05-30-16_42_42-e1559222575983.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/screencapture-multivendor-booking-demo-mywix-admin-apps-6043cafc33a5367e6b33e0d516701a03-booking-management-web-en-app-member-booking-products-edit-booking-product-4636-2019-05-30-16_42_42-e1559222575983.png)
 
 ### **Overwrite Specific Days**
 
@@ -135,7 +135,7 @@ If You want to offer any service for a day, you can choose this booking type. Th
 
 Now, Let’s take an example: One Day Cab booking service: You as an admin can set a duration and the customers will select a slot to book for a day.
 
-[![one day booking](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-myshopify-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_34_59-e1556280385622.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-myshopify-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_34_59-e1556280385622.png)
+[![one day booking](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_34_59-e1556280385622.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_34_59-e1556280385622.png)
 
 #### Visibility on Customer End:
 
@@ -151,7 +151,7 @@ Per Booking Timings: It is the time taken for each booking slot.
 
 Rest Time after per Booking Slot: It is the rest time available after each booking slot.
 
-[![Appointment type](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-myshopify-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_50_41-e1556281330110.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-myshopify-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_50_41-e1556281330110.png)
+[![Appointment type](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_50_41-e1556281330110.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_50_41-e1556281330110.png)
 
 #### Visibility on Customer End:
 
@@ -165,9 +165,9 @@ If You own rental business then, go with this type of booking. You can set a dur
 
 For Example:- Venue Booking Service
 
-**Important Note:-** While adding rent type booking to any product, please make sure that the inventory policy of that product is “Don’t track inventory” from Shopify end.
+**Important Note:-** While adding rent type booking to any product, please make sure that the inventory policy of that product is “Don’t track inventory” from Wix end.
 
-[![Rent Type](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-myshopify-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_54_09-e1556281512180.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-myshopify-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_54_09-e1556281512180.png)
+[![Rent Type](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_54_09-e1556281512180.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_54_09-e1556281512180.png)
 
 Visibility on Customer End:
 
@@ -179,21 +179,21 @@ To offer a rental service for some specific date and time, You can go with this 
 
 For Example:- Rent a bike, Rent a Dress
 
-**Important Note:-** While adding “rent type with time” booking to any product, please make sure that the inventory policy of that product is set to “Don’t track inventory” from Shopify end.
+**Important Note:-** While adding “rent type with time” booking to any product, please make sure that the inventory policy of that product is set to “Don’t track inventory” from Wix end.
 
-[![Rent Type with Time](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-myshopify-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_56_13-e1556281645129.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-myshopify-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_56_13-e1556281645129.png)
+[![Rent Type with Time](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_56_13-e1556281645129.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_56_13-e1556281645129.png)
 
 Visibility on Customer End:
 
-[![rent type booking with time](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/screencapture-multivendor-booking-demo-myshopify-products-bicycle-on-rent-2019-05-30-17_43_21-e1559218464811.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/screencapture-multivendor-booking-demo-myshopify-products-bicycle-on-rent-2019-05-30-17_43_21-e1559218464811.png)
+[![rent type booking with time](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/screencapture-multivendor-booking-demo-mywix-products-bicycle-on-rent-2019-05-30-17_43_21-e1559218464811.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/screencapture-multivendor-booking-demo-mywix-products-bicycle-on-rent-2019-05-30-17_43_21-e1559218464811.png)
 
 ### **Concert Type**
 
-In this type of booking, You can create day-wise slots irrespective of the time and let your customers book the slot. [**Click here**](https://webkul.com/blog/shopify-booking-app-day-wise-booking/) to know more about how to add the day-wise booking to products.
+In this type of booking, You can create day-wise slots irrespective of the time and let your customers book the slot. [**Click here**](https://webkul.com/blog/wix-booking-app-day-wise-booking/) to know more about how to add the day-wise booking to products.
 
 For Example:- Auditorium booking, Booking Halls for Seminar.
 
-[![concert type](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-myshopify-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-18_00_22-1-e1556281939209.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-myshopify-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-18_00_22-1-e1556281939209.png)
+[![concert type](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-18_00_22-1-e1556281939209.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-18_00_22-1-e1556281939209.png)
 
 Visibility on Customer End:
 
@@ -205,15 +205,15 @@ Additionally, You can create date time slots for your bookings and let the custo
 
 **For Example:-** Ticket booking for Live Musical Concerts, etc.
 
-[![Concert Type with time](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-myshopify-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-18_03_31-e1556282171235.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-myshopify-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-18_03_31-e1556282171235.png)
+[![Concert Type with time](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-18_03_31-e1556282171235.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-18_03_31-e1556282171235.png)
 
 #### Visibility on Customer End:
 
 [![Concert type with time](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-36-3.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-36-3.png)
 
-Also, you will also get an option to add day-wise booking on products simply by choosing [Concert Type](https://webkul.com/blog/shopify-booking-app-day-wise-booking/) booking.
+Also, you will also get an option to add day-wise booking on products simply by choosing [Concert Type](https://webkul.com/blog/wix-booking-app-day-wise-booking/) booking.
 
-**[Click Here](https://webkul.com/blog/shopify-booking-app-day-wise-booking/) to know about Day-wise booking in detail.**
+**[Click Here](https://webkul.com/blog/wix-booking-app-day-wise-booking/) to know about Day-wise booking in detail.**
 
 ### Configuration
 
@@ -223,9 +223,9 @@ Also, you will also get an option to add day-wise booking on products simply by 
 
 Admin can configure the booking details from the Configuration section of the app such as organization name, email ID, timezone and currency used in this app.
 
-[![booking configuration ](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/webkul-booking-app-demo-Booking-App-by-Webkul-Shopify-7.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/webkul-booking-app-demo-Booking-App-by-Webkul-Shopify-7.png)
+[![booking configuration ](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/webkul-booking-app-demo-Booking-App-by-Webkul-Wix-7.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/webkul-booking-app-demo-Booking-App-by-Webkul-Wix-7.png)
 
-[![Email Template](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-myshopify-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-19_35_32-e1556287620479.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-myshopify-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-19_35_32-e1556287620479.png)
+[![Email Template](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-19_35_32-e1556287620479.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-19_35_32-e1556287620479.png)
 
 To configure all your booking details, visit the booking section. You can also configure the email templates within the app.
 
@@ -271,7 +271,7 @@ Clicking the **Booking Dashboard,** the seller can view the list of all his/her 
 
 Now, clicking the "**Add Booking**" button, the seller will be asked to choose either all the variants or a variant to add booking(s) to it.
 
-[![Variant for bookings](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/https-app-sp-webkul-com-booking-management-web-seller-product-add-id-3519850250340-shop-multivendor-booking-demo-myshopify-com-vendor-testwebkul-pid-1264711-sid-11046-ssid-188925.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/https-app-sp-webkul-com-booking-management-web-seller-product-add-id-3519850250340-shop-multivendor-booking-demo-myshopify-com-vendor-testwebkul-pid-1264711-sid-11046-ssid-188925.png)
+[![Variant for bookings](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/https-app-sp-webkul-com-booking-management-web-seller-product-add-id-3519850250340-shop-multivendor-booking-demo-mywix-com-vendor-testwebkul-pid-1264711-sid-11046-ssid-188925.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/https-app-sp-webkul-com-booking-management-web-seller-product-add-id-3519850250340-shop-multivendor-booking-demo-mywix-com-vendor-testwebkul-pid-1264711-sid-11046-ssid-188925.png)
 
 Clicking the proceed button, sellers will be redirected to Edit Booking Product page from where he/she needs to fill the following details to add a booking to that product:
 
@@ -304,7 +304,7 @@ Once your seller adds the booking products from the seller panel of the Multiven
 
 This is how the products added by the seller appears on the front end:
 
-[![Booking on front end](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/screencapture-multivendor-booking-demo-myshopify-products-venue-booking-service-2019-05-31-11_19_29.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/screencapture-multivendor-booking-demo-myshopify-products-venue-booking-service-2019-05-31-11_19_29.png)
+[![Booking on front end](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/screencapture-multivendor-booking-demo-mywix-products-venue-booking-service-2019-05-31-11_19_29.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/screencapture-multivendor-booking-demo-mywix-products-venue-booking-service-2019-05-31-11_19_29.png)
 
 [![Cart Page](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-47-2.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-47-2.png)
 
@@ -422,7 +422,7 @@ Customer can view the booking details from their respective "**My Account**" sec
 
 [![customer bookings](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Order-1004-–-multivendor-booking-demo.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Order-1004-–-multivendor-booking-demo.png)
 
-This is all about the Booking Product feature app of the [Multivendor Marketplace](https://webkul.com/blog/shopify-multivendor-marketplace-new-theme-launched/) app for Wix.
+This is all about the Booking Product feature app of the [Multivendor Marketplace](https://webkul.com/blog/wix-multivendor-marketplace-new-theme-launched/) app for Wix.
 
 ### Recent Updates
 
@@ -466,7 +466,7 @@ From there, the admin will approve the reschedule requests of the customers, if 
 
 #### **Restrict Booking Product Features for Sellers**
 
-If you are using the [Booking + Multi-vendor Marketplace integration](https://webkul.com/blog/shopify-multivendor-marketplace-booking-app-integration/) to let the sellers add bookings to their products,
+If you are using the [Booking + Multi-vendor Marketplace integration](https://webkul.com/blog/wix-multivendor-marketplace-booking-app-integration/) to let the sellers add bookings to their products,
 
 Then, you can restrict booking product features for your sellers directly from the app.
 
@@ -516,8 +516,8 @@ Demo
 
 Follow the below link to use the demo of Multivendor Marketplace-Booking app for Wix:
 
-[https://multivendor-booking-demo.myshopify.com/pages/demo](https://multivendor-booking-demo.myshopify.com/pages/demo)
+[https://multivendor-booking-demo.mywix.com/pages/demo](https://multivendor-booking-demo.mywix.com/pages/demo)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

@@ -14,7 +14,7 @@ And it is something that every store owner needs to rev up his/her sales in the 
 
 Considering these traits, Webkul has come up with the most awaited feature app named "**Product Auction for Seller**" in [**Multivendor Marketplace**](/zenith/introduction/) app.
 
-You might have used the [**Product Auction**](https://webkul.com/blog/shopify-product-auction/) app on your Shopify Store earlier but this time you will have this featured app available for your marketplace.
+You might have used the [**Product Auction**](https://webkul.com/blog/wix-product-auction/) app on your Wix Store earlier but this time you will have this featured app available for your marketplace.
 
 Using Multivendor Marketplace **Product Auction for Seller** feature app, You as an admin can enable your sellers to add auction on products and thus, customers will bid on the product of their choice.
 
@@ -38,7 +38,7 @@ Visit the Feature App section and enable this feature to allow sellers to create
 ---------------------
 *   Auction products are now compatible on the seller profile pages i.e, the auction related details will be visible on the auctioned products listed on seller profile pages.
 
-[![screenshot-priyanshu-store17.myshopify.com-2022.01.27-18_18_34](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/01/screenshot-priyanshu-store17.myshopify.com-2022.01.27-18_18_34-1200x581.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/01/screenshot-priyanshu-store17.myshopify.com-2022.01.27-18_18_34-1200x581.png)
+[![screenshot-priyanshu-store17.mywix.com-2022.01.27-18_18_34](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/01/screenshot-priyanshu-store17.mywix.com-2022.01.27-18_18_34-1200x581.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/01/screenshot-priyanshu-store17.mywix.com-2022.01.27-18_18_34-1200x581.png)
 
 If the auction details are not appearing on your seller's profile pages, please regenerate the seller profile page from the "storefront configuration" section on the Multi-vendor admin panel.
 
@@ -75,7 +75,7 @@ Once the admin enables the "Product Auction for Sellers" feature app, Sellers ca
 
 To do so, Seller needs to visit the **Products** section of the app. Now, from the Action menu, the seller will click on the "**View Auction**" button from the drop-down menu.
 
-[![Shopify Multi-vendor Marketplace-Product Auction ](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/auctioncreate.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/auctioncreate.webp)
+[![Wix Multi-vendor Marketplace-Product Auction ](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/auctioncreate.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/auctioncreate.webp)
 
 If the seller has not set auction on this product, he/she will have the **product details** and a button to **Add Auction.**
 
@@ -99,7 +99,7 @@ Clicking on the View Auction button, seller can view the complete information re
 
 **Admin can manually remove the auction on products from his/her end from the "Product Auction App".**
 
-In this way, the store owner can allow his/her registered sellers to [add auction on products](https://webkul.com/blog/shopify-product-auction-how-to-add-product/) and thus, Your customers can bid on the product of your store.
+In this way, the store owner can allow his/her registered sellers to [add auction on products](https://webkul.com/blog/wix-product-auction-how-to-add-product/) and thus, Your customers can bid on the product of your store.
 
  Front End
 --------------------
@@ -139,9 +139,9 @@ As we know, when the seller is adding an auction product from their marketplace 
 
 But if the admin wants then he can restrict the seller to use these three features.
 
-Go to product auction from Shopify store >> Click on "Configuration" >> now, click on three dots >> seller restrictions
+Go to product auction from Wix store >> Click on "Configuration" >> now, click on three dots >> seller restrictions
 
-[![Sameer_Auction_Main-·-Product-Auction-·-Shopify](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/12/Sameer_Auction_Main-%C2%B7-Product-Auction-%C2%B7-Shopify-1200x608.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/12/Sameer_Auction_Main-%C2%B7-Product-Auction-%C2%B7-Shopify-1200x608.png)
+[![Sameer_Auction_Main-·-Product-Auction-·-Wix](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/12/Sameer_Auction_Main-%C2%B7-Product-Auction-%C2%B7-Wix-1200x608.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/12/Sameer_Auction_Main-%C2%B7-Product-Auction-%C2%B7-Wix-1200x608.png)
 
 [![Screenshot5](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/12/Screenshot5.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/12/Screenshot5.png)
 
@@ -198,7 +198,7 @@ And the seller can't change this time duration and price.
 
 [![Screenshot13](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/price.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/price.webp)
 
-[**CREATE YOUR OWN AUCTION MARKETPLACE**](https://webkul.com/blog/create-an-online-auction-marketplace-using-shopify/)
+[**CREATE YOUR OWN AUCTION MARKETPLACE**](https://webkul.com/blog/create-an-online-auction-marketplace-using-wix/)
 
 **Product Auction Integration Demo**
 ------------------------------------
@@ -206,11 +206,11 @@ And the seller can't change this time duration and price.
 Want to see the **Product Auction for Sellers** feature in action?
 
 Check out the live demo of the **Multi-vendor Marketplace: Product Auction Integration** here:  
-[View Demo](https://wk-multivendor-auction-demo.myshopify.com/pages/multivendor-marketplace-with-auction)
+[View Demo](https://wk-multivendor-auction-demo.mywix.com/pages/multivendor-marketplace-with-auction)
 
 * * *
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

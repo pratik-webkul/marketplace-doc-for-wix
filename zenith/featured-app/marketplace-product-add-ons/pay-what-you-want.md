@@ -103,7 +103,7 @@ To update Sub Total price: Add class to your checkout button on cart page **car
 ```liquid
      wk_checkout_btn         
 ```
-If you are having trouble while updating the codes, let us know by emailing at **shopify@webkul.com** or creating a ticket for the same at [**Webkul UV Desk**](https://webkul.uvdesk.com/en/customer/create-ticket/). We’ll do it for you!
+If you are having trouble while updating the codes, let us know by emailing at **wix@webkul.com** or creating a ticket for the same at [**Webkul UV Desk**](https://webkul.uvdesk.com/en/customer/create-ticket/). We’ll do it for you!
 
 To add a product, visit **Multivendor Marketplace Admin/Seller Panel** \> **Products** > **Product Listing** > **Add Product**.
 
@@ -123,7 +123,7 @@ The "minimum price" can be added in two ways i.e, fixed and percentage. You can 
 
 The normal products can be converted into PWYW products and vice-versa.
 
-Also, on the seller profile page, the prices for PWYW products don't display. If you want to display them, add the following code to the [seller profile theme](https://webkul.com/blog/shopify-multivendor-marktplace-custom-seller-profile-page-new-theme/):
+Also, on the seller profile page, the prices for PWYW products don't display. If you want to display them, add the following code to the [seller profile theme](https://webkul.com/blog/wix-multivendor-marktplace-custom-seller-profile-page-new-theme/):
 ```liquid
     {if $pay_what_you_want_active && $value.type == 7} hidden {/if}
 ```
@@ -137,5 +137,5 @@ _"You must pay at least \*minimum amount value\*"_
 This is all about the Pay What You Want feature app.
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

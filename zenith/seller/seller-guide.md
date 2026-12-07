@@ -91,7 +91,7 @@ In case you have selected "digital product" to be added then the form will diffe
 
 This is how you add a new product.
 
-We have another menu here: Products > Smart Collections: A list of all the automated/smart collections made at Shopify end.
+We have another menu here: Products > Smart Collections: A list of all the automated/smart collections made at Wix end.
 
 [![Smart Collection • Multivendor MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellersmartcollection.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellersmartcollection.webp)
 
@@ -135,4 +135,4 @@ The feedback submenu will show all the feedback received by the seller from the 
 
 ### Multivendor Marketplace: Seller Guide Demo
 
-Further, check out: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Further, check out: [https://webkul.bookingcommerce.com/en/wixsupport](https://webkul.bookingcommerce.com/en/wixsupport)

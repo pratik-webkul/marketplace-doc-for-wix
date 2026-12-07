@@ -47,7 +47,7 @@ To get this feature app installed on your marketplace, admin needs to follow bel
 
 [![AirSpeed3](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/agreeairspeed.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/agreeairspeed.webp)
 
-*   Redirecting to Shopify backend, click on **Approve Charge** button to approve the additional charge.
+*   Redirecting to Wix backend, click on **Approve Charge** button to approve the additional charge.
 
 [![AirSpeed4](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/01/Screenshot-11.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/01/Screenshot-11.png)
 
@@ -73,9 +73,9 @@ Moreover, to test the functionality of this shipping, admin can enable the Sandb
 
 As the AirSpeed Shipping feature is configured from admin end, he/she will get the option to notify courier about customer's orders.
 
-[![Checkout Form1](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/01/supriya4-Checkout-Shopify.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/01/supriya4-Checkout-Shopify.png)
+[![Checkout Form1](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/01/supriya4-Checkout-Wix.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/01/supriya4-Checkout-Wix.png)
 
-(Go to **Shopify Backend**\>>**Settings**\>>**Checkout**\>>Go to **Form Options**\>>Make the "Shipping Address Phone Number" **Required**\>>Save.)
+(Go to **Wix Backend**\>>**Settings**\>>**Checkout**\>>Go to **Form Options**\>>Make the "Shipping Address Phone Number" **Required**\>>Save.)
 
  Orders: Admin End
 ------------------
@@ -139,4 +139,4 @@ This is all about the AirSpeed Shipping Feature App.
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)

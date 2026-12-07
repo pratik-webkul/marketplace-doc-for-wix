@@ -86,4 +86,4 @@ Similarly, you can click the rest of the tabs to display social media posts on t
 
 ### Social Network Tabs DEMO 
 
-Check out Multi-vendor Marketplace Social Network Tabs Demo: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Check out Multi-vendor Marketplace Social Network Tabs Demo: [https://webkul.bookingcommerce.com/en/wixsupport](https://webkul.bookingcommerce.com/en/wixsupport)

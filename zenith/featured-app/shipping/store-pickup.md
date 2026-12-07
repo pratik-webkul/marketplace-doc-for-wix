@@ -55,7 +55,7 @@ Click the "**Enable**" button to activate this feature app.
 
 Once you find this feature app, click on the Enable button to proceed. Now, you need to agree with the charge of $11 per month for this feature app.
 
-[![Approve Charges](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/08/Demo-Store-Approve-fees-Shopify.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/08/Demo-Store-Approve-fees-Shopify.png)
+[![Approve Charges](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/08/Demo-Store-Approve-fees-Wix.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/08/Demo-Store-Approve-fees-Wix.png)
 
 Once you agree with this charge proceed further to approve the charge and finally get this feature app activated on your marketplace.
 
@@ -236,7 +236,7 @@ In case the quantity is not available on the customer’s selected location then
 
 This is all about the **Split Cart+ Store Pickup feature**.
 
-[**CHECK THE DEMO**](https://multivendor-store-pickup.myshopify.com/products/headphones)
+[**CHECK THE DEMO**](https://multivendor-store-pickup.mywix.com/products/headphones)
 
  Store Pick Up & Address Detail for Customer
 -----------------------
@@ -344,7 +344,7 @@ Moreover, you can display the shipping methods on the checkout page as shown in 
 
  Compatibility with "Product auction app":
 -------------------------------
-Now, the store pickup app is compatible with [product auction app for shopify](https://store.webkul.com/Shopify-Product-Auction.html).
+Now, the store pickup app is compatible with [product auction app for wix](https://store.webkul.com/Wix-Product-Auction.html).
 
 This will allow customers to choose their delivery preference while placing bid if the seller has applied storepickup on their products.
 
@@ -354,5 +354,5 @@ This will allow customers to choose their delivery preference while placing bid 
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

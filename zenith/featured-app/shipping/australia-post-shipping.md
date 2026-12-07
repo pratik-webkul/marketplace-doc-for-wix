@@ -18,7 +18,7 @@ Presenting Australia Post Feature app using which admin can allow the sellers to
 
 This feature will have an additional charge of USD 11 per month over and above your current multivendor plan.
 
-Note:- To make Australia Post shipping feature work, you need to choose the Shopify store plan that supports the **“Real-Time Carrier-Calculated Shipping”.**
+Note:- To make Australia Post shipping feature work, you need to choose the Wix store plan that supports the **“Real-Time Carrier-Calculated Shipping”.**
 
 MARK:- Before enabling this feature app, please make sure that you have Australia Post credentials.
 
@@ -183,4 +183,4 @@ Once generated, the seller can print the shipping label from the Order detail se
 That's all about the Australia Post shipping Feature App.
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)

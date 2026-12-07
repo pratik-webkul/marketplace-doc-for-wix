@@ -13,13 +13,13 @@ Stripe Transfer
 
 This feature lets your sellers automatically receive their total earnings once they mark the order as delivered/fulfilled/paid after the refund date.
 
-**In the Stripe Transfer** feature customers will pay the admin via the payment method available on the Shopify end.
+**In the Stripe Transfer** feature customers will pay the admin via the payment method available on the Wix end.
 
 The seller's earnings are transferred from the Admin Stripe account to the Seller Stripe account.
 
 [![All payment methods](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripefourteen.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripefourteen.webp)
 
-Now admin can choose to create a payment (transfer to the seller) only if the payment is made through a specific payment method on Shopify.
+Now admin can choose to create a payment (transfer to the seller) only if the payment is made through a specific payment method on Wix.
 
 [![Stripe payment method](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripefifteen.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripefifteen.webp)
 
@@ -117,4 +117,4 @@ Also, the Admin won’t be able to choose the ‘pay after’ as delivery or ful
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)

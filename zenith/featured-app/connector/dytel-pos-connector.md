@@ -9,7 +9,7 @@ author: Chirag Tyagi
 
 DYTEL POS offers a seamless, centralized system for managing orders, payments, and inventory in one place.
 
-If you have a restaurant marketplace and use DYTEL POS, you can streamline operations by integrating it with [Shopify Multivendor Marketplace](https://apps.shopify.com/multi-vendor-marketplace) for efficient vendor and transaction management .
+If you have a restaurant marketplace and use DYTEL POS, you can streamline operations by integrating it with [Wix Multivendor Marketplace](https://www.wix.com/app-market/multi-vendor-marketplace) for efficient vendor and transaction management .
 
 DYTEL POS integrates with the [Multivendor Marketplace](/zenith/introduction/overview.html), syncing Marketplace store orders directly into the seller's POS system .
 
@@ -57,7 +57,7 @@ Once you save these details, a unique token will be generated for you.
 
 The token is provided because fulfilment syncing is managed outside the app.
 
-You can either create your own program using our public fulfilment APIs or use a third-party fulfilment service like [Tookan](https://apps.shopify.com/tookan).  
+You can either create your own program using our public fulfilment APIs or use a third-party fulfilment service like [Tookan](https://apps.wix.com/tookan).  
 Fulfilment APIs:  
 Pass the key and Token in "Params"
 
@@ -74,11 +74,11 @@ value ; enter your access token here
           "main_id_shop": "101",
           "seller_id": "101",
           "order_id": "101",
-          "shopify_order_id": "",
+          "wix_order_id": "",
           "order_product_id": "101",
           "product_id": "101",
-          "shopify_product_id": "101",
-          "shopify_variant_id": "101",
+          "wix_product_id": "101",
+          "wix_variant_id": "101",
           "product_name": "Test",
           "variant_title": "Test / variant",
           "product_price": "101.00",
@@ -227,5 +227,5 @@ For that you have to click on Add DYTEL POS Products .
 [![export-product](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/dpc17-1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/dpc17-1.webp)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

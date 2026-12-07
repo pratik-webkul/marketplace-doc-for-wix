@@ -6,7 +6,7 @@ author: Chirag Tyagi
 
 # User Guide for Custom Options
 
-The [Multi-vendor Marketplace for Wix](https://store.webkul.com/Shopify-Multi-Vendor-Marketplace.html) app has now come up with the custom product options feature.
+The [Multi-vendor Marketplace for Wix](https://store.webkul.com/Wix-Multi-Vendor-Marketplace.html) app has now come up with the custom product options feature.
 
 With this featured app, you can **allow sellers to add custom options to products** that they sell on your marketplace.
 
@@ -34,7 +34,7 @@ Thus, let the customers provide additional information about the product while p
 *   Enable Toggle Checkbox and let customers pay for the custom options added.
 *   Drop-down option is now available.
 
-PLEASE NOTE- Now, if you want to get the product custom options on Shopify, then you can access them through the product metafields.
+PLEASE NOTE- Now, if you want to get the product custom options on Wix, then you can access them through the product metafields.
 
  Limitations
 ---------------
@@ -43,11 +43,11 @@ There are certain limitations of this featured app:-
 *   Cart Type should not be “Drawer”.
 *   Up to 25 Custom options can be added for a single product.
 *   Drop-down has limit of 20 options.
-*   Make sure that you have disabled the notification option on your Shopify store when a product is added to the cart.  
+*   Make sure that you have disabled the notification option on your Wix store when a product is added to the cart.  
       
     Go to Theme Editor>>Theme Settings>>Select “Cart” from drop-down>>Click Add to cart notification>>**Disable** the option “**Show notification when item is added to cart”**.
 
-[![sharecartdemo-Customize-Debut-Shopify](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/sharecartdemo-Customize-Debut-Shopify-1200x627.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/sharecartdemo-Customize-Debut-Shopify-1200x627.png)
+[![sharecartdemo-Customize-Debut-Wix](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/sharecartdemo-Customize-Debut-Wix-1200x627.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/sharecartdemo-Customize-Debut-Wix-1200x627.png)
 
 *   You can create a **maximum of 25 custom options** for a product.
 
@@ -317,7 +317,7 @@ After adding the codes, this is how it appears on the front end.
 
 [![Metallic-Watches-–-surya-store20](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/09/Metallic-Watches-%E2%80%93-surya-store20-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/09/Metallic-Watches-%E2%80%93-surya-store20-1200x597.png)
 
-To make this feature work with the **[split cart](https://webkul.com/blog/shopify-multivendor-marketplace-split-cart/)** feature app, make sure to enable the product properties in the split cart configuration.
+To make this feature work with the **[split cart](https://webkul.com/blog/wix-multivendor-marketplace-split-cart/)** feature app, make sure to enable the product properties in the split cart configuration.
 
 [![Screenshot-2020-09-02T181342.267](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/esygrp1773290980178.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/esygrp1773290980178.webp)
 
@@ -581,7 +581,7 @@ The **Allow Hide Cart and Checkout on Frontend** and **Configurable Label for Cu
 
 # Allow Hide Cart and Checkout on Frontend
 
-To use this functionality, the required `wk_is_hidden` theme code must be added at the appropriate locations in the Shopify theme.
+To use this functionality, the required `wk_is_hidden` theme code must be added at the appropriate locations in the Wix theme.
 
 > **Important**
 >
@@ -635,7 +635,7 @@ Immediately below it, add:
 
 ## Grams Label
 
-The **Grams** label automatically supports Shopify translations.
+The **Grams** label automatically supports Wix translations.
 
 No theme modifications are required.
 
@@ -901,4 +901,4 @@ with
 
 ### Demo
 
-Check the demo of the Multi-vendor Marketplace App: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Check the demo of the Multi-vendor Marketplace App: [https://webkul.bookingcommerce.com/en/wixsupport](https://webkul.bookingcommerce.com/en/wixsupport)

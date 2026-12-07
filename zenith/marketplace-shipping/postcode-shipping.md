@@ -7,15 +7,15 @@ author: Chirag Tyagi
 # User Guide for Postcode Shipping
 
 
-**Postcode Shipping**: You can provide your customers shipping rates based on postcode ranges by enabling the free [**Shipping Add-on**](https://webkul.com/blog/shopify-multivendor-marketplace-shipping/) within the **Multivendor Marketplace App** for **Wix**.
+**Postcode Shipping**: You can provide your customers shipping rates based on postcode ranges by enabling the free [**Shipping Add-on**](https://webkul.com/blog/wix-multivendor-marketplace-shipping/) within the **Multivendor Marketplace App** for **Wix**.
 
-**Before You Install**: It is mandatory to have **[real-time carrier calculated shipping](https://help.shopify.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)** within your Shopify store. This is a requirement defined by Shopify for your store to retrieve shipping rates from third-party sources, such as this shipping app.
+**Before You Install**: It is mandatory to have **[real-time carrier calculated shipping](https://help.wix.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)** within your Wix store. This is a requirement defined by Wix for your store to retrieve shipping rates from third-party sources, such as this shipping app.
 
 **Enable the Add-on**: Visit Multivendor Admin Panel > **Feature Apps** > Enable the Add-on. This add-on has three different methods to provide shipping rates: **Country-wise**, **Zone-wise** & **Postcode-wise**. These can be added on the basis on **Price** or **Weight** of the product.
 
-In this documentation, we'll learn how to setup Postcode-wise Shipping. In case you want to know more about the rest two (country & zone-wise), kindly [click here](https://webkul.com/blog/shopify-multivendor-marketplace-shipping/).
+In this documentation, we'll learn how to setup Postcode-wise Shipping. In case you want to know more about the rest two (country & zone-wise), kindly [click here](https://webkul.com/blog/wix-multivendor-marketplace-shipping/).
 
-**Note**: At least one zone must be created at Shopify end. Learn how to do it [here](https://help.shopify.com/en/manual/shipping/setting-up-and-managing-your-shipping/setting-up-shipping-zones).
+**Note**: At least one zone must be created at Wix end. Learn how to do it [here](https://help.wix.com/en/manual/shipping/setting-up-and-managing-your-shipping/setting-up-shipping-zones).
 
 Check the below video of Postcode Shipping:
 
@@ -177,7 +177,7 @@ Customers need to add their postcode and get the details of the shipping rates a
 
 [![postcode shipping frontend](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/07/image-156.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/07/image-156.png)
 
-To get calculated shipping rates on the cart page, check out this [blog](https://webkul.com/blog/shopify-multivendor-marketplace-shipping-calculator/).
+To get calculated shipping rates on the cart page, check out this [blog](https://webkul.com/blog/wix-multivendor-marketplace-shipping-calculator/).
 
 **Note**: If a cart has two products from two different sellers, the shipping will be applied one that is common between both the sellers.
 
@@ -299,5 +299,5 @@ Then at checkout page customer will get
                 If no shipping is common between both sellers than the customer will not be able to checkout out(in that case the customer has to check out each product individually).
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

@@ -12,7 +12,7 @@ Sellers can use this space to publish articles, updates, and content related to 
 
  Activation of this feature
 -----------------
-To enable this feature app, just turn it on in the "Feature App" section of the admin panel in the [Multivendor Marketplace App](https://apps.shopify.com/multi-vendor-marketplace).
+To enable this feature app, just turn it on in the "Feature App" section of the admin panel in the [Multivendor Marketplace App](https://www.wix.com/app-market/multi-vendor-marketplace).
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/sellerblog12.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/sellerblog12.webp)
 
@@ -125,5 +125,5 @@ Admin can now allow sellers to save their blog posts as **Drafts**. Once this op
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

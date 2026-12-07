@@ -70,7 +70,7 @@ API Doc includes all the URLs listed in POST, GET, PUT & DELETE method.
 
 **DELETE Method** of API is to delete resources from the database.
 
-[![AwesomeScreenshot-shopify-trunk-webkul-mvmapi-2019-07-31_2_45](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/api.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/api.webp)
+[![AwesomeScreenshot-wix-trunk-webkul-mvmapi-2019-07-31_2_45](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/api.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/api.webp)
 
 **Base URL**: [https://mvmapi.webkul.com/api/v3/](https://mvmapi.webkul.com/api/v3/)
 
@@ -78,19 +78,19 @@ API Doc includes all the URLs listed in POST, GET, PUT & DELETE method.
 --------------
 As soon as you enable the Multi-vendor API feature app, the **Multi-vendor API** menu gets reflected in the side menu of the admin panel.
 
-[![AwesomeScreenshot-shopify-trunk-webkul-shopify-mp-admin-index.php-2019-07-31_2_50-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapione.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapione.webp)
+[![AwesomeScreenshot-wix-trunk-webkul-wix-mp-admin-index.php-2019-07-31_2_50-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapione.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapione.webp)
 
 Clicking this button, You will be redirected to the API Credentials section. Just click the "**Add User**" button & fill the details to add users & assign permissions to them.
 
-[![AwesomeScreenshot-shopify-trunk-webkul-shopify-mp-admin-index.php-2019-07-31_2_56](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapitwo.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapitwo.webp)
+[![AwesomeScreenshot-wix-trunk-webkul-wix-mp-admin-index.php-2019-07-31_2_56](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapitwo.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapitwo.webp)
 
 Clicking the **Add User** button, you need to fill the User details such as User name, user email, and password.
 
-[![AwesomeScreenshot-shopify-trunk-webkul-shopify-mp-admin-index.php-2019-07-31_3_16](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapithree-1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapithree-1.webp)
+[![AwesomeScreenshot-wix-trunk-webkul-wix-mp-admin-index.php-2019-07-31_3_16](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapithree-1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapithree-1.webp)
 
 Now, click the **Continue** button to set the resource permission for the API. Click the checkboxes to assign permission to the users for various resources.
 
-[![AwesomeScreenshot-shopify-trunk-webkul-shopify-mp-admin-index.php-2019-07-31_3_23](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapifour.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapifour.webp)
+[![AwesomeScreenshot-wix-trunk-webkul-wix-mp-admin-index.php-2019-07-31_3_23](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapifour.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapifour.webp)
 
 Now, click the **Save** button to save the settings.
 
@@ -121,7 +121,7 @@ You need to follow the below-given steps:-
 
 As soon as the admin clicks the Generate API credentials button, a pop-up appears and you will be asked to set resource permissions for your sellers. Enable the **checkbox** to assign permission.
 
-[![AwesomeScreenshot-shopify-trunk-webkul-shopify-mp-admin-index.php-2019-08-01_11_20](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapieight-1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapieight-1.webp)
+[![AwesomeScreenshot-wix-trunk-webkul-wix-mp-admin-index.php-2019-08-01_11_20](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapieight-1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapieight-1.webp)
 
 Clicking the **Save** button, a unique access token gets generated for the seller that will reflect at the seller side too.
 
@@ -143,7 +143,7 @@ Now, click the **SAVE** button.
 
 You will have the option to configure the email from the "Mail Configuration" menu of the app.
 
-[![AwesomeScreenshot-shopify-trunk-webkul-shopify-mp-admin-index.php-2019-08-01_11_24](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapieleven.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapieleven.webp)
+[![AwesomeScreenshot-wix-trunk-webkul-wix-mp-admin-index.php-2019-08-01_11_24](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapieleven.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/mvmapieleven.webp)
 
 This way, you can generate API credentials for the sellers.
 
@@ -212,9 +212,9 @@ That's all about the Multi-vendor API feature app.
 
 ### Demo
 
-[https://multivendor-marketplace-4.myshopify.com/pages/demo](https://multivendor-marketplace-4.myshopify.com/pages/demo)
+[https://multivendor-marketplace-4.mywix.com/pages/demo](https://multivendor-marketplace-4.mywix.com/pages/demo)
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

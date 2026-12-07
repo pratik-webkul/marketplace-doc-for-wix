@@ -38,7 +38,7 @@ Once done, you'll need to add a code to the product template of your store's the
 ```liquid
     {% include "wk-directory-listing" %}
 ```
-**NOTE**:- In case you are using **[Online store 2.0](https://www.shopify.com/partners/blog/shopify-online-store)** (Example- Dawn), you need to add the codes to **product.json** >> **sections/main-product.liquid** file**:-**
+**NOTE**:- In case you are using **[Online store 2.0](https://www.wix.com/partners/blog/wix-online-store)** (Example- Dawn), you need to add the codes to **product.json** >> **sections/main-product.liquid** file**:-**
 ```liquid
     {% include "wk-directory-listing" %}
 ```    
@@ -48,15 +48,15 @@ How to find product template files?
 
 You can edit the code for your theme:
 
-1.  From your Shopify admin, go to **Online Store** > **Themes**.
+1.  From your Wix admin, go to **Online Store** > **Themes**.
 2.  Click **Actions** > **Edit code**.
 3.  Further, search for '**product.liquid**' template & paste the code.
 
 Refer:
 
-[![multivendor-marketplace-4-Edit-Debut-Shopify](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/multivendor-marketplace-4-Edit-Debut-Shopify-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/multivendor-marketplace-4-Edit-Debut-Shopify-1200x597.png)
+[![multivendor-marketplace-4-Edit-Debut-Wix](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/multivendor-marketplace-4-Edit-Debut-Wix-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/multivendor-marketplace-4-Edit-Debut-Wix-1200x597.png)
 
-If you are having trouble while updating the codes, let us know by emailing at **shopify@webkul.com** or creating a ticket for the same at [**Webkul UV Desk**](https://webkul.uvdesk.com/en/customer/create-ticket/). We’ll do it for you!
+If you are having trouble while updating the codes, let us know by emailing at **wix@webkul.com** or creating a ticket for the same at [**Webkul UV Desk**](https://webkul.uvdesk.com/en/customer/create-ticket/). We’ll do it for you!
 
 Adding Directory Listing Product
 --------------------
@@ -76,10 +76,10 @@ Here, enter the URL of the webpage to which you want to redirect your customers 
 
 The product will have a **directory listing button** instead of a normal **Add to Cart** **button**. Clicking on the button, the customers will be redirected to the configured URL.
 
-Example: For the product below, we have added the Webkul Blog link to the Buy Now button. [Try it yourself!](https://multivendor-marketplace-4.myshopify.com/products/bright-red-purse-with-gold-detailing)
+Example: For the product below, we have added the Webkul Blog link to the Buy Now button. [Try it yourself!](https://multivendor-marketplace-4.mywix.com/products/bright-red-purse-with-gold-detailing)
 
 [![collage-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/collage-1.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/collage-1.png)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

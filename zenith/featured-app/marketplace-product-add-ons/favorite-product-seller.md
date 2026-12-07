@@ -14,7 +14,7 @@ Here's presenting an additional feature in our [Multivendor Marketplace](/zenith
 *   Admin can see the list of all the sellers liked by customers in the "sellers" section of the app.
 *   Admin can see the list of all the products liked by customers in the "Products" section of the app.
 *   Sellers can too see the list of all the customers who liked their profile page in the "Liked customer" section of their account in a multivendor marketplace app.
-*   Customers can see the list of their Favorite Products and Sellers from "My Account" section of their Shopify store
+*   Customers can see the list of their Favorite Products and Sellers from "My Account" section of their Wix store
 *   Customers will also receive the email notification for their favorite seller whenever they will add any new products or make any changes in the existing products. They can also see the "number of likes" on their favorite products as well as on their favorite sellers.
 
  ACTIVATION IN NEW THEME
@@ -32,7 +32,7 @@ Once you will click on the "Enable button" then you need to agree on an addition
 ---------------
 Now To display the Favorite button on the "Seller profile page", "Products Page" and on Customer's account page,
 
-You need to copy the below-given codes and paste it in the respective .liquid files of your Shopify store.
+You need to copy the below-given codes and paste it in the respective .liquid files of your Wix store.
 
 Copy the below code and paste it into the 'product.liquid' template to display the "Favorite button" on Seller Products.
 ```liquid
@@ -76,7 +76,7 @@ Customers can also like the sellers' shop on the Seller's Collection Page.
 
 [![screenshot_1696412954887](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/10/screenshot_1696412954887.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/10/screenshot_1696412954887.png)
 
-Customers can also see the list of his/her liked products and liked sellers from the "My Account" section of the Shopify store.
+Customers can also see the list of his/her liked products and liked sellers from the "My Account" section of the Wix store.
 
 [![Favorite Product/Seller](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/e-2.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/e-2.png)
 
@@ -168,5 +168,5 @@ The **Favorite Products** section is now available on the seller dashboard, allo
 
 ### Multivendor Marketplace App for Wix: Favorite Product/Seller Demo
 
-Check out: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Check out: [https://webkul.bookingcommerce.com/en/wixsupport](https://webkul.bookingcommerce.com/en/wixsupport)
 

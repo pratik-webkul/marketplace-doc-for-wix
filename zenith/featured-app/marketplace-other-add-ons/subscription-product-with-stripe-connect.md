@@ -16,7 +16,7 @@ To get this feature simply enable the Product subscription feature app in your [
 
 **Note:** To use this feature it is mandatory to enable the [**Stripe connect feature**](/zenith/payment/stripe) app in the Multivendor app. It is also compatible with [**Make an offer**](/zenith/featured-app/marketplace-product-add-ons/make-an-offer) products
 
-**Currently, it only works with stripe payment but soon we are going to launch this feature app with the Shopify payment method too** **and update it constantly.**
+**Currently, it only works with stripe payment but soon we are going to launch this feature app with the Wix payment method too** **and update it constantly.**
 
 So please keep checking this blog for more updates coming in this feature app.
 
@@ -74,7 +74,7 @@ On the redirected page they will get all the details and they can also get order
 
  Front-End
 ----------------
-To show the Subscription product widget on your front end you need to add some codes in your Shopify store.
+To show the Subscription product widget on your front end you need to add some codes in your Wix store.
 
 Admin will find the instructions and Codes by going to Admin Panel > Configuration > Instruction for Marketplace.
 
@@ -86,9 +86,9 @@ Once you add the code it will like the below image on your front end.
 
 [![vhg](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/12/vhg-1200x575.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/12/vhg-1200x575.png)
 
-This was all about the **Subscription Product** Add-on for the **Multivendor Marketplace** for **Shopify**.
+This was all about the **Subscription Product** Add-on for the **Multivendor Marketplace** for **Wix**.
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

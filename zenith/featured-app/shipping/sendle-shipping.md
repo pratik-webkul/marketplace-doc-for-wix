@@ -18,7 +18,7 @@ This feature app costs you a minimal amount of **$11 per month** over and above 
 *   The Sendle shipping feature app is available only with the Multivendor **MAX** **Plan** ($100/month).
 *   You need to enable the **[Shipping](/zenith/featured-app/overview)** Add-on for FREE from the ‘Feature Apps’ section of the app.
 
-Moreover, access to Shipping requires your Shopify store to be on the plan that supports [Real-Time Carrier-Calculated Shipping.](https://help.shopify.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)
+Moreover, access to Shipping requires your Wix store to be on the plan that supports [Real-Time Carrier-Calculated Shipping.](https://help.wix.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)
 
  Additional Feature
 -----------------------
@@ -141,4 +141,4 @@ That's all about the Sendle Shipping Feature App.
 DEMO
 ----
 
-Link to check the demo of Multi-vendor Marketplace app for Wix: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Link to check the demo of Multi-vendor Marketplace app for Wix: [https://webkul.bookingcommerce.com/en/wixsupport](https://webkul.bookingcommerce.com/en/wixsupport)

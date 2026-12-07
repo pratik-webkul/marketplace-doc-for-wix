@@ -36,7 +36,7 @@ The admin needs to visit **Multivendor Admin panel** \> **Configuration** > **Ma
 
 [![image-15](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/create.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/create.webp)
 
-On the same page, it is mandatory to enable the [shipping calculator](https://webkul.com/blog/shopify-multivendor-marketplace-shipping-calculator/) option:
+On the same page, it is mandatory to enable the [shipping calculator](https://webkul.com/blog/wix-multivendor-marketplace-shipping-calculator/) option:
 
 [![image-5](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/calculator.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/calculator.webp)
 
@@ -168,7 +168,7 @@ Add the following sets of code to the restrictive template files:
 
 In case you are using the [**Hyperlocal Marketplace**](/zenith/featured-app/marketplace-miscellaneous-add-ons/hyperlocal-marketplace) module, kindly check out: [**Hyperlocal with Multiple Shipping**](/zenith/featured-app/marketplace-miscellaneous-add-ons/hyperlocal-marketplace.html#hyperlocal-with-multiple-shipping)
 
-**Note**: In case you need our help with code pasting, drop your request at shopify@webkul.com.
+**Note**: In case you need our help with code pasting, drop your request at wix@webkul.com.
 
 ### Case Scenario
 
@@ -179,7 +179,7 @@ Suppose, Seller has 2 products: **Product A** & **product B**
 On product A, let say the seller has chosen: **Method 1** & **Method 2**  
 On product B, let say the seller has chosen: **Method 2** & **Method 3**
 
-Then in this case, when customers add product A as well as product B then we'll get Method 2 common so then we'll display the shipping rates based on Method 2 on Shopify checkout.
+Then in this case, when customers add product A as well as product B then we'll get Method 2 common so then we'll display the shipping rates based on Method 2 on Wix checkout.
 
 **CASE II**
 
@@ -192,9 +192,9 @@ Then in this case, when customer adds product A as well as product B then we won
 
 so then we won't be able to display any shipping rates on the checkout page.
 
-## Distance-Based Shipping and Shopify Checkout Time Limit
+## Distance-Based Shipping and Wix Checkout Time Limit
 
-Shopify requires shipping rates to be returned within **approximately 10 seconds** during checkout. If the Shipping Rate API does not respond within this time limit, Shopify will not display shipping rates to the customer.
+Wix requires shipping rates to be returned within **approximately 10 seconds** during checkout. If the Shipping Rate API does not respond within this time limit, Wix will not display shipping rates to the customer.
 
 For distance-based shipping, we calculate the distance between the customer's address and the seller's location using the **Google Distance Matrix API**. Each distance calculation typically takes around **2–3 seconds**.
 
@@ -245,27 +245,27 @@ In this case, the system may need to perform four separate distance calculations
 
 > **Total processing time:** **8–12 seconds or more.**
 
-Since Shopify expects a response within about **10 seconds**, there is a high risk that the request will exceed Shopify's timeout limit. When that happens, shipping rates may not appear at checkout, resulting in a poor customer experience.
+Since Wix expects a response within about **10 seconds**, there is a high risk that the request will exceed Wix's timeout limit. When that happens, shipping rates may not appear at checkout, resulting in a poor customer experience.
 
 
 # Why We Support a Single Distance-Based Shipping Method
 
-To ensure that shipping rates are returned within Shopify's required timeframe, we support distance-based calculations using **a single shipping method per seller**.
+To ensure that shipping rates are returned within Wix's required timeframe, we support distance-based calculations using **a single shipping method per seller**.
 
 With this approach:
 
 - Only **one Google API call** is required for each seller.
 - API response time remains significantly lower.
-- Even if the cart contains products from multiple sellers, the total processing time generally stays within Shopify's allowed limit.
+- Even if the cart contains products from multiple sellers, the total processing time generally stays within Wix's allowed limit.
 - Shipping rates are returned reliably and displayed correctly during checkout.
 
 This design is implemented specifically to:
 
 - Maintain checkout performance.
-- Avoid Shopify timeouts.
+- Avoid Wix timeouts.
 - Ensure customers always receive accurate shipping rates without delays.
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

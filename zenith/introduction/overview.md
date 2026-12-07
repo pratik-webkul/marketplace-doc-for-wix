@@ -8,7 +8,7 @@ author: Webkul Team
 # User Guide for Multivendor Marketplace Documentation
 
 
-[Multivendor Marketplace App for Wix](https://store.webkul.com/Shopify-Multi-Vendor-Marketplace.html) is here with a new theme now and it would be really exciting to learn about its functions for the Admin and the Seller.
+[Multivendor Marketplace App for Wix](https://store.webkul.com/Wix-Multi-Vendor-Marketplace.html) is here with a new theme now and it would be really exciting to learn about its functions for the Admin and the Seller.
 
 This guide will help you to understand the new theme and its functionalities.
 
@@ -32,15 +32,15 @@ Firstly, let's see how to install the Multivendor App on the Wix Store.
   </iframe>
 </div>
 
-<!--### Import configurations from other Shopify store
+<!--### Import configurations from other Wix store
 
 While installing the multivendor marketplace app, you will get a store migration option in which
 
 if you want that your previously installed multivendor marketplace app settings
 
-on other Shopify store should be the same as in this newly installed multivendor marketplace app on the new Shopify store.
+on other Wix store should be the same as in this newly installed multivendor marketplace app on the new Wix store.
 
-Then you can paste your previous Shopify store URL in the Store URL field and select the configuration menu
+Then you can paste your previous Wix store URL in the Store URL field and select the configuration menu
 
 which settings should be the same in the newly installed multivendor marketplace app and click the next button.
 
@@ -74,7 +74,7 @@ More interactive dashboard for the Admin and the Sellers both.*   Translation ma
 *   Admin can now add the staff members and assign permissions to them to manage the activities on the admin panel with the help of our new feature app named "[Admin staff"](/zenith/featured-app/marketplace-miscellaneous-add-ons/admin-staff).
 *   He can also allow his sellers to add the staff to manage the activities on the seller panel with the help of our new feature app "[Seller Staff](/zenith/featured-app/marketplace-miscellaneous-add-ons/seller-staff)".
 *   Sellers can now disable their products or can sell their products (with a message display) for customers if in case he/she is not available to fulfill the orders with the help of "[Seller Vacation](/zenith/featured-app/seller-add-ons/seller-vacation-app)" feature app.
-*   Both admin and Sellers can now add booking products on their end and allow more than one customer to book a slot at a time using the [Booking Product](/zenith/featured-app/marketplace-product-add-ons/booking-product) feature app which is now integrated with [Booking App for Wix](https://webkul.com/blog/shopify-booking-app/) by Webkul.
+*   Both admin and Sellers can now add booking products on their end and allow more than one customer to book a slot at a time using the [Booking Product](/zenith/featured-app/marketplace-product-add-ons/booking-product) feature app which is now integrated with [Booking App for Wix](https://webkul.com/blog/wix-booking-app/) by Webkul.
 *   Now, Product Custom Fields are also exported in Order export CSV.
 
 ### Understanding the Menus
@@ -270,7 +270,7 @@ Admin can manage all the Products from this menu. You can add Product Tags, Prod
 
 Also, you can import your Wix Store products into the app and assign products to sellers. You can customize the product's form from this section of the app.
 
-[Multi-Vendor Marketplace for Wix: Insert Images to Description & FAQs](https://webkul.com/blog/multi-vendor-marketplace-for-shopify-insert-images-to-description-faqs/)
+[Multi-Vendor Marketplace for Wix: Insert Images to Description & FAQs](https://webkul.com/blog/multi-vendor-marketplace-for-wix-insert-images-to-description-faqs/)
 
 Screenshot lists the submenu:
 

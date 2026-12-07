@@ -47,13 +47,13 @@ You will receive a pop-up like so:
 
 ![pause subscription](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/04/pausesubscriptionn.webp)
 
-This action will redirect you to the Shopify Approve App Charges page. There you need to approve the charges and proceed. Further, you'll land on a page like this:
+This action will redirect you to the Wix Approve App Charges page. There you need to approve the charges and proceed. Further, you'll land on a page like this:
 
 ![Choose-Plan-3](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/04/resumesubscription.webp)
 
 Here, you'll have the **Resume Subscription** button which you can use whenever you'll wish to get back.
 
-**Note:** Whenever you'll open the app from the 'App section' of Shopify backend, you'll land on the page shown above.
+**Note:** Whenever you'll open the app from the 'App section' of Wix backend, you'll land on the page shown above.
 
 You won't be able to access the Multivendor backend until and unless you resume the app's subscription.
 
@@ -89,7 +89,7 @@ Related FAQs
 *   Admin can't make changes to the configurations, products, sellers or any other marketplace data.
 *   No webhook will work.
 *   Sellers won't be able to login to their seller panels.
-*   Product updates done at Shopify end will not sync with the Multivendor Marketplace app.
+*   Product updates done at Wix end will not sync with the Multivendor Marketplace app.
 
 **Question:** Will the seller profile be visible on my storefront?
 
@@ -97,7 +97,7 @@ Related FAQs
 
 **Question:** When can I resume my subscription?
 
-**Answer:** You can resume the subscription anytime you want by clicking on the app from the Shopify app section.
+**Answer:** You can resume the subscription anytime you want by clicking on the app from the Wix app section.
 
 Need Help?
 ----------
@@ -105,5 +105,5 @@ Need Help?
 Furthermore, if you have any issues, please drop an email at support@webkul.com. You can also create a ticket at  [Webkul UV Desk](https://webkul.uvdesk.com/en/customer/create-ticket/).
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

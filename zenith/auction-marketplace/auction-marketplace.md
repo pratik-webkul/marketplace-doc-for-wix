@@ -60,11 +60,11 @@ let you convert your online store into a marketplace with an add-on to make it a
 
 #### Multi-Vendor Online Auction Marketplace for Wix
 
-If you are using [Shopify](https://www.shopify.com/?ref=webkul) as your platform then the search for this solution will take you up to [Multi-Vendor Marketplace](https://apps.shopify.com/multi-vendor-marketplace) for Wix  
+If you are using [Wix](https://www.wix.com/?ref=webkul) as your platform then the search for this solution will take you up to [Multi-Vendor Marketplace](https://www.wix.com/app-market/multi-vendor-marketplace) for Wix  
 
 Multi-Vendor Marketplace app for Wix will help you set up a flexible online marketplace where you can add unlimited sellers and products with multiple add-ons to enhance your store.
 
-One such add-on to create online auctions on your marketplace is [Product Auction for Sellers](/zenith/featured-app/marketplace-product-add-ons/product-auction-for-seller) which is basically an integration of the Shopify [Product Auction](https://apps.shopify.com/product-auction) app.
+One such add-on to create online auctions on your marketplace is [Product Auction for Sellers](/zenith/featured-app/marketplace-product-add-ons/product-auction-for-seller) which is basically an integration of the Wix [Product Auction](https://apps.wix.com/product-auction) app.
 
 This integration will let you allow your sellers to put products up for auction and later you can earn commission on each product sold on auction.
 
@@ -74,7 +74,7 @@ Moreover, all the auction-related details can be managed by the admin as well as
 
 ###### Demo of how your products with the auction will be displayed on the frontend using the app:
 
-[![online auction website](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/01064333/screencapture-auction-10-myshopify-products-antique-gramophone-2019-07-01-12-11-40.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/01064333/screencapture-auction-10-myshopify-products-antique-gramophone-2019-07-01-12-11-40.png)
+[![online auction website](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/01064333/screencapture-auction-10-mywix-products-antique-gramophone-2019-07-01-12-11-40.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/01064333/screencapture-auction-10-mywix-products-antique-gramophone-2019-07-01-12-11-40.png)
 
 Selling Artwork on Online Auction
 ---------------------------------
@@ -95,7 +95,7 @@ Image Source: Pexels
 
 In the end, I hope you'll get help from this article to build or start your own online auction marketplace & get your customers into the field of bidding & winning!
 
-Install the [Multi-Vendor Marketplace](https://apps.shopify.com/multi-vendor-marketplace) app now & build your own auction site today with the [Product Auction](https://apps.shopify.com/product-auction) app.
+Install the [Multi-Vendor Marketplace](https://www.wix.com/app-market/multi-vendor-marketplace) app now & build your own auction site today with the [Product Auction](https://apps.wix.com/product-auction) app.
 
 
 If you want to understand **how to use the Product Auction for Seller featured app with the Marketplace app** and configure an auction marketplace step by step, you can refer to the official user guide below:
@@ -109,5 +109,5 @@ In case of any issue or suggestion, create a ticket at [Webkul UV desk](https:/
 _⠀⠀⠀⠀⠀⠀⠀⠀_
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

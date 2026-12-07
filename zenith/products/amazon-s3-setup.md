@@ -65,8 +65,8 @@ Further, inside this bucket, you need to create the following folders by the exa
 *   **store\_banner**: Used to store the banner image used by your marketplace sellers.
 *   **checkout-image**: This will store the checkout image used in your shop.
 *   **shipping\_label**: All the shipping labels generate using any [shipping feature app](/zenith/marketplace-shipping/marketplace-shipping) will be stored here.
-*   **seller\_shop\_logo**: Here, the shop logos of your sellers' synced Shopify stores will be stores. (Only for '[Create an app for sellers](/zenith/featured-app/connector/seller-shopify-store-connector)' feature app users. )
-*   **icon\_img**: This will store icon images, only for '[Create an app for sellers](https://webkul.com/blog/shopify-multivendor-marketplace-seller-product-sync-new-theme/)' feature app users.
+*   **seller\_shop\_logo**: Here, the shop logos of your sellers' synced Wix stores will be stores. (Only for '[Create an app for sellers](/zenith/featured-app/connector/seller-shopify-store-connector)' feature app users. )
+*   **icon\_img**: This will store icon images, only for '[Create an app for sellers](https://webkul.com/blog/wix-multivendor-marketplace-seller-product-sync-new-theme/)' feature app users.
 *   **favicon\_img**: This will store the favicon image used in your marketplace.
 *   **ff\_logo**: Used to store 'fulfilled by admin' logo. (Only for '[Stock Management](/zenith/featured-app/marketplace-product-add-ons/stock-management)' feature app users.)
 *   **badge\_img**: Used to store seller badges in case you are using the [Seller Badge](/zenith/featured-app/seller-add-ons/seller-and-customer-badge) feature app.
@@ -109,5 +109,5 @@ Need help?
 Furthermore, if you have any issues or if you want us to configure the Amazon S3 for you, please drop an email at support@webkul.com. You can also create a ticket at  [Webkul UV Desk](https://webkul.uvdesk.com/en/customer/create-ticket/).
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

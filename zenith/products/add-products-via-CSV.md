@@ -8,9 +8,9 @@ author: Chirag Tyagi
 
 
 
-[Multi-vendor Marketplace app for Wix](https://store.webkul.com/Shopify-Multi-Vendor-Marketplace.html) provides an ultimate solution for the e-Commerce merchants to convert their stores into fully-fledged marketplaces.
+[Multi-vendor Marketplace app for Wix](https://store.webkul.com/Wix-Multi-Vendor-Marketplace.html) provides an ultimate solution for the e-Commerce merchants to convert their stores into fully-fledged marketplaces.
 
-Despite the fact that Shopify is one of the simplest platforms to start an online business.
+Despite the fact that Wix is one of the simplest platforms to start an online business.
 
 You have to deal with bulk product upload, add multiple sellers at a time, **sellers requesting for the option to add products in bulk** if you [run an online marketplace](/zenith/introduction/).
 
@@ -85,7 +85,7 @@ CSV File Error
 
 ### **Solution**
 
-> You can use **Amazon S3** Or use **Shopify CDN**. **[Checkout the Detailed Guide](https://metafieldsmanager.thebestagency.com/tutorials/import/upload-assets)**
+> You can use **Amazon S3** Or use **Wix CDN**. **[Checkout the Detailed Guide](https://metafieldsmanager.thebestagency.com/tutorials/import/upload-assets)**
 
 **[Merchant Amazon S3 Setup Guide](/zenith/products/amazon-s3-setup.html)**
 
@@ -103,7 +103,7 @@ Make sure that sellers have added the option value as "Default Title" if any pro
 
  Mistake 4: Mismatch of Columns in CSV file
 ----------------------
-Sometimes, admin upload the exact product CSV file downloaded from the Shopify store. This contradicts the instructions provided in the app and resulting in the column mismatch.
+Sometimes, admin upload the exact product CSV file downloaded from the Wix store. This contradicts the instructions provided in the app and resulting in the column mismatch.
 
 Mismatch of the number of attributes with the number of columns will throw errors while validating the CSV file.
 
@@ -219,7 +219,7 @@ To successfully validate and upload the CSV file in the Multi-vendor Marketplace
 
 \-Firstly, always try to **download the Product CSV file** from the app, **modify it as per your requirement** and then, **validate** & **upload** the same in the app.
 
-**Suggestion**:- Avoid uploading the exact CSV file downloaded from your Shopify store.
+**Suggestion**:- Avoid uploading the exact CSV file downloaded from your Wix store.
 
 \-The **image URLs** used in the CSV file should be **publically accessible**.
 
@@ -235,4 +235,4 @@ To successfully validate and upload the CSV file in the Multi-vendor Marketplace
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)

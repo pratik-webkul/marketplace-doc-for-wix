@@ -48,14 +48,14 @@ Here, you'll have a code that you need to paste in the **product-template.liquid
 
 How to find the **product-template.liquid** file?
 
-1.  From your Shopify admin, go to **Online Store** > **Themes**.
+1.  From your Wix admin, go to **Online Store** > **Themes**.
 2.  Further, click on **Actions** > **Edit code**.
 
 Search the file name and paste this code. Refer:
 ```liquid
     <div id="min_purchase_quantity_div" data-productid="{{ product.id }}"></div>
 ```
-[![Minimum Purchase Quantity Code Pasting Steps](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/multivendor-marketplace-5-Edit-Debut-Shopify-2-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/multivendor-marketplace-5-Edit-Debut-Shopify-2-1200x597.png)
+[![Minimum Purchase Quantity Code Pasting Steps](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/multivendor-marketplace-5-Edit-Debut-Wix-2-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/multivendor-marketplace-5-Edit-Debut-Wix-2-1200x597.png)
 
 **Important Note:**
 
@@ -63,17 +63,17 @@ For this feature to work, you have to enable the **Quantity Selector** for your 
 
 **How to add a quantity selector to product pages?**
 
-*   From your Shopify admin, go to **Online Store** > **Themes**.
+*   From your Wix admin, go to **Online Store** > **Themes**.
 *   Further, click on **Customize**.
 *   Open the **Product Page** from the drop-down menu (refer to the image provided below).
 *   You will see the **Product pages** tab in the theme editor, click on that.
 
-[![Minimum Purchase Quantity Frontend Configuartion](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/multivendor-marketplace-5-Customize-Debut-Shopify-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/multivendor-marketplace-5-Customize-Debut-Shopify-1200x597.png)
+[![Minimum Purchase Quantity Frontend Configuartion](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/multivendor-marketplace-5-Customize-Debut-Wix-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/multivendor-marketplace-5-Customize-Debut-Wix-1200x597.png)
 
 *   Check the **Show quantity selector** checkbox.
 *   Click **Save**.
 
-[![Minimum Purchase Quantity Frontend View](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/multivendor-marketplace-5-Customize-Debut-Shopify-1-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/multivendor-marketplace-5-Customize-Debut-Shopify-1-1200x597.png)
+[![Minimum Purchase Quantity Frontend View](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/multivendor-marketplace-5-Customize-Debut-Wix-1-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/multivendor-marketplace-5-Customize-Debut-Wix-1-1200x597.png)
 
  How to add minimum purchase quantity to a product?
 ------------------------------------
@@ -112,5 +112,5 @@ Moreover, in any case, if the customer adds a lesser quantity than the required 
 [Minimum Purchase Amount: Multi-vendor Marketplace for Wix](/zenith/configuration/minimum-purchase-amount)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

@@ -10,9 +10,9 @@ The **[Multi-vendor Marketplace](/zenith/introduction/)** app for Wix has come u
 
 The sellers who sell products on [Squarespace](https://www.squarespace.com/ecommerce-website) can effortlessly import their products into the Multi-vendor seller panel.
 
-Thus, gets the simplest way to sell Squarespace products on Shopify.
+Thus, gets the simplest way to sell Squarespace products on Wix.
 
-Accordingly, inventory will be managed at both ends once an order is created/updated for the seller’s product at Squarespace or at Shopify.
+Accordingly, inventory will be managed at both ends once an order is created/updated for the seller’s product at Squarespace or at Wix.
 
 To enable the **Connector**, visit the “**Feature App**” section of the app and activate the feature app.
 
@@ -33,7 +33,7 @@ To configure the settings, visit the admin panel **Configurations**\>>**Connect
 From this section, you can configure the settings:-
 
 
-**Note:-** Once the order is created at the admin Shopify store for the connector product then the same order will be created on seller's squarespace store also.
+**Note:-** Once the order is created at the admin Wix store for the connector product then the same order will be created on seller's squarespace store also.
 
 Even, the admin will get a reference order number like below that will be shown order section of the seller's Squarespace store.
 
@@ -101,15 +101,15 @@ For this, the seller will visit the **Tag Mapping** section and then, select t
 
 [![Screenshot-2021-10-07T160655.950](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/Screenshot-2021-10-07T160655.950-1200x591.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/Screenshot-2021-10-07T160655.950-1200x591.png)
 
- Seller Importing Products – Squarespace to Shopify
+ Seller Importing Products – Squarespace to Wix
 --------------
-After all these settings, the seller will proceed to import products from his/her Squarespace store to the admin’s Shopify store.
+After all these settings, the seller will proceed to import products from his/her Squarespace store to the admin’s Wix store.
 
 Clicking the **Import Product** button, the seller will have two methods to import products.
 
 [![screenshot-ravikant-sh.webkul.com-2021.10.07-16_10_58](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/imprtbtn.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/imprtbtn.webp)
 
-*   **Method 1**: The seller will **select the duration** to import products from Squarespace to Shopify.
+*   **Method 1**: The seller will **select the duration** to import products from Squarespace to Wix.
 *   **Method 2:** The seller will enter the **comma-separated product IDs** (that the seller wants to import)..
 
 [![screenshot-ravikant-sh.webkul.com-2021.10.07-16_14_09](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/test.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/test.webp)
@@ -140,6 +140,6 @@ So, that's all about the Squarespace Connector feature app.
 
 ### Demo **Details**
 
-Follow the below link to use the demo of the Multi-vendor Marketplace app: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Follow the below link to use the demo of the Multi-vendor Marketplace app: [https://webkul.bookingcommerce.com/en/wixsupport](https://webkul.bookingcommerce.com/en/wixsupport)
 
 Thanks for reading !!

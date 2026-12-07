@@ -6,13 +6,13 @@ author: Chirag Tyagi
 
 # User Guide for Delivery Slot Management
 
-[Delivery Slot Management app](https://apps.shopify.com/delivery-slot-management) is a simplified solution to offer scheduled deliveries on Shopify store products.
+[Delivery Slot Management app](https://apps.wix.com/delivery-slot-management) is a simplified solution to offer scheduled deliveries on Wix store products.
 
 The app allows the merchants to add delivery method to the app, create slots for the customers for on-time deliveries and fixed-day deliveries.
 
 Thus, let customers select a slot when they wish to get the item delivered.
 
-Now, the [Delivery Slot Management app](https://webkul.com/blog/delivery-slot-management-for-shopify/) is integrated with the very popular **[Multi-vendor Marketplace app](/zenith/introduction/) for Wix.
+Now, the [Delivery Slot Management app](https://webkul.com/blog/delivery-slot-management-for-wix/) is integrated with the very popular **[Multi-vendor Marketplace app](/zenith/introduction/) for Wix.
 
 Enabling this feature app, the merchant can allow sellers to add delivery method and create slots for the customers.
 
@@ -35,7 +35,7 @@ Also, the app is compatible with [Store Pickup](/zenith/featured-app/shipping/st
 
  How To Enable This Feature App?
 --------------
-To get this feature app firstly, you need to install the Delivery Slot Management App on your Shopify store.
+To get this feature app firstly, you need to install the Delivery Slot Management App on your Wix store.
 
 Once done, visit the Feature App section and install the app.
 
@@ -43,9 +43,9 @@ Once done, visit the Feature App section and install the app.
 
  Configuration
 ---------------
-#### **Shopify Admin Panel**
+#### **Wix Admin Panel**
 
-Now, coming to the Delivery Slot Management App on Shopify admin, you need to visit the Configuration menu and enable the option.
+Now, coming to the Delivery Slot Management App on Wix admin, you need to visit the Configuration menu and enable the option.
 
 [![Delivery Slot Management- configure](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/Screenshot-6-1200x506.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/Screenshot-6-1200x506.png)
 
@@ -53,15 +53,15 @@ In this configuration, you will have a configuration "**Include Vendor Delivery 
 
 Enabling this tab, both admin's and vendor's delivery method will be shown to the customers.
 
-[![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/Shopify-1200x549.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/Shopify-1200x549.png)
+[![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/Wix-1200x549.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/Wix-1200x549.png)
 
 Moreover, you can choose if you want to show the admin's or the vendor's delivery methods on product page.
 
-[![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/Shopify-1-1200x499.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/Shopify-1-1200x499.png)
+[![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/Wix-1-1200x499.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/Wix-1-1200x499.png)
 
 #### **Assign Delivery Method To Vendor**
 
-[![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/Shopify-2-1200x549.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/Shopify-2-1200x549.png)
+[![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/Wix-2-1200x549.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/Wix-2-1200x549.png)
 
 #### **Multi-vendor Admin Panel**
 
@@ -220,8 +220,8 @@ So, that’s all about the Delivery Slot Management app for the seller.
 
 ### Demo
 
-Please check the **Demo** here: [https://delivery-slot-management-demo.myshopify.com/pages/demo](https://delivery-slot-management-demo.myshopify.com/pages/demo)
+Please check the **Demo** here: [https://delivery-slot-management-demo.mywix.com/pages/demo](https://delivery-slot-management-demo.mywix.com/pages/demo)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

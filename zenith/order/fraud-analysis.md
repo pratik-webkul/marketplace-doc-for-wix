@@ -9,7 +9,7 @@ author: Chirag Tyagi
 
 In a [Multivendor Marketplace App](/zenith/introduction/), the fraud analysis system operates in the backend to evaluate the risk associated with each customer order.
 
-Utilizing data such as billing details, shipping addresses, IP geolocation, and transaction history, Shopify's algorithms swiftly assess the likelihood of fraud.
+Utilizing data such as billing details, shipping addresses, IP geolocation, and transaction history, Wix's algorithms swiftly assess the likelihood of fraud.
 
 In the Multivendor app, the fraud analysis system flags high-risk orders and instantly notifies sellers through the marketplace app.
 
@@ -74,4 +74,4 @@ After Marked by the admin as safe the seller can fulfill the order.
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)

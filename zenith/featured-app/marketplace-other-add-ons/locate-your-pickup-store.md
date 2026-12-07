@@ -12,7 +12,7 @@ Now provide your Seller store location to your customers so they can easily find
 
 **Please Note**:- This feature app is free of cost but to use the featured app:
 
-You need to install the [Locate Your Pickup Store](https://webkul.com/blog/locate-your-pickup-store-app-for-shopify/) app on your store i.e. $7 per month over and above your current Multivendor plan.
+You need to install the [Locate Your Pickup Store](https://webkul.com/blog/locate-your-pickup-store-app-for-wix/) app on your store i.e. $7 per month over and above your current Multivendor plan.
 
   
 Suppose you opt for $100 USD per month plan, then, you will be charged $100+$7=$107 per month.
@@ -39,7 +39,7 @@ Once you install the app then admin will be able to see Store Locator configurat
 
 By default, this configuration is enabled but admin can disable it at any time.
 
-**All the other admin side configurtion will be available on the [Locate you Pick up store](https://webkul.com/blog/locate-your-pickup-store-app-for-shopify/) stand alone app** **for Wix**.
+**All the other admin side configurtion will be available on the [Locate you Pick up store](https://webkul.com/blog/locate-your-pickup-store-app-for-wix/) stand alone app** **for Wix**.
 
 ### How Seller can add their Store location
 
@@ -92,7 +92,7 @@ Save the location.
 
  Admin Side Store location
 ----------------------
-All the saved location will be listed at the [Locate your Pick up store](https://webkul.com/blog/locate-your-pickup-store-app-for-shopify/) Stand alone app on their Shopify end as shown in the below image
+All the saved location will be listed at the [Locate your Pick up store](https://webkul.com/blog/locate-your-pickup-store-app-for-wix/) Stand alone app on their Wix end as shown in the below image
 
 [![unnamed-file](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/11/unnamed-file-1200x458.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/11/unnamed-file-1200x458.png)
 
@@ -103,5 +103,5 @@ He/She can only activate or deactivate the Seller store location by clicking on 
 [![cdasdcs](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/11/cdasdcs-1200x451.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/11/cdasdcs-1200x451.png)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

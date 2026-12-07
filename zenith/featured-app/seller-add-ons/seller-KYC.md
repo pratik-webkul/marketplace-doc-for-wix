@@ -8,7 +8,7 @@ author: Chirag Tyagi
 
 In today’s digital marketplace, trust and compliance are essential.
 
-To help marketplace owners build a secure and verified seller ecosystem, we provide a powerful **KYC (Know Your Customer) Feature App** designed specifically for **[Multivendor Marketplace](https://store.webkul.com/Shopify-Multi-Vendor-Marketplace.html)**.
+To help marketplace owners build a secure and verified seller ecosystem, we provide a powerful **KYC (Know Your Customer) Feature App** designed specifically for **[Multivendor Marketplace](https://store.webkul.com/Wix-Multi-Vendor-Marketplace.html)**.
 
 This feature ensures that every seller on your platform is properly verified before doing business, helping prevent fraud and improving overall platform credibility.
 
@@ -111,5 +111,5 @@ The Seller KYC feature in the Multivendor Marketplace app allows sellers to comp
 This helps ensure that seller information is accurate while promoting trust across the platform.
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

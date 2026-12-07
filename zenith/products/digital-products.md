@@ -145,9 +145,9 @@ Here, the admin will have the code that needs to be pasted with all the instruct
 
 [![Instructions Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/dg15.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/dg15.webp)
 
-For pasting the codes, go to Shopify Backend > Online Store > Actions >Edit Code:
+For pasting the codes, go to Wix Backend > Online Store > Actions >Edit Code:
 
-[![multivendor marketplace 4 Themes Shopify](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/dg16.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/dg16.webp)
+[![multivendor marketplace 4 Themes Wix](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/dg16.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/dg16.webp)
 
 Search for customer/order.liquid template file, search 'line\_item' in the code & paste the following code in the tag as shown in the image below:
 ```
@@ -155,7 +155,7 @@ Search for customer/order.liquid template file, search 'line\_item' in the code 
 ```
 * * *
 
-[![multivendor marketplace 4 Edit Debut Shopify](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/04/multivendor-marketplace-4-Edit-Debut-Shopify.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/04/multivendor-marketplace-4-Edit-Debut-Shopify.png)
+[![multivendor marketplace 4 Edit Debut Wix](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/04/multivendor-marketplace-4-Edit-Debut-Wix.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/04/multivendor-marketplace-4-Edit-Debut-Wix.png)
 
 ### Frontend View
 
@@ -217,5 +217,5 @@ This all about Multivendor Marketplace digital products!
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

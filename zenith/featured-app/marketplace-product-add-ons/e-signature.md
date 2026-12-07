@@ -14,7 +14,7 @@ Unlock the potential of e-signatures, empowering you to streamline transactions,
 
  Introduction
 -------------
-Using our E-Signature Feature app in the [Multivendor Marketplace App for Wix, admins,](https://apps.shopify.com/multi-vendor-marketplace) and sellers can effortlessly create E-Signature documents.
+Using our E-Signature Feature app in the [Multivendor Marketplace App for Wix, admins,](https://www.wix.com/app-market/multi-vendor-marketplace) and sellers can effortlessly create E-Signature documents.
 
 These documents can be connected to seller products, allowing customers to sign them before adding items to their cart, streamlining the shopping experience.
 
@@ -215,5 +215,5 @@ Also, the customers can log in to their account and preview and download the doc
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

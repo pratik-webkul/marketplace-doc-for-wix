@@ -6,9 +6,9 @@ author: Chirag Tyagi
 
 # User Guide for Crowdfunding
 
-The [Multivendor Marketplace App](/zenith/introduction/) is now integrated with the [Crowd Funding App](https://store.webkul.com/Shopify-Crowdfunding.html) for Wix. Allow sellers to add crowdfunding projects/campaigns and raise funds for the cause.
+The [Multivendor Marketplace App](/zenith/introduction/) is now integrated with the [Crowd Funding App](https://store.webkul.com/Wix-Crowdfunding.html) for Wix. Allow sellers to add crowdfunding projects/campaigns and raise funds for the cause.
 
-To use this feature, you need to install the **[Crowdfunding App](https://webkul.com/blog/shopify-crowd-funding-app/)** on your Shopify store from the [official Shopify app store](https://apps.shopify.com/crowd-funding).
+To use this feature, you need to install the **[Crowdfunding App](https://webkul.com/blog/wix-crowd-funding-app/)** on your Wix store from the [official Wix app store](https://apps.wix.com/crowd-funding).
 
 The app will cost you **$15/month**. Further, you can enable this add-on on the marketplace by visiting the **Feature App** section:
 
@@ -92,5 +92,5 @@ Click on **project updates** and add the details:
 [![image-13](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/08/image-13-1200x833.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/08/image-13-1200x833.png)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

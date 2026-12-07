@@ -97,5 +97,5 @@ With the **Digital Product feature** in the Webkul Multivendor Marketplace app, 
 Thanks for reading 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

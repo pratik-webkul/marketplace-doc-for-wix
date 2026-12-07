@@ -89,5 +89,5 @@ Further, this how the sellers can be filtered based on categories & tags:
 **Note**: In case you are using **Theme 4** for the seller profile page then please check [this](https://webkul.uvdesk.com/en/blog/theme-4-code-for-seller-tags-categories).
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

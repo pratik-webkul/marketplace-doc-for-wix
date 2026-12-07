@@ -7,7 +7,7 @@ author: Chirag Tyagi
 
 # User Guide for Multi-location Inventory
 
-Recently, we have launched the [Multi-location Inventory](https://help.shopify.com/en/api/guides/inventory-migration-guide) feature. Thus, we came up with the same thought of developing a similar feature app named **Multi-inventory Location**.
+Recently, we have launched the [Multi-location Inventory](https://help.wix.com/en/api/guides/inventory-migration-guide) feature. Thus, we came up with the same thought of developing a similar feature app named **Multi-inventory Location**.
 
 If You have multiple Warehouses at different locations then, this feature app is for You!
 
@@ -25,7 +25,7 @@ Once you enable the multi-inventory option on admin end, both you and your selle
 *   Admin can sync the location details of the admin’s store with the multivendor app.
 *   The seller can update the inventory location from where the order gets fulfilled.
 *   Admin can set a fixed default Inventory Location for each Seller separately.
-*   **[Multi-location+Store Pickup](https://webkul.com/blog/multi-vendor-marketplace-for-shopify-multilocation-inventorystore-pickup/)** option available.
+*   **[Multi-location+Store Pickup](https://webkul.com/blog/multi-vendor-marketplace-for-wix-multilocation-inventorystore-pickup/)** option available.
 
 **Now, you can check the video Tutorial here as well.**
 
@@ -51,7 +51,7 @@ In order to track the inventory on multiple locations, the admin will add variou
 
 In addition to it, you can set a fulfillment priority to any of the added locations where you want the orders to be assigned first for the fulfillment.
 
-[![Multi-inventory2](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/01/supriya4-Locations-Shopify.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/01/supriya4-Locations-Shopify.png)
+[![Multi-inventory2](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/01/supriya4-Locations-Wix.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/01/supriya4-Locations-Wix.png)
 
 Coming to the Multivendor App…
 
@@ -65,13 +65,13 @@ Here, the admin will get the option to enable the Multilocation feature for the 
 
 Change Status:- Firstly, you need to enable the Multi-location status for the sellers. Later, if you disable this tab, all the seller’s default location will be disabled with this action.
 
-#### **Add Shopify Location**
+#### **Add Wix Location**
 
-Now, you need to add the locations in your shopify and those locations can be synced with the app.
+Now, you need to add the locations in your wix and those locations can be synced with the app.
 
-In case you choose this location type, your product inventory will get transferred to the primary location added from the Shopify end (Shopify Settings>Locations>Add Location).
+In case you choose this location type, your product inventory will get transferred to the primary location added from the Wix end (Wix Settings>Locations>Add Location).
 
-[![multi vendor marketplace](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/08/JohnDoe2-_-Locations-_-Shopify-1.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/08/JohnDoe2-_-Locations-_-Shopify-1.png)
+[![multi vendor marketplace](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/08/JohnDoe2-_-Locations-_-Wix-1.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/08/JohnDoe2-_-Locations-_-Wix-1.png)
 
  **Multi-location Inventory**
 ---------------------
@@ -79,7 +79,7 @@ Now, you can view all the added inventory locations in the **Multi-location Inv
 
 [![multi vendor marketplace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/multilocationfour.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/multilocationfour.webp)
 
-In the Multi-location Inventory section, you can view the list of all the added locations. You can add Multi-vendor locations. Also, you can sync the Shopify locations to the app.
+In the Multi-location Inventory section, you can view the list of all the added locations. You can add Multi-vendor locations. Also, you can sync the Wix locations to the app.
 
 **NOTE: You can’t disable the default inventory location from the app.  
 Also, once** any location is disabled from the app, the same location will still be available on the **admin’s Store.**
@@ -90,7 +90,7 @@ Additionally, you will get an option to enable the inventory location feature f
 
 Your sellers will get the multi-location inventory feature on their respective panels only when you enable the tab.
 
-[![sync shopify location](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/multilocationfive.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/multilocationfive.webp)
+[![sync wix location](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/multilocationfive.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/multilocationfive.webp)
 
 > **Note**:- You can’t delete the primary location.
 
@@ -197,9 +197,9 @@ Once fulfilled, the seller will get the details in the Fulfillment detail sectio
 
 Follow the link below to use the demo of **Multivendor Marketplace-Multi-Location Inventory** Feature App :
 
-[https://multi-location-inventory-mvm.myshopify.com/pages/multi-location-inventory-demo](https://multi-location-inventory-mvm.myshopify.com/pages/multi-location-inventory-demo)
+[https://multi-location-inventory-mvm.mywix.com/pages/multi-location-inventory-demo](https://multi-location-inventory-mvm.mywix.com/pages/multi-location-inventory-demo)
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 

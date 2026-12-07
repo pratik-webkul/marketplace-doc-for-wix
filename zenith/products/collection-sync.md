@@ -12,7 +12,7 @@ By this time, you might have started using the [Multivendor Marketplace App for 
 
 This manual will help you understand how you can create Collections in the App.
 
-Please make sure that you have a fair idea about the type of Collections in Shopify, ie. [Manual and Automatic/Smart Collections](https://help.shopify.com/en/manual/products/collections). You can also check the same from here.
+Please make sure that you have a fair idea about the type of Collections in Wix, ie. [Manual and Automatic/Smart Collections](https://help.wix.com/en/manual/products/collections). You can also check the same from here.
 
 
  Admin End
@@ -27,7 +27,7 @@ Now once this is done, you will now have the "Collection" menu under the Product
 
 [![Collection](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/col2.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/col2.webp)
 
-You can use the "Sync" button to sync all the Collections from the Shopify Store to the Multivendor App.
+You can use the "Sync" button to sync all the Collections from the Wix Store to the Multivendor App.
 
 Once synced, Admin can even enable/disable the Collection from the App. If the collection is enabled from the App then
 
@@ -55,7 +55,7 @@ The seller can view the smart collection either as shown in the above screenshot
 
 [![Collection](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/col6.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/col6.webp)
 
-### Shopify Multivendor Marketplace Demo
+### Wix Multivendor Marketplace Demo
 
-Check out: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Check out: [https://webkul.bookingcommerce.com/en/wixsupport](https://webkul.bookingcommerce.com/en/wixsupport)
 

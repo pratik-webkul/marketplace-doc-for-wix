@@ -192,7 +192,7 @@ On product form:
 
 **Please note that in accordance with the existing operational flow, the app presently permits a maximum of 50 multi-select options.**
 
-### Product Custom fields will save as Product Metafields in Shopify
+### Product Custom fields will save as Product Metafields in Wix
 
 The benefit of adding custom fields as meta fields: It's useful for storing extra information regarding products.
 
@@ -200,7 +200,7 @@ They can be used to track data for internal use, customize the appearance of you
 
 Also, Metafields help to store and transfer data between your store and another ecommerce system such as CRM, ERP, or IMS.
 
-In short, Metafields allows you to add additional custom data in your Shopify store.
+In short, Metafields allows you to add additional custom data in your Wix store.
 
 ### Add Product Custom Fields as Product Tags
 
@@ -277,7 +277,7 @@ Go to **MultiVendor Marketplace Admin Panel** > **Customization** > **Order Conf
 
 ALLOW SELLER TO ADD EXTRA INFORMATION FOR ORDER: Enable this option to let your sellers add extra information regarding the order.
 
-UPDATE EXTRA INFORMATION ABOUT THE ORDER AT SHOPIFY END: From this option, you can choose whether you want to update extra information at the Shopify end or not.
+UPDATE EXTRA INFORMATION ABOUT THE ORDER AT WIX END: From this option, you can choose whether you want to update extra information at the Wix end or not.
 
 Now, the admin can add these fields to the order by going to **MultiVendor Marketplace Admin Panel** > **Configuration** > **Custom Fields** > **+Add Custom Fields**
 
@@ -301,7 +301,7 @@ Display extra information about the product on your store's product description 
 
 If in case, the custom fields aren't visible on storefront then search for **wk-custom-meta-field.liquid** file.
 
-Further, if you are unable to find the **wk-custom-meta-field.liquid** file on Shopify backend, then click on the '**Regenerate**' button.
+Further, if you are unable to find the **wk-custom-meta-field.liquid** file on Wix backend, then click on the '**Regenerate**' button.
 
 This action will create a template file by the name '**wk-custom-meta-field.liquid**'.
 
@@ -329,7 +329,7 @@ Example- For adding three custom fields, we need to paste the code like this (th
 ```liquid
     <p>{{ product.metafields.wk_custom_field["seller info"] }}</p>
 ```
-To implement the same, you'll need to have advanced knowledge of **Shopify's Templating Language**, i.e., **Liquid**.
+To implement the same, you'll need to have advanced knowledge of **Wix's Templating Language**, i.e., **Liquid**.
 
 So, ask your developers to do the same.  
   
@@ -343,13 +343,13 @@ Respectively, to show the product custom detail on the desired page, you need to
 
 ### How to find the product-template.liquid file?
 
-Simply, go to **Shopify backend** \> **Online Store** > **Themes** > **Actions** > **Edit Code**
+Simply, go to **Wix backend** \> **Online Store** > **Themes** > **Actions** > **Edit Code**
 
-[![edit theme](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/24085248/AwesomeScreenshot-demo-store-Themes-Shopify-2019-07-24-14-07-54.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/24085248/AwesomeScreenshot-demo-store-Themes-Shopify-2019-07-24-14-07-54.png)
+[![edit theme](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/24085248/AwesomeScreenshot-demo-store-Themes-Wix-2019-07-24-14-07-54.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/24085248/AwesomeScreenshot-demo-store-Themes-Wix-2019-07-24-14-07-54.png)
 
 Search for the file name, paste the codes and save.
 
-[![liquid files](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/24085524/AwesomeScreenshot-demo-store-Edit-Debut-Shopify-2019-07-24-14-07-73.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/24085524/AwesomeScreenshot-demo-store-Edit-Debut-Shopify-2019-07-24-14-07-73.png)
+[![liquid files](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/24085524/AwesomeScreenshot-demo-store-Edit-Debut-Wix-2019-07-24-14-07-73.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/24085524/AwesomeScreenshot-demo-store-Edit-Debut-Wix-2019-07-24-14-07-73.png)
 
 If you are having any trouble regarding the code-pasting or any other configuration, please don’t hesitate to contact us at support@webkul.com.
 
@@ -432,7 +432,7 @@ Now if you want to update multiple custom fields at once?
 [![edit in bulk ](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/07/save-edited.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/07/save-edited.webp)
 
 Don't have a marketplace but want to build one?  
-Get the app: [Multi-Vendor Marketplace for Wix](https://apps.shopify.com/multi-vendor-marketplace).
+Get the app: [Multi-Vendor Marketplace for Wix](https://www.wix.com/app-market/multi-vendor-marketplace).
 
 ## New Configuration: Permission for Seller in Custom Fields
 
@@ -533,4 +533,4 @@ To use this feature:
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)

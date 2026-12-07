@@ -35,7 +35,7 @@ In the backup instance of the app, you can not perform any action just like ADD,
 
 If you are on a partner store/development store/ not under the
 
-shopify paid plan then you can not use the Multi-vendor Database Backup feature app.
+wix paid plan then you can not use the Multi-vendor Database Backup feature app.
 
 Installation
 ------------
@@ -115,5 +115,5 @@ The admin created an instance and instance is in active status for 2 hours then 
 But in case the instance is in active state for more than 2 hours then you will be charged 5$ per hour.
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
 
