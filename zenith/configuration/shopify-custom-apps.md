@@ -37,19 +37,19 @@ Points to be Noted:-
 -----------
 Merchants have to log in to their dev dashboard through [dev.wix.com](http://dev.wix.com) and then log in to the store.
 
-[![devlogin](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/devlogin-1-1200x545.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/devlogin-1-1200x545.webp)
+![devlogin](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/devlogin-1-1200x545.webp)
 
 After logging in to the dev dashboard with your store, click on the create app button.
 
-[![create app for seller wix store connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/createapp-1-1200x545.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/createapp-1-1200x545.webp)
+![create app for seller wix store connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/createapp-1-1200x545.webp)
 
 Enter the name and click on the create button.
 
-[![app name ](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/appname-1200x545.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/appname-1200x545.webp)
+![app name ](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/appname-1200x545.webp)
 
 You will be redirected to the Create a version page, where you have to fill in the necessary details.
 
-[![create a version page for seller wix store connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/createaversionspage-1155x1024.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/createaversionspage-1155x1024.webp)
+![create a version page for seller wix store connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/createaversionspage-1155x1024.webp)
 
 Now, scroll down and fill in the URLs section.
 
@@ -57,21 +57,21 @@ Follow these steps to find the App URL and Preference URL:-
 
 *   You have to log in to the Multivendor admin portal >> go to the **“Wix Custom Apps”** inside the Configuration menu >> click on the **"Add Wix Private App"** \>> then from the custom app type dropdown select the **"New Custom App"** option >>copy the App URL from there >> paste it into the App URL and Preferences URL block.
 
-[![Wix Custom App ](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/addwixprivateapp-1200x545.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/addwixprivateapp-1200x545.webp)
+![Wix Custom App ](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/addwixprivateapp-1200x545.webp)
 
-[![copy wix app url ](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/customapptypeappurl-1200x545.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/customapptypeappurl-1200x545.webp)
+![copy wix app url ](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/customapptypeappurl-1200x545.webp)
 
 And, paste the link here.
 
-[![paste url](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/sellersideurlpaste-1200x545.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/sellersideurlpaste-1200x545.webp)
+![paste url](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/sellersideurlpaste-1200x545.webp)
 
 Now, go back to the **“**Wix Custom Apps**”** in the admin portal and copy the other URL under the App URL.
 
-[![copy wix other url ](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/customapptypeotherurl-1200x545.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/customapptypeotherurl-1200x545.webp)
+![copy wix other url ](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/customapptypeotherurl-1200x545.webp)
 
 And, paste it here in the Redirect URL along with the App URL. Only use a comma ( , ) to separate them.
 
-[![paste other url](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/pasteredirecturl-1200x545.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/pasteredirecturl-1200x545.webp)
+![paste other url](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/pasteredirecturl-1200x545.webp)
 
  Provide the required permissions in the Wix private app
 -----------------
@@ -83,23 +83,23 @@ Now, copy these required permissions and paste them into the scope block altoget
 
 `read_locations,read_orders, write_orders,read_products, write_products,read_markets_home,read_customers,write_customers,read_themes,write_themes,read_publications,write_publications`
 
-[![scope](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/scopes-1200x545.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/scopes-1200x545.webp)
+![scope](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/scopes-1200x545.webp)
 
 Then, click on Release. A field to enter the version name will appear. You can fill it in or leave it blank; the name will be auto-generated. Click on release.
 
-[![release version](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/versionname-1-1200x545.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/versionname-1-1200x545.webp)
+![release version](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/versionname-1-1200x545.webp)
 
 Go back to your dev dashboard, open the app you just created, and navigate to the settings and copy the client ID from the “Credential” section.
 
-[![client id](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/appsettingcredential-1200x544.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/appsettingcredential-1200x544.webp)
+![client id](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/appsettingcredential-1200x544.webp)
 
-[![copy secret key](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/copysecreatkey-1200x545.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/copysecreatkey-1200x545.webp)
+![copy secret key](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/copysecreatkey-1200x545.webp)
 
 Paste the client ID in the “Api key” block in the **“Wix Custom App”** inside the Configuration menu at the admin portal.
 
 Also, copy the “Secret Key” from the “Credential” section and paste it in the "Access Token" block here. You can name the private app whatever you want.
 
-[![wix secret app form](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/wixsecretappformfill-1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/wixsecretappformfill-1.webp)
+![wix secret app form](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/wixsecretappformfill-1.webp)
 
 And, click on the “save and install” button at the bottom.
 
@@ -107,30 +107,30 @@ After you click the **“Save and Install”** button, the system redirects you 
 
 But, if you get an error message like shown in this image below, then follow the process given below the image.
 
-[![error](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/error-1200x545.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/error-1200x545.webp)
+![error](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/error-1200x545.webp)
 
 Go to your Wix partner account >> navigate to “App distribution” >> All apps >> then click on the custom app you created.
 
-[![app distribution](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/appdistribution-1-1200x545.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/appdistribution-1-1200x545.webp)
+![app distribution](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/appdistribution-1-1200x545.webp)
 
 From the Overview page, click on the "Choose distribution" Button.
 
-[![choose distribution](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/choosedistribution-1200x545.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/choosedistribution-1200x545.webp)
+![choose distribution](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/choosedistribution-1200x545.webp)
 
 Select the "Custom Distribution" option and click Select.
 
-[![customdistribution](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/customdistribution-1200x545.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/customdistribution-1200x545.webp)
+![customdistribution](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/customdistribution-1200x545.webp)
 
 After this, you will be redirected to this page, and you have to ignore this page.
 
-[![ignore](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/ignore-1200x545.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/ignore-1200x545.webp)
+![ignore](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/ignore-1200x545.webp)
 
 Then, go back to your **Multivendor admin panel** and navigate to the **“Wix Custom App”** section under the **Configuration** menu.
 
 After filling in all the required details, click on **“Save & Install”**.  
 Once this is done, the app will be installed successfully.
 
-[![install ](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/installapp-1200x545.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/installapp-1200x545.webp)
+![install ](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/installapp-1200x545.webp)
 
  LEGACY WORKFLOW (Old)
 --------------
@@ -138,19 +138,19 @@ Once this is done, the app will be installed successfully.
 ----------------
 To Add a Wix Custom App, you need to visit the Wix Admin Panel >> Apps >> Develop apps
 
-[![r1](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/r1.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/r1.png)
+![r1](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/r1.png)
 
  Now click on "Create an App"
 
-[![create-app](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/create-app-1200x480.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/create-app-1200x480.png)
+![create-app](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/create-app-1200x480.png)
 
 Enter the name for the app as per your convenience and then click on "Create"
 
-[![enter-name](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/enter-name-1200x526.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/enter-name-1200x526.png)
+![enter-name](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/enter-name-1200x526.png)
 
 Click on "Configure Admin API Scope"
 
-[![configure-api-scope](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/configure-api-scope-1200x488.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/configure-api-scope-1200x488.png)
+![configure-api-scope](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/configure-api-scope-1200x488.png)
 
  Provide the required permissions in the Wix private app
 --------------
@@ -169,22 +169,22 @@ Select these permissions mentioned below:-
 
 `write_inventory,read_locations,read_orders, write_orders,read_products, write_products,read_markets_home`,`read_customers,write_customers`
 
-[![save-issues](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/save-issues-1200x507.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/save-issues-1200x507.png)
+![save-issues](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/save-issues-1200x507.png)
 
 Click on "Install App"
 
-[![install-app](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/install-app-1200x492.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/install-app-1200x492.png)
+![install-app](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/install-app-1200x492.png)
 
 Copy the API credential, after that you need to paste this in Mulvendor Private App
 
-[![api-token](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/api-token-1200x775.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/api-token-1200x775.png)
+![api-token](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/api-token-1200x775.png)
 
 To paste these credentials in the "**Wix private apps**" section of the Multi-vendor Admin Panel  
 Go to Multivendor Admin Panel>> Configuration>>Wix private apps>> Click on "Add wix Private App"
 
-[![Wix-Private-Apps-Admin-mvm](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/ci2.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/ci2.webp)
+![Wix-Private-Apps-Admin-mvm](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/ci2.webp)
 
-[![name-of-the-app](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/ci3.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/ci3.webp)
+![name-of-the-app](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/ci3.webp)
 
 **Please Remember** :- In case you want to delete the Custom app on Wix, firstly you need to delete/disable the same in the app.
 

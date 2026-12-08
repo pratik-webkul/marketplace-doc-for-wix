@@ -17,11 +17,11 @@ Let's see how the Admin can do this:
 
 Go to: Multivendor Marketplace Admin Panel > Products > Import Products > Click on the 'Import Products' button:
 
-[![Import Product From Wix Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/imp1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/imp1.webp)
+![Import Product From Wix Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/imp1.webp)
 
 On the redirected page, the admin will get two different methods to import the products in bulk:
 
-[![Import Product From Wix Admin (1)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/imp2.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/imp2.webp)
+![Import Product From Wix Admin (1)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/imp2.webp)
 
 **Method 1:**
 
@@ -40,11 +40,11 @@ The imported products will be listed on the following page-
 
 Multivendor Marketplace Admin Panel > Products > Import Products:
 
-[![Import Product From Wix Admin (2)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/imp3.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/imp3.webp)
+![Import Product From Wix Admin (2)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/imp3.webp)
 
 Now, the admin needs to click on the three dots (**⋅⋅⋅**) under the ACTION menu & then click on the 'Assign product to seller' button. This action will give you a pop-up:
 
-[![Import Product From Wix Admin (3)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/imp4.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/imp4.webp)
+![Import Product From Wix Admin (3)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/imp4.webp)
 
 On this pop-up, the admin can change the product type (normal/global/digital) & then he needs to enter the seller email ID.
 

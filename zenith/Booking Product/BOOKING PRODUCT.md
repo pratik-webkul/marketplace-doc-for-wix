@@ -41,13 +41,13 @@ If you choose the Max plan ($100/month) and enable the Booking App by Webkul ($1
 
 ### Installation
 
-[![Booking App](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/1featuredapp.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/1featuredapp.webp)
+![Booking App](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/1featuredapp.webp)
 
-[![Feature Apps-Booking App](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/2activatebookingproduct.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/2activatebookingproduct.webp)
+![Feature Apps-Booking App](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/2activatebookingproduct.webp)
 
 To make this app work, first of all, you need to visit the "Feature Apps" section of the multivendor app. There you will get the "Booking Product" feature app.
 
-[![Feature Apps install](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/3agreebookingproduct.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/3agreebookingproduct.webp)
+![Feature Apps install](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/3agreebookingproduct.webp)
 
 Now once you click on the "Enable" button you will be asked to install the "Booking App by Webkul" app first.
 
@@ -59,11 +59,11 @@ If you want to allow your sellers to open the booking dashboard with the app, th
 
 App admin panel>>Configuration>>Booking Configuration>>Enable the tab
 
-[![screenshot_1695926759357](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/4bookingappconfiguration.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/4bookingappconfiguration.webp)
+![screenshot_1695926759357](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/4bookingappconfiguration.webp)
 
 This is how it will look on the seller's dashboard.
 
-[![screenshot_1695926946454](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/09/screenshot_1695926946454-1200x590.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/09/screenshot_1695926946454-1200x590.png)
+![screenshot_1695926946454](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/09/screenshot_1695926946454-1200x590.png)
 
 ### Workflow: Admin Panel
 
@@ -71,11 +71,11 @@ Once you enable the "Booking Product" feature app on your store, you can now sel
 
 choose it's variant and then add booking on it.
 
-[![add bookings](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/5adminaddbooking.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/5adminaddbooking.webp)
+![add bookings](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/5adminaddbooking.webp)
 
 First, visit the Multivendor Admin panel>>Products>>Click on "Products Listing">>Select any product from the list>>visit "Action" menu>> Click (...)>>Click on "**Add Booking**".
 
-[![unnamed-file-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/unnamed-file-2-1200x378.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/unnamed-file-2-1200x378.png)
+![unnamed-file-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/unnamed-file-2-1200x378.png)
 
 Now, by Clicking on the "Add Booking" button you will be straight away redirected to the Booking App section of your Wix store.
 
@@ -87,11 +87,11 @@ There, you need to enter your booking product information, specify your service 
 
 From this section, you can provide an option for multiple customers to book a slot at a time.
 
-[![b2-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b2-1.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b2-1.png)
+![b2-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b2-1.png)
 
 If you have selected the Booking Type as "Multi-User Booking" then you need to specify the Customer limit for that booking. Now Move on to the next section i.e. **Location.**
 
-[![service location](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-from-2019-05-30-16-31-39-e1559222515235.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-from-2019-05-30-16-31-39-e1559222515235.png)
+![service location](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-from-2019-05-30-16-31-39-e1559222515235.png)
 
 Here you can specify your preferred location where you want to provide the booking service to your customers.
 
@@ -103,7 +103,7 @@ you can choose booking types and create the slots for your booking products.
 
 Here, you can set the dates between which your bookings will be available and also select the days on which booking product will be available.
 
-[![appointment type bookings](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/screencapture-multivendor-booking-demo-mywix-admin-apps-6043cafc33a5367e6b33e0d516701a03-booking-management-web-en-app-member-booking-products-edit-booking-product-4636-2019-05-30-16_42_42-e1559222575983.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/screencapture-multivendor-booking-demo-mywix-admin-apps-6043cafc33a5367e6b33e0d516701a03-booking-management-web-en-app-member-booking-products-edit-booking-product-4636-2019-05-30-16_42_42-e1559222575983.png)
+![appointment type bookings](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/screencapture-multivendor-booking-demo-mywix-admin-apps-6043cafc33a5367e6b33e0d516701a03-booking-management-web-en-app-member-booking-products-edit-booking-product-4636-2019-05-30-16_42_42-e1559222575983.png)
 
 ### **Overwrite Specific Days**
 
@@ -111,7 +111,7 @@ In this feature, you, as an admin, can close bookings for specific days or time 
 
 All you need to do is create slots on specific days or times that will overwrite the previous slots created for the booking product.
 
-[![b3](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b3-1200x729.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b3-1200x729.png)
+![b3](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b3-1200x729.png)
 
 #### **Custom Fields:**
 
@@ -121,7 +121,7 @@ In case you want some additional information from your customer, you can add cus
 
 From this section, You can display extra information about the Product or Service You provide on the store’s product description page.
 
-[![b4](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b4-1200x557.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b4-1200x557.png)
+![b4](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b4-1200x557.png)
 
 Now, once you click the Save button, the booking will be added to the product.
 
@@ -135,11 +135,11 @@ If You want to offer any service for a day, you can choose this booking type. Th
 
 Now, Let’s take an example: One Day Cab booking service: You as an admin can set a duration and the customers will select a slot to book for a day.
 
-[![one day booking](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_34_59-e1556280385622.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_34_59-e1556280385622.png)
+![one day booking](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_34_59-e1556280385622.png)
 
 #### Visibility on Customer End:
 
-[![One day booking ](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-31-3.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-31-3.png)
+![One day booking ](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-31-3.png)
 
 ### **Appointment Type Booking**
 
@@ -151,11 +151,11 @@ Per Booking Timings: It is the time taken for each booking slot.
 
 Rest Time after per Booking Slot: It is the rest time available after each booking slot.
 
-[![Appointment type](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_50_41-e1556281330110.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_50_41-e1556281330110.png)
+![Appointment type](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_50_41-e1556281330110.png)
 
 #### Visibility on Customer End:
 
-[![appointment type booking](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-32-3.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-32-3.png)
+![appointment type booking](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-32-3.png)
 
 For Example:- Dentist Booking System, Doctor’s Appointment.
 
@@ -167,11 +167,11 @@ For Example:- Venue Booking Service
 
 **Important Note:-** While adding rent type booking to any product, please make sure that the inventory policy of that product is “Don’t track inventory” from Wix end.
 
-[![Rent Type](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_54_09-e1556281512180.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_54_09-e1556281512180.png)
+![Rent Type](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_54_09-e1556281512180.png)
 
 Visibility on Customer End:
 
-[![rent type bookings](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-33-3.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-33-3.png)
+![rent type bookings](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-33-3.png)
 
 ### **Rent Type with Time**
 
@@ -181,11 +181,11 @@ For Example:- Rent a bike, Rent a Dress
 
 **Important Note:-** While adding “rent type with time” booking to any product, please make sure that the inventory policy of that product is set to “Don’t track inventory” from Wix end.
 
-[![Rent Type with Time](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_56_13-e1556281645129.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_56_13-e1556281645129.png)
+![Rent Type with Time](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-17_56_13-e1556281645129.png)
 
 Visibility on Customer End:
 
-[![rent type booking with time](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/screencapture-multivendor-booking-demo-mywix-products-bicycle-on-rent-2019-05-30-17_43_21-e1559218464811.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/screencapture-multivendor-booking-demo-mywix-products-bicycle-on-rent-2019-05-30-17_43_21-e1559218464811.png)
+![rent type booking with time](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/screencapture-multivendor-booking-demo-mywix-products-bicycle-on-rent-2019-05-30-17_43_21-e1559218464811.png)
 
 ### **Concert Type**
 
@@ -193,11 +193,11 @@ In this type of booking, You can create day-wise slots irrespective of the time 
 
 For Example:- Auditorium booking, Booking Halls for Seminar.
 
-[![concert type](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-18_00_22-1-e1556281939209.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-18_00_22-1-e1556281939209.png)
+![concert type](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-18_00_22-1-e1556281939209.png)
 
 Visibility on Customer End:
 
-[![Concert Type bookings](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-34-3.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-34-3.png)
+![Concert Type bookings](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-34-3.png)
 
 ### **Concert Type with Time**
 
@@ -205,11 +205,11 @@ Additionally, You can create date time slots for your bookings and let the custo
 
 **For Example:-** Ticket booking for Live Musical Concerts, etc.
 
-[![Concert Type with time](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-18_03_31-e1556282171235.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-18_03_31-e1556282171235.png)
+![Concert Type with time](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-18_03_31-e1556282171235.png)
 
 #### Visibility on Customer End:
 
-[![Concert type with time](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-36-3.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-36-3.png)
+![Concert type with time](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-36-3.png)
 
 Also, you will also get an option to add day-wise booking on products simply by choosing [Concert Type](https://webkul.com/blog/wix-booking-app-day-wise-booking/) booking.
 
@@ -219,17 +219,17 @@ Also, you will also get an option to add day-wise booking on products simply by 
 
 **Backend Configuration**
 
-[![b5](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b5-1200x585.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b5-1200x585.png)
+![b5](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b5-1200x585.png)
 
 Admin can configure the booking details from the Configuration section of the app such as organization name, email ID, timezone and currency used in this app.
 
-[![booking configuration ](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/webkul-booking-app-demo-Booking-App-by-Webkul-Wix-7.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/webkul-booking-app-demo-Booking-App-by-Webkul-Wix-7.png)
+![booking configuration ](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/webkul-booking-app-demo-Booking-App-by-Webkul-Wix-7.png)
 
-[![Email Template](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-19_35_32-e1556287620479.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-19_35_32-e1556287620479.png)
+![Email Template](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/screencapture-webkul-booking-app-demo-mywix-admin-apps-booking-app-by-webkul-booking-management-web-en-app-2019-04-26-19_35_32-e1556287620479.png)
 
 To configure all your booking details, visit the booking section. You can also configure the email templates within the app.
 
-[![Booking 1118](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-28-4-png-1298×429-.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-28-4-png-1298×429-.png)
+![Booking 1118](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-28-4-png-1298×429-.png)
 
 Admin can display or hide the timezone selector button which is displayed on the frontend.
 
@@ -237,7 +237,7 @@ Once the admin enables this feature, the customer needs to select the timezone a
 
 You as an admin can configure all the labels to be displayed on the frontend.
 
-[![configure front](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-38-3.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-38-3.png)
+![configure front](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-38-3.png)
 
 ### Configure Seller Booking Dashboard Labels
 
@@ -245,11 +245,11 @@ Now, You can configure the labels of the seller's booking dashboard.
 
 To make the changes, you need to visit the **Booking App**\>>Go to **Configurations**\>>Front Labels>>Select **Seller Side** labels>>Change the labels>>Save.
 
-[![b6](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b6.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b6.png)
+![b6](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b6.png)
 
 Clicking the seller side, You will have the option to configure labels of seller dashboard.
 
-[![b7](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b7.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b7.png)
+![b7](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b7.png)
 
 ### Seller End
 
@@ -263,50 +263,50 @@ Seller Panel of the Multivendor App>>**Products**\>>**Products Listing**\>>**Act
 
 Proceed to **select a booking type** & add booking to the product.
 
-[![Add Bookings](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/6selleraddbooking.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/6selleraddbooking.webp)
+![Add Bookings](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/6selleraddbooking.webp)
 
 Clicking the **Booking Dashboard,** the seller can view the list of all his/her Booking Products & Customer's bookings.
 
-[![Edit Bookings](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/Booking-Products-1.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/Booking-Products-1.png)
+![Edit Bookings](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/Booking-Products-1.png)
 
 Now, clicking the "**Add Booking**" button, the seller will be asked to choose either all the variants or a variant to add booking(s) to it.
 
-[![Variant for bookings](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/https-app-sp-webkul-com-booking-management-web-seller-product-add-id-3519850250340-shop-multivendor-booking-demo-mywix-com-vendor-testwebkul-pid-1264711-sid-11046-ssid-188925.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/https-app-sp-webkul-com-booking-management-web-seller-product-add-id-3519850250340-shop-multivendor-booking-demo-mywix-com-vendor-testwebkul-pid-1264711-sid-11046-ssid-188925.png)
+![Variant for bookings](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/https-app-sp-webkul-com-booking-management-web-seller-product-add-id-3519850250340-shop-multivendor-booking-demo-mywix-com-vendor-testwebkul-pid-1264711-sid-11046-ssid-188925.png)
 
 Clicking the proceed button, sellers will be redirected to Edit Booking Product page from where he/she needs to fill the following details to add a booking to that product:
 
 **Product Information**: Select whether You want Single User or Multiple users to book a slot at a time.
 
-[![product information](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/screencapture-app-sp-webkul-booking-management-web-en-app-member-booking-products-edit-booking-product-4639-2019-05-31-10_28_28-e1559284628293.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/screencapture-app-sp-webkul-booking-management-web-en-app-member-booking-products-edit-booking-product-4639-2019-05-31-10_28_28-e1559284628293.png)
+![product information](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/screencapture-app-sp-webkul-booking-management-web-en-app-member-booking-products-edit-booking-product-4639-2019-05-31-10_28_28-e1559284628293.png)
 
 **Location**: Sellers can specify their preferred location to provide service to the customers.
 
-[![Service Side](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot13-2-e1559284668299.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot13-2-e1559284668299.png)
+![Service Side](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot13-2-e1559284668299.png)
 
 **Availability**: Seller needs to select a booking type from the 6 different types & Create Slots for the customers.
 
-[![Concert Bookings](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-42-3-e1559284714517.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-42-3-e1559284714517.png)
+![Concert Bookings](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-42-3-e1559284714517.png)
 
 **Customer Information:** Add additional information to your booking products which will be visible on frontend.
 
-[![Custom Information](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-45-3-e1559284806370.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-45-3-e1559284806370.png)
+![Custom Information](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-45-3-e1559284806370.png)
 
 **Custom Fields:** Get extra information about your customers by adding custom fields.
 
-[![custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-46-2-e1559285066768.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-46-2-e1559285066768.png)
+![custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-46-2-e1559285066768.png)
 
 Booking Products Listing
 ------------------------
 
 Once your seller adds the booking products from the seller panel of the Multivendor app, all the added booking products will be visible in the **Booking Products** section here like this:
 
-[![Booking Product listing](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-50-1.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-50-1.png)
+![Booking Product listing](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-50-1.png)
 
 This is how the products added by the seller appears on the front end:
 
-[![Booking on front end](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/screencapture-multivendor-booking-demo-mywix-products-venue-booking-service-2019-05-31-11_19_29.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/screencapture-multivendor-booking-demo-mywix-products-venue-booking-service-2019-05-31-11_19_29.png)
+![Booking on front end](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/screencapture-multivendor-booking-demo-mywix-products-venue-booking-service-2019-05-31-11_19_29.png)
 
-[![Cart Page](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-47-2.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-47-2.png)
+![Cart Page](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-47-2.png)
 
 Customer can simply select their preferred slot and book the service.
 
@@ -323,7 +323,7 @@ Admin Panel of the Multivendor app>>Orders>>Order Listing page>>Click on View bu
 **ADMIN PANEL**
 ---------------
 
-[![Order Details Admin panel](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/adminbookingdetails.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/adminbookingdetails.webp)
+![Order Details Admin panel](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/adminbookingdetails.webp)
 
 Clicking on the "View Booking Details" button you will be redirected to "Edit Booking" section. From here the admin can approve the customer's booking request.
 
@@ -338,7 +338,7 @@ Seller Panel of Multivendor app>>Orders>>Order Listing page>>Click on View butto
 **SELLER PANEL**
 ----------------
 
-[![Booking details customers](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/sellerbookingdetails.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/sellerbookingdetails.webp)
+![Booking details customers](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/sellerbookingdetails.webp)
 
 Once the Seller clicks on View Booking Details, he/she will be straight away redirected to the Booking Details page.
 
@@ -346,7 +346,7 @@ From there, he/she can view the complete booking details of that customer.
 
 From there, the seller can **approve**, **cancel** or **reschedule** customer's booking as per the request received from customers.
 
-[![Bookings](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-49-1.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-49-1.png)
+![Bookings](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-49-1.png)
 
 In case the "Auto-approve" tab is enabled from the Configuration menu, the customer's booking request will get approved automatically.
 
@@ -356,13 +356,13 @@ You can get the booking requests auto-approved in the app for sellers. Thus, the
 
 All you need to do is just go to the **Configuration** menu of the Booking App and **enable** the "**Auto-Approval Booking**" tab.
 
-[![b8](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b8-1200x584.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b8-1200x584.png)
+![b8](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b8-1200x584.png)
 
 As soon as the tab gets enabled, all the seller's bookings (once requested by customers) will get auto-approved automatically.
 
 The sellers can view the approved bookings from their respective seller panels.
 
-[![auto approve bookings](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Bookings-1-1200x627.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Bookings-1-1200x627.png)
+![auto approve bookings](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Bookings-1-1200x627.png)
 
 ### How to Cancel Bookings?
 
@@ -376,11 +376,11 @@ Each time a new booking request arises, the seller can choose if he/she wants to
 
 In the Bookings section of the seller's "Booking Dashboard", the seller can edit the booking detail to cancel the customer's booking request.
 
-[![Cancel Booking](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Edit-Booking-1200x627.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Edit-Booking-1200x627.png)
+![Cancel Booking](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Edit-Booking-1200x627.png)
 
 The canceled bookings will be visible to sellers in the Bookings listing on the seller dashboard.
 
-[![Listings](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Bookings-2-1200x627.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Bookings-2-1200x627.png)
+![Listings](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Bookings-2-1200x627.png)
 
 Also, in case a customer has requested you to cancel his/her booking on call or mail. You can do it manually in the app.
 
@@ -392,35 +392,35 @@ In case you want customers to cancel their bookings, you can allow them to do so
 
 Go to the Booking App>>Visit Configuration>>Enable "Allow Booking Cancellation option to Customers">>Save.
 
-[![b9](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b9-1200x591.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b9-1200x591.png)
+![b9](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b9-1200x591.png)
 
 This way, customers will get the option to cancel bookings from their respective "My Account" section.
 
 As soon as the customer places an order, he/she can log in to the “**My Account**” section & view the order details to check the bookings.
 
-[![Customer Account](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Account-%E2%80%93-Demo-Store-1200x627.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Account-%E2%80%93-Demo-Store-1200x627.png)
+![Customer Account](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Account-%E2%80%93-Demo-Store-1200x627.png)
 
 Clicking the order ID, click the “**View Booking Details**“.
 
-[![view booking details](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Order-1081-%E2%80%93-Demo-Store-1200x627.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Order-1081-%E2%80%93-Demo-Store-1200x627.png)
+![view booking details](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Order-1081-%E2%80%93-Demo-Store-1200x627.png)
 
 From here, the customer can check the complete booking details & get the option to **cancel** the booking.
 
-[![Booking-Information-–-Demo-Store](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Booking-Information-%E2%80%93-Demo-Store-1200x835.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Booking-Information-%E2%80%93-Demo-Store-1200x835.png)
+![Booking-Information-–-Demo-Store](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Booking-Information-%E2%80%93-Demo-Store-1200x835.png)
 
 Clicking the **Cancel Booking** button, a pop-up appears asking you to confirm the cancellation.
 
-[![confirm cancellation](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Booking-Information-%E2%80%93-Demo-Store-1-1200x627.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Booking-Information-%E2%80%93-Demo-Store-1-1200x627.png)
+![confirm cancellation](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Booking-Information-%E2%80%93-Demo-Store-1-1200x627.png)
 
 This way, the customer can cancel a booking.
 
-[![booking canceled](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Screenshot-86-1200x517.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Screenshot-86-1200x517.png)
+![booking canceled](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Screenshot-86-1200x517.png)
 
 ### Customer End
 
 Customer can view the booking details from their respective "**My Account**" section.
 
-[![customer bookings](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Order-1004-–-multivendor-booking-demo.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Order-1004-–-multivendor-booking-demo.png)
+![customer bookings](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Order-1004-–-multivendor-booking-demo.png)
 
 This is all about the Booking Product feature app of the [Multivendor Marketplace](https://webkul.com/blog/wix-multivendor-marketplace-new-theme-launched/) app for Wix.
 
@@ -432,7 +432,7 @@ You can now set a duration up to which you want to lock the seller's booking pro
 
 For this, you need to enable the **Allow Cart-Lock** option in the app and set a time to lock the booking products/services in the customer’s shopping cart.
 
-[![b10](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b10-1200x592.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b10-1200x592.png)
+![b10](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b10-1200x592.png)
 
 **EXAMPLE**
 
@@ -442,7 +442,7 @@ Then, in this case, the selected slot ( 11 A.M to 12 P.M) for that particular se
 
 This is how it appears on the cart page:
 
-[![Cart Page](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Screenshot-82-1200x635.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Screenshot-82-1200x635.png)
+![Cart Page](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Screenshot-82-1200x635.png)
 
 #### **Update in Overwrite Specific Days Feature**
 
@@ -454,7 +454,7 @@ Suppose you select a duration from 24th-28th December (5 Days) to close the book
 
 So, in this case, the booking on that product gets closed from 8 A.M to 9 A.M and from 10 A.M to 11 A.M on all the 5 Days (24th December to 28th December).
 
-[![b11](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b11-1200x581.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b11-1200x581.png)
+![b11](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b11-1200x581.png)
 
 #### **Reschedule Requests Listing**
 
@@ -462,7 +462,7 @@ Once the customer requests the admin to reschedule his/her booking, all the requ
 
 From there, the admin will approve the reschedule requests of the customers, if the status is Pending!
 
-[![b12](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b12.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b12.png)
+![b12](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b12.png)
 
 #### **Restrict Booking Product Features for Sellers**
 
@@ -477,17 +477,17 @@ These features include Product Information, Location, Availability, Overwrite Sp
 
 You can enable/disable the features to allow sellers to manage the same from their respective seller panels.
 
-[![b13](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b13.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b13.png)
+![b13](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b13.png)
 
 As soon as you enable the above feature, a new feature gets added i.e. "**Allow Seller to change Booking Type**".
 
 Enabling this option will allow sellers to change the booking type of any product/service from their respective seller panels.
 
-[![b14](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b14-1200x578.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b14-1200x578.png)
+![b14](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b14-1200x578.png)
 
 Also, you can allow sellers to choose the booking type from their respective seller panels.
 
-[![b15](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b15.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b15.png)
+![b15](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b15.png)
 
 ### Upload Favicon Icon for Sellers
 
@@ -497,17 +497,17 @@ Follow the steps to upload the Favicon Icon: Go to Configuration\>>Upload an Ic
 
 **Recommended Image Size: 48x48px**
 
-[![b16](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b16.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b16.png)
+![b16](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b16.png)
 
 ### Calendar View For Seller
 
 You can now have **booking calender view** for the seller which is configurable from the admin panel.
 
-[![Screenshot-from-2021-07-22-11-44-31](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/07/Screenshot-from-2021-07-22-11-44-31-1200x609.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/07/Screenshot-from-2021-07-22-11-44-31-1200x609.png)
+![Screenshot-from-2021-07-22-11-44-31](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/07/Screenshot-from-2021-07-22-11-44-31-1200x609.png)
 
 On the Booking App, You can configure the calendar visibility for sellers.
 
-[![b17](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b17-1200x570.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b17-1200x570.png)
+![b17](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/09/b17-1200x570.png)
 
 **KEEP FOLLOWING THE BLOG TO CHECK ALL THE RECENT UPDATES!**
 

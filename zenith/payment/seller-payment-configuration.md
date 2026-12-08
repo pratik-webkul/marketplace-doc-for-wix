@@ -37,10 +37,10 @@ Admins can configure available payment methods which will also be visible to sel
 
 You can also configure how **shipping costs** and **taxes** should be shared between the admin and the seller, allowing for flexible and customizable payout structures.
 
-[![payment](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/sellerpayment.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/sellerpayment.webp)  
-[![methods](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/paymentmethods.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/paymentmethods.webp)  
-[![settings](http://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/paymentsetting-scaled.webp)](http://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/paymentsetting-scaled.webp)  
-[![autopay](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/autopaysetting.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/autopaysetting.webp)
+![payment](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/sellerpayment.webp)  
+![methods](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/paymentmethods.webp)  
+![settings](http://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/paymentsetting-scaled.webp)  
+![autopay](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/autopaysetting.webp)
 
 To learn more about the full seller payment workflow, check the [Complete Payment Flow of the Multivendor Marketplace App](/zenith/payment/seller-payment).
 
@@ -73,7 +73,7 @@ Once enabled, you’ll get the option to add:
 - Handling Charges  
 - Transaction Charges  
 
-[![Sales Price](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/displaysalesprice.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/displaysalesprice.webp)
+![Sales Price](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/displaysalesprice.webp)
 
 ---
 
@@ -88,7 +88,7 @@ Let’s say:
 
 **Sales Price = {(100 + 10%) + 10} + (10% + 5) = $137**
 
-[![Handling Charges](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/priceddetails.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/priceddetails.webp)
+![Handling Charges](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/priceddetails.webp)
 
 ---
 
@@ -141,7 +141,7 @@ Once enabled, configure the following:
 - Commission Calculated On: Actual Price / Discounted Price  
 - Discount on Shipping: Admin / Seller
 
-[![Discount Setting](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/discountcharges.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/discountcharges.webp)
+![Discount Setting](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/discountcharges.webp)
 
 ---
 
@@ -171,7 +171,7 @@ By selecting the "No One" option, the admin ensures that both the commission and
 
 This simplifies calculations and keeps things consistent.
 
-[![no one](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/discountchargesnoone.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/discountchargesnoone.webp)
+![no one](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/discountchargesnoone.webp)
 
 ---
 
@@ -199,7 +199,7 @@ Update seller earnings based on these order events:
 - Order delivered  
 - Refund days completed  
 
-[![seller earning config](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/totaldueearning-1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/totaldueearning-1.webp)
+![seller earning config](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/totaldueearning-1.webp)
 
 **Note:**  
 To add earnings post-refund period, enable [Cashable Amount for Sellers](/zenith/payment/paypal.html#pay-after-refund-date).
@@ -214,7 +214,7 @@ Let your sellers see their total due earnings from their dashboard.
 
 Admin Panel >> Configuration >> Seller Configuration >> Enable “ALLOW SELLER TO VIEW TOTAL DUE”
 
-[![seller dashboard](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/totaldue-1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/totaldue-1.webp)
+![seller dashboard](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/totaldue-1.webp)
 
 
 

@@ -39,7 +39,7 @@ To get this feature app firstly, you need to install the Delivery Slot Managemen
 
 Once done, visit the Feature App section and install the app.
 
-[![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/dsm.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/dsm.webp)
+![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/dsm.webp)
 
  Configuration
 ---------------
@@ -47,31 +47,31 @@ Once done, visit the Feature App section and install the app.
 
 Now, coming to the Delivery Slot Management App on Wix admin, you need to visit the Configuration menu and enable the option.
 
-[![Delivery Slot Management- configure](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/Screenshot-6-1200x506.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/Screenshot-6-1200x506.png)
+![Delivery Slot Management- configure](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/Screenshot-6-1200x506.png)
 
 In this configuration, you will have a configuration "**Include Vendor Delivery Method**".
 
 Enabling this tab, both admin's and vendor's delivery method will be shown to the customers.
 
-[![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/Wix-1200x549.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/Wix-1200x549.png)
+![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/Wix-1200x549.png)
 
 Moreover, you can choose if you want to show the admin's or the vendor's delivery methods on product page.
 
-[![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/Wix-1-1200x499.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/Wix-1-1200x499.png)
+![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/Wix-1-1200x499.png)
 
 #### **Assign Delivery Method To Vendor**
 
-[![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/Wix-2-1200x549.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/Wix-2-1200x549.png)
+![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/Wix-2-1200x549.png)
 
 #### **Multi-vendor Admin Panel**
 
 As soon as you enable the feature app, you will have a new sub-menu added to the **Configuration** menu in the app.
 
-[![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/adminconf.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/adminconf.webp)
+![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/adminconf.webp)
 
 Now, you need to enable this configuration to allow sellers to add delivery methods and create slots.
 
-<!-- [![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/DSM-Configuration-Admin-1200x556.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/DSM-Configuration-Admin-1200x556.png) -->
+<!-- ![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/04/DSM-Configuration-Admin-1200x556.png) -->
 
 Sync Seller
 -----------
@@ -80,11 +80,11 @@ You can sync the sellers into the app to allow previously added sellers to creat
 
 For that, visit the Multi-vendor admin panel>>Configuration>>Delivery Slot Management Configuration>>Click **Sync Seller** button.
 
-[![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/syncseller.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/syncseller.webp)
+![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/syncseller.webp)
 
 Thus, the sellers are synced successfully as shown in the screenshot:-
 
-[![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/dfsadfsdfdgsd.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/dfsadfsdfdgsd.webp)
+![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/dfsadfsdfdgsd.webp)
 
 Let's check the configuration on seller end.
 
@@ -92,22 +92,22 @@ Let's check the configuration on seller end.
 ---------------
 The sellers will add the delivery methods and create slots from their respective seller panels. For this, the seller needs to visit **Configuration**\>>Delivery Slot Management menu.
 
-[![Delivery Slot Management-Seller end](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/sellerpanel.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/sellerpanel.webp)
+![Delivery Slot Management-Seller end](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/sellerpanel.webp)
 
 How to Add Delivery Methods?
 ----------------------------
 
 Clicking the **Add Delivery Method** button, the seller can add a new delivery method. The seller can delete or edit any existing delivery methods as well.
 
-[![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/adddeliveryme.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/adddeliveryme.webp)
+![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/adddeliveryme.webp)
 
 The seller will enter the delivery method details and assign delivery slots to the method added.
 
 Moreover, allow customers to reschedule deliveries and reschedule deliveries after fulfillment.
 
-[![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/slot.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/slot.webp)
+![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/slot.webp)
 
-[![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/slott.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/slott.webp)
+![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/slott.webp)
 
 How To Add Delivery Slots?
 --------------------------
@@ -116,7 +116,7 @@ From the Delivery Slot section, the seller can add delivery slots for the custom
 
 The seller can allow customers to choose either a fixed date or a fixed date & time for the order delivery.
 
-[![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/deliverysl.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/deliverysl.webp)
+![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/deliverysl.webp)
 
 While adding a slot, the needs to enter the delivery information such as title of the slot, delivery type: single or multi-user delivery.
 
@@ -126,7 +126,7 @@ While adding a slot, the needs to enter the delivery information such as title o
 
 Thus, You can allow more than one Customer to book a single slot at a time.
 
-[![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/slotinfo.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/slotinfo.webp)
+![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/slotinfo.webp)
 
 Also, from the **Availability** section, the sellers can configure either Fixed Day Delivery or On-time Delivery options for the customers.
 
@@ -134,15 +134,15 @@ Also, from the **Availability** section, the sellers can configure either Fix
 -------------
 On-time Delivery:- The seller needs to configure this delivery option if they want to allow customers to choose a preferred date & time to get the item delivered to the destination.
 
-[![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/onetimedelivery.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/onetimedelivery.webp)
+![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/onetimedelivery.webp)
 
 Also, the seller will enable the weekdays to let customers choose a date for the order delivery.
 
-[![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/slotday.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/slotday.webp)
+![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/slotday.webp)
 
 Thus, the customer will get the option to choose a date & time for the order deliveries.
 
-[![Noodles_Home_Delivery_–_sunil_shop12_Chicago_-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/07/Noodles_Home_Delivery_%E2%80%93_sunil_shop12_Chicago_-1-1200x627.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/07/Noodles_Home_Delivery_%E2%80%93_sunil_shop12_Chicago_-1-1200x627.png)
+![Noodles_Home_Delivery_–_sunil_shop12_Chicago_-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/07/Noodles_Home_Delivery_%E2%80%93_sunil_shop12_Chicago_-1-1200x627.png)
 
  Fixed-day Delivery
 ---------------
@@ -150,23 +150,23 @@ Fixed-day Delivery:- The seller needs to configure this delivery option if they 
 
 To choose a preferred date (irrespective of time) to get the item delivered to the destination.
 
-[![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/fixedday.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/fixedday.webp)
+![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/fixedday.webp)
 
 Thus, the customer will get the option to choose a date for the order deliveries.
 
-[![Noodles_Home_Delivery_–_sunil_shop12_Chicago_-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/07/Noodles_Home_Delivery_%E2%80%93_sunil_shop12_Chicago_-2-1200x627.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/07/Noodles_Home_Delivery_%E2%80%93_sunil_shop12_Chicago_-2-1200x627.png)
+![Noodles_Home_Delivery_–_sunil_shop12_Chicago_-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/07/Noodles_Home_Delivery_%E2%80%93_sunil_shop12_Chicago_-2-1200x627.png)
 
 **Overwrite Specific days:-** Moreover, the seller can configure this option if they want to close deliveries on some specific days.
 
-[![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/overwrite.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/overwrite.webp)
+![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/overwrite.webp)
 
 **Custom Information**:- Show additional information related to your products.
 
-[![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/custominfo.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/custominfo.webp)
+![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/custominfo.webp)
 
 **Custom Field:-** Also, the seller can add custom fields in case you want to add additional information from the customers at the time of placing an order.
 
-[![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/customfield.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/customfield.webp)
+![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/customfield.webp)
 
  Customer End
 ------------
@@ -174,22 +174,22 @@ Now, to show the delivery widget on the seller's products, you need to add the c
 
 ### Delivery Widget on Product Page
 
-[![Screenshot16](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/07/Screenshot16.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/07/Screenshot16.png)
+![Screenshot16](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/07/Screenshot16.png)
 
 After selecting a delivery method, the customer will get the option to choose a date & time slot for the order delivery.
 
-[![Sushi_Seafood_Deliveries_–_sunil_shop12_Chicago_](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/07/Sushi_Seafood_Deliveries_%E2%80%93_sunil_shop12_Chicago_-1200x627.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/07/Sushi_Seafood_Deliveries_%E2%80%93_sunil_shop12_Chicago_-1200x627.png)
+![Sushi_Seafood_Deliveries_–_sunil_shop12_Chicago_](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/07/Sushi_Seafood_Deliveries_%E2%80%93_sunil_shop12_Chicago_-1200x627.png)
 
 Customer “My Account” Section
 -----------------------------
 
 Customers can view the delivery details from their account.
 
-[![Order_1075_–_sunil_shop12_Chicago_](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/07/Order_1075_%E2%80%93_sunil_shop12_Chicago_-1200x627.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/07/Order_1075_%E2%80%93_sunil_shop12_Chicago_-1200x627.png)
+![Order_1075_–_sunil_shop12_Chicago_](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/07/Order_1075_%E2%80%93_sunil_shop12_Chicago_-1200x627.png)
 
 Additionally, the customer can request the admin to reschedule the deliveries.
 
-[![reschedule](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/07/Delivery_Information_%E2%80%93_sunil_shop12_Chicago_-1200x788.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/07/Delivery_Information_%E2%80%93_sunil_shop12_Chicago_-1200x788.png)
+![reschedule](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/07/Delivery_Information_%E2%80%93_sunil_shop12_Chicago_-1200x788.png)
 
  Delivery Widget On Cart Page
 -------------
@@ -199,13 +199,13 @@ You can show seller delivery methods on the cart page of your store. For that, y
 
 Now, visit Multi-vendor admin panel>> **Configuration**\>>Split Cart Configuration>>Enable Allow Delivery Slot tab.
 
-[![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/deliveryslot.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/deliveryslot.webp)
+![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/deliveryslot.webp)
 
 Delivery slot
 
 Visibility of Seller Delivery Method on Cart Page:-
 
-[![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/05/Your-Shopping-Cart-–-delivery-management-slot-2-1200x556.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/05/Your-Shopping-Cart-–-delivery-management-slot-2-1200x556.png)
+![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/05/Your-Shopping-Cart-–-delivery-management-slot-2-1200x556.png)
 
 cart page
 
@@ -214,7 +214,7 @@ Deliveries
 
 From this section, the seller will have the list of all the order deliveries requested by the customers. Moreover, the seller can edit the delivery and approve & cancel it.
 
-[![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/deliveries.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/deliveries.webp)
+![Delivery Slot Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/deliveries.webp)
 
 So, that’s all about the Delivery Slot Management app for the seller.
 

@@ -55,7 +55,7 @@ Features
 -----------------
 Admin will follow the below steps to visit Seller Profile Page Settings section:
 
-[![seller's profile](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sell-1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sell-1.webp)
+![seller's profile](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sell-1.webp)
 
 Multivendor App Admin Panel>>Go to **Sellers**\>>**Seller Profile Page Settings** (from the drop-down menu).
 
@@ -64,23 +64,23 @@ Following are the fields admin can set up for Seller's profile pages:
 1:  **Seller Profile Page Theme**
 From this section, you can select the Theme of your Seller's profile page. You can click the radio button & choose the theme of your choice.
 
-[![seller profile page settings](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sel0.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sel0.webp)
+![seller profile page settings](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sel0.webp)
 
  Theme 1
 --------------
 In Theme 1, You will get an option to edit the theme code as well. You can customize CSS and edit the theme template of the profile page as per your choice.
 
-[![select a Theme](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sel0.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sel0.webp)
+![select a Theme](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sel0.webp)
 
 After clicking the Edit Theme Code button, you will get the option to edit the Theme template & edit CSS for the seller's profile page.
 
-[![seller page](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sel1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sel1.webp)
+![seller page](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sel1.webp)
 
 As soon as you edit any code and Save it, the "Publish" button gets enabled. Now, to make the changes work for the seller page, you need to publish the edited code.
 
 **Please note** that if you have saved the edited code and not published it then, the default code will work for the profile page.
 
-[![seller profile 1](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/se3.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/se3.webp)
+![seller profile 1](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/se3.webp)
 
 Moreover, clicking on the **Preview** button, you can preview the change you made for each seller's profile.
 
@@ -93,7 +93,7 @@ For this, you need to enable the "Restrict Collection", "Restrict Tag" & "Restri
 
 Make sure that you have added product **collection**, **tags** & product **type**s in the app.
 
-[![Product Tag](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/tg1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/tg1.webp)
+![Product Tag](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/tg1.webp)
 
 Now, the product categories, tags or types that you have added in the app will be visible to customers while adding/editing products.
 
@@ -103,7 +103,7 @@ and accordingly the added categories, tags or types will be visible with the pro
 
 This filter option will be visible like this on the seller profile page:-
 
-[![filter option on seller profile page](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/03072417/AwesomeScreenshot-Seller-Profile-multivendor-marketplace-4-2019-07-03-12-07-18.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/03072417/AwesomeScreenshot-Seller-Profile-multivendor-marketplace-4-2019-07-03-12-07-18.png)
+![filter option on seller profile page](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/03072417/AwesomeScreenshot-Seller-Profile-multivendor-marketplace-4-2019-07-03-12-07-18.png)
 
 **NOTE:- The Edit Theme Code feature is available only in Theme 1.** 
 
@@ -111,15 +111,15 @@ Moving on to the other options available in all the Themes to set profile pages 
 
 You will also get an option to select the color of Seller's rating star.
 
-[![rating star color](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Screenshot-14.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Screenshot-14.png)
+![rating star color](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Screenshot-14.png)
 
 Also, you can select the default "Sort by" option for the profile page. This is up to you that how you want your seller's profiles to be listed on the page.
 
-[![seller profile](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/tt2.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/tt2.webp)
+![seller profile](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/tt2.webp)
 
 You can also upload a default banner for your seller's profile page either as **Banner Image** or **Background Video**.
 
-[![show/hide content](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/tt4.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/tt4.webp)
+![show/hide content](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/tt4.webp)
 
 Additionally, you can Show or Hide the content of Profile Page as per your requirement.
 
@@ -129,11 +129,11 @@ You can anytime re-position the Toggle Logo and Description on the profile page.
 
  Admin can also write his/her own CSS for Profile Page.
 -------------------------------
-[![change position](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/tt5.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/tt5.webp)
+![change position](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/tt5.webp)
 
 If you select Theme 1, sellers page will look as shown in the screenshot below:
 
-[![Seller Profile Theme1](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Seller-Profile-–-Demo-Store-2.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Seller-Profile-–-Demo-Store-2.png)
+![Seller Profile Theme1](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Seller-Profile-–-Demo-Store-2.png)
 
  Theme 2
 ------------
@@ -141,7 +141,7 @@ Similarly, you can check the features for Theme 2 as well.
 
 Once you select Theme 2, the Profile Page will be visible like this as shown in the screenshot below:
 
-[![Theme 2](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/03114424/AwesomeScreenshot-Seller-Profile-multivendor-marketplace-4-2019-07-03-17-07-52.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/03114424/AwesomeScreenshot-Seller-Profile-multivendor-marketplace-4-2019-07-03-17-07-52.png)
+![Theme 2](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/03114424/AwesomeScreenshot-Seller-Profile-multivendor-marketplace-4-2019-07-03-17-07-52.png)
 
  Theme 3
 -------------
@@ -149,13 +149,13 @@ Similarly, you can set your seller's profile page using Theme 3 as well.
 
 If you select Theme 3, seller page will look as shown in the screenshot below:
 
-[![Seller Profile Theme 3](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Seller-Profile-–-Demo-Store-4.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Seller-Profile-–-Demo-Store-4.png)
+![Seller Profile Theme 3](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Seller-Profile-–-Demo-Store-4.png)
 
  Theme 4
 ---------------
 In Theme 4, you will get an option to edit the theme code as well. You can customize CSS and edit the theme template of the profile page as per your choice.
 
-[![Theme 4](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/tty6.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/tty6.webp)
+![Theme 4](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/tty6.webp)
 
 Click on the '**Edit Seller Listing**' option on the '**Seller Profile Page Settings**' page,
 
@@ -172,20 +172,20 @@ Admin can anytime restore the default code by clicking the “**Restore to Defau
  Edit Theme Template
 -------------------
 
-[![edit theme](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/dt4.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/dt4.webp)
+![edit theme](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/dt4.webp)
 
 ### Edit Theme CSS
 --------------
 
-[![edit css](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/vn4.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/vn4.webp)
+![edit css](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/vn4.webp)
 
 **Seller Profile Page** will be the same as that for Theme 1:
 
-[![seller profile](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/Seller-Profile-%E2%80%93-demo-store-2-1200x850.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/Seller-Profile-%E2%80%93-demo-store-2-1200x850.png)
+![seller profile](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/Seller-Profile-%E2%80%93-demo-store-2-1200x850.png)
 
 Here is a look of **seller listing page** for this theme:
 
-[![seller listing](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/collage-1-1-2.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/collage-1-1-2.png)
+![seller listing](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/collage-1-1-2.png)
 
  Display on seller listing page
 -----------------------------
@@ -193,26 +193,26 @@ You can choose whether you want to display seller logo or seller profile image o
 
 Multivendor App Admin Panel>>Go to **Sellers**\>>**Seller Profile Page Settings** (from the drop-down menu).
 
-[![logo-or-profile-](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/07/sp1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/07/sp1.webp)
+![logo-or-profile-](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/07/sp1.webp)
 
  How can Seller upload a banner for the seller profile page
 -----------------------------------
 
 To upload banner on the seller profile page, the seller has to visit My Account page from the Profile menu.
 
-[![Seller 11](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sdd5.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sdd5.webp)
+![Seller 11](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sdd5.webp)
 
 On **My Account** page click on 'Upload Banner' to upload banner on the seller profile page.
 
-[![Seller My Account](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sd7-scaled.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sd7-scaled.webp)
+![Seller My Account](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sd7-scaled.webp)
 
 Once you click on Upload Banner, the box will open where you will get the option to upload the Image as well as video.
 
-[![banner image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/hy6.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/hy6.webp)
+![banner image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/hy6.webp)
 
 Sellers can also remove the banner from the "My Account" section.
 
-[![banner](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/ddd7.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/ddd7.webp)
+![banner](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/ddd7.webp)
 
  How to upload the video on the seller profile page
 ----------------------------------
@@ -220,18 +220,18 @@ Sellers can upload video by clicking on the video as shown in the above screensh
 
 After clicking on Video a new box will open where you have to enter YouTube embedded link.
 
-[![9](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sh8.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sh8.webp)
+![9](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sh8.webp)
 
  How to get Youtube Embedded code
 ------------------------
-[![10](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Screenshot-1-2.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Screenshot-1-2.png)
+![10](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Screenshot-1-2.png)
 
 Open the video on Youtube which you want to upload on the seller profile page.  
 Now click on the share button and click on the embed link.  
 
 Copy that 'embed Url' from there and pastes it in the URL box shown above.
 
-[![11](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Screenshot-2-3.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Screenshot-2-3.png)
+![11](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Screenshot-2-3.png)
 
 ### How to Upload Logo on the Seller profile page
 
@@ -239,17 +239,17 @@ Copy that 'embed Url' from there and pastes it in the URL box shown above.
 
 The seller can upload the Logo from the "**My Account**" menu of his/her profile.
 
-[![Seller Profile](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sdd7.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sdd7.webp)
+![Seller Profile](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sdd7.webp)
 
 Now click on upload image as shown in the screenshot below:
 
-[![Seller Shop logo](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/shoplogo.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/shoplogo.webp)
+![Seller Shop logo](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/shoplogo.webp)
 
 After clicking on 'Upload Image' box will open then click on upload image,
 
 then select the image you want to upload for the logo, to display on seller profile page then click on save.
 
-[![Upload LOGO](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/dasdd7.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/dasdd7.webp)
+![Upload LOGO](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/dasdd7.webp)
 
 **Now, admin can also upload Seller Shop Logo from his/her admin Panel of the Multivendor App.**
 
@@ -259,13 +259,13 @@ Multivendor admin panel>>Go to **Sellers**\>>Click "**Seller Listing**" from the
 
 Click on "**Edit**" from Action menu>>Scroll down and **Upload** the Logo>>**Save** Changes.
 
-[![upload seller logo ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/07/sp2.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/07/sp2.webp)
+![upload seller logo ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/07/sp2.webp)
 
 **Admin End**
 ------------------
 Now, go to Edit Seller Section and Upload the Shop Logo of that Particular seller from admin panel.
 
-[![Seller Logo Admin end](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sad4.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sad4.webp)
+![Seller Logo Admin end](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sad4.webp)
 
 ###### To display Logo on the product description page, paste the below code on product.liquid template:
 ```liquid
@@ -275,7 +275,7 @@ Now, go to Edit Seller Section and Upload the Shop Logo of that Particular selle
 ```liquid
 <div class="wk\_seller\_detail\_logo" data-productid ="{{product.id}}"></div>
 ```
-[![Instruction for Marketplace](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/ssssssc4.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/ssssssc4.webp)
+![Instruction for Marketplace](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/ssssssc4.webp)
 
 Follow the below process to paste the code:
 
@@ -292,11 +292,11 @@ Admin can edit or change the labels as per requirement.
 
 Go to Sellers “Shop Page Settings” from the main menu of the app as shown below.
 
-[![Admin Dashboard](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/gt6.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/gt6.webp)
+![Admin Dashboard](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/gt6.webp)
 
 You can change the labels as shown in below screenshot:
 
-[![Change Labels](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/final1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/final1.webp)
+![Change Labels](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/final1.webp)
 
  Display of seller products on the seller profile page
 -----------------------------------
@@ -304,7 +304,7 @@ All the products of that particular seller will be displayed on the seller profi
 
 The updated seller profile page with the banner and the configuration set by admin will look like this.
 
-[![Seller Profile Page 11](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Seller-Profile-–-Demo-Store-6.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Seller-Profile-–-Demo-Store-6.png)
+![Seller Profile Page 11](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Seller-Profile-–-Demo-Store-6.png)
 
  SELLER COLLECTION:
 ----------------------------
@@ -325,11 +325,11 @@ Without collection: Select this if you want to display the collection pages with
 > 
 > **Also if Merchant have more than 5000 sellers than we would recommend to not use with collection for Seller profile type.**
 
-[![screenshot-akram-sh.webkul.com-2022.03.07-22_16_58](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sdd6.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sdd6.webp)
+![screenshot-akram-sh.webkul.com-2022.03.07-22_16_58](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sdd6.webp)
 
 Please NOTE: On updating the seller profile type, you need to regenerate the seller category page from the "Storefront configuration" section here:
 
-[![screenshot-akram-sh.webkul.com-2022.03.07-22_32_41](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/fg67.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/fg67.webp)
+![screenshot-akram-sh.webkul.com-2022.03.07-22_32_41](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/fg67.webp)
 
 Also, please note: If you have a customized seller profile page and you want to change the seller profile type,
 
@@ -341,9 +341,9 @@ If you want to change the seller profile type from "with collection" to "without
 
 If you want to change the seller profile type from "without collection to with collection" set the value to "1"
 
-[![screenshot-akram-store2.mywix.com-2022.03.07-22_55_32](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/screenshot-akram-store2.mywix.com-2022.03.07-22_55_32-1200x581.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/screenshot-akram-store2.mywix.com-2022.03.07-22_55_32-1200x581.png)
+![screenshot-akram-store2.mywix.com-2022.03.07-22_55_32](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/screenshot-akram-store2.mywix.com-2022.03.07-22_55_32-1200x581.png)
 
-[![screenshot-akram-store2.mywix.com-2022.03.07-22_55_51](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/screenshot-akram-store2.mywix.com-2022.03.07-22_55_51-1200x581.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/screenshot-akram-store2.mywix.com-2022.03.07-22_55_51-1200x581.png)
+![screenshot-akram-store2.mywix.com-2022.03.07-22_55_51](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/screenshot-akram-store2.mywix.com-2022.03.07-22_55_51-1200x581.png)
 
  Use Store Name & Description as Meta Title and Description for Seller Pages
 ------------------------------------------
@@ -364,11 +364,11 @@ To keep it effective and consistent:
 4.  Ensure that the **Store Name** and **Store Description** fields are properly filled.
 5.  **Save** the changes.
 
-[![meta](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/metadetails.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/metadetails.webp)
+![meta](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/metadetails.webp)
 
-[![metam](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/metatitle.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/metatitle.webp)
+![metam](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/metatitle.webp)
 
-[![meta](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellermeta.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellermeta.webp)
+![meta](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellermeta.webp)
 
 These values will automatically be used as the meta title and meta description on the seller's collection page.
 
@@ -407,7 +407,7 @@ To hide the products when customer switches from one Tab to another( Seller Prod
 
 **NOTE: Now, the seller collection is now compatible with Wix store 2.0.**
 
-[![akram](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/05/akram-1200x564.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/05/akram-1200x564.png)
+![akram](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/05/akram-1200x564.png)
 
 In the Wix store 2.0:
 
@@ -415,9 +415,9 @@ Follow the path to add seller category profile section **wix store > online stor
 
 **seller category profile** and click on save button.
 
-[![ak5](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/05/ak5.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/05/ak5.png)
+![ak5](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/05/ak5.png)
 
-[![akram-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/05/akram-2-1200x578.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/05/akram-2-1200x578.png)
+![akram-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/05/akram-2-1200x578.png)
 
 **CODE IMPLEMENTATION OF SELLER COLLECTION PAGE FOR WIX STORE 2.0.**
 
@@ -434,7 +434,7 @@ Copy the following code into **main-collection-product-grid.liquid** template 
 
 The seller collection page will look similar to the seller profile page:
 
-[![screenshot-akram-store2.mywix.com-2022.03.07-22_39_03](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/screenshot-akram-store2.mywix.com-2022.03.07-22_39_03-1200x581.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/screenshot-akram-store2.mywix.com-2022.03.07-22_39_03-1200x581.png)
+![screenshot-akram-store2.mywix.com-2022.03.07-22_39_03](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/screenshot-akram-store2.mywix.com-2022.03.07-22_39_03-1200x581.png)
 
 **Note:**
 
@@ -443,7 +443,7 @@ The seller collection page will look similar to the seller profile page:
 *   **On Edit Seller Page click on "More Action" Button >> Click on Create Collection** as shown below.
 *   In case you are not finding this button then kindly wait as it takes a little time to create a collection at the Wix end.
 
-[![create-collection](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/08/create-collection.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/08/create-collection.png)
+![create-collection](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/08/create-collection.png)
  
 ### SCHEDULE DEMO
 

@@ -34,7 +34,7 @@ There, You can search for the Customer Order Management Feature App. Once you ge
 
 You will be asked to [install](https://apps.wix.com/customer-order-management-by-webkul) the Customer Order Management app to your Wix store. Install the app to your Wix store & reflect the features & functionalities on your marketplace.
 
-[![customer Order Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/com1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/com1.webp)
+![customer Order Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/com1.webp)
 
 Hit the "Enable" button to activate the Feature App.
 
@@ -44,7 +44,7 @@ Now, once you will approve the charge for this app, you will be ended up install
 -----------
 As soon as you enable the Customer Order Management feature app, you will get a new configuration added in the app i.e. **COM Configuration**.
 
-[![customer Order Management1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/com2.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/com2.webp)
+![customer Order Management1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/com2.webp)
 
 Save the changes.
 
@@ -58,47 +58,47 @@ Let's see how customers manage orders.
 -------------
 As soon as the Customer places an order, he/she will get these options to Request Return, Request Invoice and Reorder and Change Shipping Address.
 
-[![customer Order Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/comone.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/comone.webp)
+![customer Order Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/comone.webp)
 
 Once the Customer’s order gets fulfilled, he/she can get the three options in their “My Account” section i.e **Return** **Request, Request Invoice, Reorder.**
 
-[![Order Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/comtwo.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/comtwo.webp)
+![Order Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/comtwo.webp)
 
   **REQUEST RETURN**
 ---------------
 Soon after the order gets placed, the customer will get the Cancel Request option.
 
-[![customer Order Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/Order-Management-%E2%80%93-tarang-store1.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/Order-Management-%E2%80%93-tarang-store1.png)
+![customer Order Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/Order-Management-%E2%80%93-tarang-store1.png)
 
 The customer needs to fill all the details while canceling an order.
 
-[![return](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/Order-Management-%E2%80%93-tarang-store1-1.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/Order-Management-%E2%80%93-tarang-store1-1.png)
+![return](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/Order-Management-%E2%80%93-tarang-store1-1.png)
 
 As soon as the customer requests for canceling an order, the respective seller of the ordered product can update the status from the seller panel.
 
 Seller Panel>>**Orders**\>>**Order Listing** (drop-down menu)>>**Edit** (Action menu)>> Click **Edit** button (Return Request List).
 
-[![edit](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/com7.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/com7.webp)
+![edit](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/com7.webp)
 
 Seller will click the **Edit** button & proceed to update the request status.
 
-[![update](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/com8.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/com8.webp)
+![update](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/com8.webp)
 
 Clicking the **Update Status** button, the seller will perform all the actions such as request status, request stage, reason, etc.
 
-[![RMA Status](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/com9.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/com9.webp)
+![RMA Status](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/com9.webp)
 
 This way, sellers can update RMA status.
 
-[![Update Status](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/comstatus10.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/comstatus10.webp)
+![Update Status](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/comstatus10.webp)
 
 On the other hand, the customer can view the details from here:-
 
-[![View Details](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/Order-Management-%E2%80%93-tarang-store1-2.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/Order-Management-%E2%80%93-tarang-store1-2.png)
+![View Details](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/Order-Management-%E2%80%93-tarang-store1-2.png)
 
 Clicking the **View Details** button, customers can view the complete request details & add comments.
 
-[![add comment](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/Order-Management-%E2%80%93-tarang-store1-3.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/Order-Management-%E2%80%93-tarang-store1-3.png)
+![add comment](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/Order-Management-%E2%80%93-tarang-store1-3.png)
 
 This way, sellers can update the return request status.
 
@@ -106,43 +106,43 @@ This way, sellers can update the return request status.
 ------------
 The sellers will have a separate section that lists all the RMA requests received from the csutomers.
 
-[![RMA](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/com11.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/com11.webp)
+![RMA](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/com11.webp)
 
 Thus, the sellers can check the requests & directly update the status from here instead of checking them from the order listing section.
 
-[![RMA](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/04/COM-Request-Seller-%E2%80%A2-Multivendor-MarketPlace-1200x519.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/04/COM-Request-Seller-%E2%80%A2-Multivendor-MarketPlace-1200x519.png)
+![RMA](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/04/COM-Request-Seller-%E2%80%A2-Multivendor-MarketPlace-1200x519.png)
 
 As soon as the sellers upadtes the request, you will receive a notification mail regarding the same.
 
 You as an admin can configure this mail from the **Mail Configuration** menu of your admin panel.
 
-[![Screenshot-77](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/com13.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/com13.webp)
+![Screenshot-77](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/com13.webp)
 
  **REQUEST INVOICE**
 ----------------------
 Customers will also get an option to request an invoice for the order placed by them. They just need to click on the “**Request Invoice**” button and the admin will get notified via mail for this invoice request.
 
-[![ Invoice](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/Order-1172-%E2%80%93-tarang-store1-2.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/Order-1172-%E2%80%93-tarang-store1-2.png)
+![ Invoice](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/Order-1172-%E2%80%93-tarang-store1-2.png)
 
  **REORDER**
 -------------
-[![Re-Order](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-23-png-1287%C3%97581-.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-23-png-1287%C3%97581-.png)
+![Re-Order](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-23-png-1287%C3%97581-.png)
 
 Also, Customers can reorder any of their previous purchase just by clicking on the “**Reorder**” button on the order page. The admin will get notified for the same.
 
-[![Reorder Products](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Order-1053-%E2%80%93-wk-customer-order-management.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Order-1053-%E2%80%93-wk-customer-order-management.png)
+![Reorder Products](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Order-1053-%E2%80%93-wk-customer-order-management.png)
 
 Now, once the customer clicks on the “Reorder” button, you can update the product quantity if you want and redirected to the checkout page to reorder the product.
 
  **CHANGE SHIPPING ADDRESS**
 --------------
-[![Shipping address](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-25-png-1288%C3%97579-.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-25-png-1288%C3%97579-.png)
+![Shipping address](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-25-png-1288%C3%97579-.png)
 
 You can also provide an option to change the Shipping Address of unfulfilled orders. 
 
-[![order12](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-26-png-1290%C3%97355-.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-26-png-1290%C3%97355-.png)
+![order12](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Screenshot-26-png-1290%C3%97355-.png)
 
-[![change address](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Order-Management-%E2%80%93-Demo-Store.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Order-Management-%E2%80%93-Demo-Store.png)
+![change address](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/07/Order-Management-%E2%80%93-Demo-Store.png)
 
 Once the customer clicks this button, a page appears where he/she can either select an address from the drop-down or add a new shipping address. Once the request is submitted, the customer can view the request status on his/her end.
 
@@ -156,13 +156,13 @@ Similarly, customers with disabled accounts can also perform various actions on 
 
 Visiting this page, Customer can enter their order ID and email address and click on the “**Lookup**” button to proceed. After this, the admin will get notified for the same and he/she needs to verify the email address of the customer.
 
-[![Order lookup](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/cs13.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/cs13.webp)
+![Order lookup](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/cs13.webp)
 
 Once verified, customers can have the complete order details and thus can manage their orders in the easiest possible way.
 
 > Customers will get the fulfillment status & quantity information on the same page:
 
-[![customer order management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/cs14.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/cs14.webp)
+![customer order management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/cs14.webp)
 
 This way, you can allow customers to manage orders for all seller's products.
 

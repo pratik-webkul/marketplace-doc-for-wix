@@ -65,7 +65,7 @@ If commission is set to **10% + $20**, and the total order is $1400:
 ------------------------
 You can override the global settings for specific sellers from the **Seller Commission Settings** page in the app.
 
-[![Seller Commission Settings](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/comm1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/comm1.webp)
+![Seller Commission Settings](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/comm1.webp)
 
 ---
 
@@ -101,7 +101,7 @@ Set the commission on individual variants as needed.
 Sellers can view commissions for each order from:  
 **Seller Panel > Orders > Commission Listing**
 
-[![Seller Commission View](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/commi2.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/commi2.webp)
+![Seller Commission View](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/commi2.webp)
 
 ---
  Monthly Sales-Based Commission (Slab-Wise Commission)

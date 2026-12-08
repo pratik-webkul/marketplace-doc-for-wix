@@ -31,11 +31,11 @@ Let's understand more about this feature:
 *   **[Slot Pricing](/zenith/featured-app/marketplace-product-add-ons/slot-pricing) is compatible** with this connector.
 *   Now, both admin & seller can sync the seller’s products in any state from the “Product Listing” section of their respective panels.
 
-[![woocommerce](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/etsycon1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/etsycon1.webp)
+![woocommerce](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/etsycon1.webp)
 
 An email notification will be sent to the sellers for invalid variants in Import Woo commerce products. You can configure the email template from the **Mail Configuration** menu in the app.
 
-[![Screenshot-3](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn1.webp)
+![Screenshot-3](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn1.webp)
 
  Eligibility Criteria for Product Import
 --------------------
@@ -79,14 +79,14 @@ Now, to activate this feature, you first need to visit the Feature Apps section 
 
 **Feature Apps:**
 
-[![WooCommerce2](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/woocomm.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/woocomm.webp)
+![WooCommerce2](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/woocomm.webp)
 
 So, once you click on the Enable button, you need to agree with the charges of USD 30 per month over and above your current Multivendor Plan.
 
 
 Now, you need to click on the "Approve Charges" button to approve the charge for this feature app.
 
-[![WooCommerce11](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/09/Demo-Store-Approve-fees-Wix.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/09/Demo-Store-Approve-fees-Wix.png)
+![WooCommerce11](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/09/Demo-Store-Approve-fees-Wix.png)
 
 Once you will approve the charge, you can view the WooCommerce Connector feature app installed on your Marketplace.
 
@@ -99,7 +99,7 @@ Go to **Configuration**\>>**Product Detail Configuration**\>>Select the Connecto
 
 Now, he can enable/disable other tabs for this section:
 
-[![product detail configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn4.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn4.webp)
+![product detail configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn4.webp)
 
 Note:- Now, Auto approve product functionality will also work for products imported through the Woocommerce connector features app.
 
@@ -113,14 +113,14 @@ You can choose if you want to create an order on the seller’s WooCommerce Stor
 
 Thus, the order created in your store will get synced with the seller's store.
 
-[![sync order](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn5.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn5.webp)
+![sync order](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn5.webp)
 
 As soon as you enable this tab, you will get the option to choose if you want to sync customer data related to the order or not.
 
 Also, you can restock inventory in the seller's store when an order is refunded on admin store.
 
-[![sync orders
-](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn6.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn6.webp)
+![sync orders
+](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn6.webp)
 
 This way, you can sync the customer details related to the order with the seller's store and also restock the inventory when the order is refunded on admin store.
 
@@ -128,15 +128,15 @@ This way, you can sync the customer details related to the order with the seller
 
 Even, the admin will get a reference order number like below that will show order section of the seller's Woocommerce store.
 
-[![screenshot_from_2022_12_27_12_51_33-6](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn7.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn7.webp)
+![screenshot_from_2022_12_27_12_51_33-6](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn7.webp)
 
-<!-- [![screenshot_from_2022_12_27_12_51_33-5](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/02/screenshot_from_2022_12_27_12_51_33-5-1200x595.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/02/screenshot_from_2022_12_27_12_51_33-5-1200x595.png) -->
+<!-- ![screenshot_from_2022_12_27_12_51_33-5](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/02/screenshot_from_2022_12_27_12_51_33-5-1200x595.png) -->
 
  WooCommerce Configuration
 -------------------
 Once you enable this feature on your marketplace, a new menu gets added in the configuration section. i.e. WooCommerce Configuration.
 
-[![WooCommerce15](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/woocon8.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/woocon8.webp)
+![WooCommerce15](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/woocon8.webp)
 
 Here in this section, Sellers need to provide their respective WooCommerce details so that they can sync their WooCommerce store's products to admin's Wix Store.
 
@@ -150,13 +150,13 @@ Your sellers need the following details:
 
 ##### **SELLER PANEL**
 
-[![WooCommerce16](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn9.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn9.webp)
+![WooCommerce16](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn9.webp)
 
  Enter Language ISO Code
 ----------------
 If the seller has any language restriction on their respective WooCommerce store, they can add ISO code of the language in the option provided:-
 
-[![Screenshot-2021-07-29T170706.760](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn10.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn10.webp)
+![Screenshot-2021-07-29T170706.760](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn10.webp)
 
 Suppose if the seller's store is in English language, enter **ISO as "en"** else, **enter "all"** if the seller's WooCommerce store supports multi-languages.
 
@@ -164,17 +164,17 @@ Suppose if the seller's store is in English language, enter **ISO as "en"** else
 ----------------
 In Order to get the API key and secret key, Sellers need to login to their WordPress account and visit the WooCommerce store.
 
-[![WooCommerce115](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/09/Dashboard-%E2%80%B9-WP-D-V-%E2%80%94-WordPress.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/09/Dashboard-%E2%80%B9-WP-D-V-%E2%80%94-WordPress.png)
+![WooCommerce115](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/09/Dashboard-%E2%80%B9-WP-D-V-%E2%80%94-WordPress.png)
 
 From there, Seller will get the path to generate the **API key** and **the Secret Key:**
 
 Login to WordPress>>Go to WooCommerce Settings>>Advanced>>REST API>>Add Key>>Click on Generate API Key>>From here seller will get the API Key as well as the Secret key.
 
-[![Rest API](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/06/screenshot-nimbusweb.me-2021.06.28-12_50_56.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/06/screenshot-nimbusweb.me-2021.06.28-12_50_56.png)
+![Rest API](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/06/screenshot-nimbusweb.me-2021.06.28-12_50_56.png)
 
 Now, the Seller needs to enter the following Secret & API keys in WooCommerce Configuration section of the app.
 
-[![Woo Commerce Details Seller • Multivendor MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn11.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn11.webp)
+![Woo Commerce Details Seller • Multivendor MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn11.webp)
 
 On the same page, after entering the store URL & keys, the Seller will have the WooCommerce Delivery URLs.
 
@@ -192,13 +192,13 @@ From this section, Seller will map admin’s pre-defined store collections with 
 
 **MARK**:- The category mapping works only for the manual collections, not for the automated collection.
 
-[![WooCommerce Collection](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn12.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn12.webp)
+![WooCommerce Collection](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn12.webp)
 
 Now, clicking on the Map Collection button, the seller needs to select collection of admin’s store that he/she wants to map with the collections of his/her WooCommerce store.
 
 This will be a One to Many Mapping.
 
-[![seller side](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn13.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn13.webp)
+![seller side](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn13.webp)
 
 Seller will map all the Product’s Tags of admin’s store with the tags of his/her WooCommerce Store.
 
@@ -207,9 +207,9 @@ Seller will map all the Product’s Tags of admin’s store with the tags of his
 
 **Note**:- Make sure that admin has enabled the “Restrict Product Tag” tab from MV admin panel.
 
-[![wooCommerce](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn14.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn14.webp)
+![wooCommerce](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn14.webp)
 
-[![WooCommerce23](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn15.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn15.webp)
+![WooCommerce23](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn15.webp)
 
 Clicking on the Map Tags button, Seller will enter the product tag created by admin and the tags of his/her WooCommerce store to map them with each other.
 
@@ -229,7 +229,7 @@ Follow the below-given Procedure:
 
 **WooCommerce**\>>**Settings**\>>**Advanced**\>>**Webhooks**\>>**Add Webhook**\>>Enter the above details>>Click on **Save Webhook**.
 
-[![webhook2](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/09/WooCommerce-settings-‹-WP-D-V-—-WordPress-5.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/09/WooCommerce-settings-‹-WP-D-V-—-WordPress-5.png)
+![webhook2](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/09/WooCommerce-settings-‹-WP-D-V-—-WordPress-5.png)
 
 This is the complete configuration of this app.
 
@@ -252,7 +252,7 @@ The seller can click on it to import the products from WooCommerce by using 3 di
 
 **Note:-** Product Slug in WooCommerce is Product Handle in Wix.
 
-[![WooCommerce18](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn16.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn16.webp)
+![WooCommerce18](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn16.webp)
 
 In this way, Sellers can import their Woo-Commerce Store's products to admin's Wix Store.
 
@@ -260,18 +260,18 @@ Now, you can view the products in the Product Listing section of their respectiv
 
  **Admin End**
 -----------------
-[![WooCommerce19](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn1718.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn1718.webp)
+![WooCommerce19](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn1718.webp)
 
-<!-- [![WooCommerce10](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/09/Product-Seller-•-Multivendor-MarketPlace.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/09/Product-Seller-•-Multivendor-MarketPlace.png) -->
+<!-- ![WooCommerce10](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/09/Product-Seller-•-Multivendor-MarketPlace.png) -->
 
 This is how the products will appear:-  
 **Seller End**
 
-[![WooCommerce122](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn19.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn19.webp)
+![WooCommerce122](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn19.webp)
 
 Here, the products will remain in Pending State until you approve or deny the product. This will update the products on seller's side too.
 
-[![WooCommerce123](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn20.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn20.webp)
+![WooCommerce123](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn20.webp)
 
 Now, once the admin denies any product, he needs to mention the reason for the same.
 
@@ -283,13 +283,13 @@ Now, the sellers will have a new menu named **Connector Price Rule** in the co
 
 From here, the seller can create price rules based on which seller’s product price will be calculated on the merchant’s store. 
 
-[![Price rule ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn21.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn21.webp)
+![Price rule ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn21.webp)
 
 Now, clicking the **Connector Price Rule**, the seller needs to enable “Price Rule” status. Moreover, select the options as increase/decrease price.
 
 This will change the price by a fixed amount or a percentage amount.
 
-[![price rule](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn22.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn22.webp)
+![price rule](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/wooconn22.webp)
 
 Now, enable the checkbox to update the already synced product’s price at the merchant’s store as per the price rule created.
 

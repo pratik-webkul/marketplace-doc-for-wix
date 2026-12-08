@@ -17,11 +17,11 @@ This feature lets your sellers automatically receive their total earnings once t
 
 The seller's earnings are transferred from the Admin Stripe account to the Seller Stripe account.
 
-[![All payment methods](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripefourteen.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripefourteen.webp)
+![All payment methods](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripefourteen.webp)
 
 Now admin can choose to create a payment (transfer to the seller) only if the payment is made through a specific payment method on Wix.
 
-[![Stripe payment method](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripefifteen.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripefifteen.webp)
+![Stripe payment method](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripefifteen.webp)
 
 This transfer of seller earnings from  Admin to Seller Stripe account is managed by the MVM app,
 
@@ -29,7 +29,7 @@ then as per the settings configured by the seller on their respective stripe das
 
 **Note:** The stripe Transfer feature is not compatible with one country that is **India.**
 
-[![stripe-balance](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/02/stripe-balance-1200x476.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/02/stripe-balance-1200x476.png)
+![stripe-balance](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/02/stripe-balance-1200x476.png)
 
 ## Description for Stripe Transfers
 
@@ -39,7 +39,7 @@ Thus, when the admin selects Stripe Transfer, a new configuration called **“Se
 
 This description will then be automatically attached to all Stripe payouts processed through the Multivendor app and will be visible along with the transaction details on the Stripe dashboard.
 
-[![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripesixteen.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripesixteen.webp)
+![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripesixteen.webp)
 
 
 How to configure the Stripe Transfer feature?
@@ -50,15 +50,15 @@ To configure this feature, the Admin needs to follow the steps written below:
 *   Go to Multi vendor Marketplace **Admin Panel**
 *   Hover over the **Order** menu & select the **Checkout payment method** from the drop-down menus.
 
-[![screenshot_1675923554142](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripeone.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripeone.webp)
+![screenshot_1675923554142](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripeone.webp)
 
 After clicking on the checkout payment method, the user will land on the checkout method page as shown in the image. The user needs to click on the add button.
 
-[![Stripe Connect](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripetwo.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripetwo.webp)
+![Stripe Connect](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripetwo.webp)
 
 Once the user clicks on the add button the stripe configuration page will open and the user needs to select the **Transfer** for the field **"use stripe for**".
 
-[![screenshot_1675923802059](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripeseventeen.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripeseventeen.webp)
+![screenshot_1675923802059](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripeseventeen.webp)
 
 After fulfilling all the relevant details, the payout configuration is there **AUTOPAY TO SELLER**.
 
@@ -72,7 +72,7 @@ If you select the fulfill option then once the seller marks the order as fulfill
 
 In the case of delivery, the seller’s earnings will be transferred to the seller’s account once the order is marked as delivered.
 
-[![Stripe Connect](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripeeighteen.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripeeighteen.webp)
+![Stripe Connect](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripeeighteen.webp)
 
  **Pay after the return date:**
 ---------------------
@@ -84,11 +84,11 @@ Configure the following feature by navigating through: **Multivendor Marketplac
 
 Refer to the images below:
 
-[![admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripefive.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripefive.webp)
+![admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripefive.webp)
 
-[![payment](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripesix.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripesix.webp)
+![payment](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripesix.webp)
 
-<!-- [![cashable](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/10/enablecashable-4-1200x602.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/10/enablecashable-4-1200x602.webp) -->
+<!-- ![cashable](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/10/enablecashable-4-1200x602.webp) -->
 
 Here, the Admin needs to enter the days after which the payment will be done to his sellers for the order (order refund days),
 
@@ -102,14 +102,14 @@ Lastly, enable the ‘**Allow seller to enter refund days**‘ if you want your 
 
 Once enabled, the sellers will be able to set the refund days by visiting **Marketplace Seller Panel > Configuration > General Configuration > Enter the day & save:**
 
-[![Stripe Connect](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/12/spp6-1-1200x542.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/12/spp6-1-1200x542.png)
+![Stripe Connect](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/12/spp6-1-1200x542.png)
 
 **Note:** The sellers who have not entered any refund days will by default have the refund days set by the admin.  
 If entered then the refund days should be greater than -1 otherwise it will not work. -->
 
 Only after enabling this option, the Admin will have the ‘Pay after refund date’ option in stripe Transfer Configuration:
 
-[![Stripe Connect](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripeeighteen.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripeeighteen.webp)
+![Stripe Connect](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripeeighteen.webp)
 
 Also, the Admin won’t be able to choose the ‘pay after’ as delivery or fulfillment because now it will work as configured in the ‘Cashable Amount for Seller’ option.
 

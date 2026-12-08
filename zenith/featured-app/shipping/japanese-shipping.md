@@ -36,7 +36,7 @@ Marketplace Admin Panel → Feature App → Enable Japanese Shipping
 
 Once enabled, proceed to the next configuration.
 
-[![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/japanese.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/japanese.webp)
+![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/japanese.webp)
 
 ### Step 2: Enable Shipping Method
 
@@ -57,7 +57,7 @@ The admin can enable the required carriers from here.
 
 **Note:** The carrier options will only appear after Japanese Shipping is enabled.
 
-[![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/erfefqefqfe.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/erfefqefqfe.webp)
+![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/erfefqefqfe.webp)
 
 
 ### Shipping Carrier Configuration and Rate Calculation
@@ -101,7 +101,7 @@ Seller Panel → Configuration → Shipping Method
 Here, sellers will see Japanese Shipping Method.  
 They need to enable it and select the carriers they want to use (from those enabled by the admin).
 
-[![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/efqrefqefgrqre.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/efqrefqefgrqre.webp)
+![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/efqrefqefgrqre.webp)
 
 ### Step 2: Create Shipping Label Data
 
@@ -113,9 +113,9 @@ After enabling the shipping method:
 - Seller can select the shipping method from the enabled carriers  
 - Configure and save the shipping details  
 
-[![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/erqgqgerq.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/erqgqgerq.webp)
+![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/erqgqgerq.webp)
 
-[![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/erqgfqegeqgq.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/erqgfqegeqgq.webp)
+![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/erqgfqegeqgq.webp)
 
 ### Step 3: Generate Shipping Label from Order
 
@@ -134,9 +134,9 @@ The CSV file includes:
 
 Once the shipment is completed successfully, the order status will automatically update to Shipped.
 
-[![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/egreqrgeqgqerg.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/egreqrgeqgqerg.webp)
+![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/egreqrgeqgqerg.webp)
 
-[![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/ergwergerg.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/ergwergerg.webp)
+![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/ergwergerg.webp)
 ### SCHEDULE DEMO
 
 [Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)

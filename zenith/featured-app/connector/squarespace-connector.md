@@ -20,7 +20,7 @@ To enable the **Connector**, visit the “**Feature App**” section of the app 
 -----------------
 Go to the **Feature App** section and enable the **Squarespace Connector** feature app.
 
-[![Squarespace Connector feature app](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/squarespace.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/squarespace.webp)
+![Squarespace Connector feature app](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/squarespace.webp)
 
 Then, approve the additional charge of $28 USD/month over and above your current Multi-vendor app plan.
 
@@ -28,7 +28,7 @@ Then, approve the additional charge of $28 USD/month over and above your current
 ---------------
 To configure the settings, visit the admin panel **Configurations**\>>**Connector Configuration**\>>select the connector.
 
-[![Squarespace Connector- admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/config-1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/config-1.webp)
+![Squarespace Connector- admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/config-1.webp)
 
 From this section, you can configure the settings:-
 
@@ -37,7 +37,7 @@ From this section, you can configure the settings:-
 
 Even, the admin will get a reference order number like below that will be shown order section of the seller's Squarespace store.
 
-[![screenshot_from_2022_12_27_12_51_33-3](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/02/screenshot_from_2022_12_27_12_51_33-3-1200x595.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/02/screenshot_from_2022_12_27_12_51_33-3-1200x595.png)
+![screenshot_from_2022_12_27_12_51_33-3](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/02/screenshot_from_2022_12_27_12_51_33-3-1200x595.png)
 
 That's all about the admin end configurations. Let's move on to the seller panel configuration.
 
@@ -46,7 +46,7 @@ That's all about the admin end configurations. Let's move on to the seller panel
 Now, the seller needs to manage the configuration from the Multi-vendor seller panel. Visit the seller panel **Configuration**\>>**Squarespace Configuration**.
 
  
-[![Squarespace Connector seller](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/sellerconfig-1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/sellerconfig-1.webp) 
+![Squarespace Connector seller](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/sellerconfig-1.webp) 
 
 Here, the seller needs to configure the Squarespace details such as unit weight, store currency, Squarespace API key. Let's see how the seller will get the API keys.
 
@@ -54,23 +54,23 @@ Here, the seller needs to configure the Squarespace details such as unit weight,
 ---------------
 To get the keys, log in to the Squarespace portal and visit the Home:
 
-[![Squarespace Connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/Screenshot-2021-10-06T164101.501-1200x588.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/Screenshot-2021-10-06T164101.501-1200x588.png)
+![Squarespace Connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/Screenshot-2021-10-06T164101.501-1200x588.png)
 
 Now, go to **Settings**:
 
-[![Squarespace Connector settings](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/screenshot-vuvuzela-finch-lmjg.squarespace.com-2021.10.06-16_39_35-1200x590.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/screenshot-vuvuzela-finch-lmjg.squarespace.com-2021.10.06-16_39_35-1200x590.png)
+![Squarespace Connector settings](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/screenshot-vuvuzela-finch-lmjg.squarespace.com-2021.10.06-16_39_35-1200x590.png)
 
 Go to Advanced Settings:
 
-[![Squarespace Connector settings](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/Screenshot-2021-10-06T164350.344-1200x592.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/Screenshot-2021-10-06T164350.344-1200x592.png)
+![Squarespace Connector settings](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/Screenshot-2021-10-06T164350.344-1200x592.png)
 
 Now, click Developer API Key:
 
-[![Squarespace Connector keys](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/Screenshot-2021-10-06T164642.616-1200x600.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/Screenshot-2021-10-06T164642.616-1200x600.png)
+![Squarespace Connector keys](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/Screenshot-2021-10-06T164642.616-1200x600.png)
 
 There, you will get the option to generate keys. You need to enter the key name and enable the required permissions.
 
-[![Squarespace Connector permissions](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/Screenshot-2021-10-06T164747.248-1200x587.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/Screenshot-2021-10-06T164747.248-1200x587.png)
+![Squarespace Connector permissions](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/Screenshot-2021-10-06T164747.248-1200x587.png)
 
 Required Permissions will be:-
 
@@ -81,13 +81,13 @@ Required Permissions will be:-
 *   **Transactions** - Read Only
 *   **Profile** - read Only
 
-[![Squarespace Connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/Screenshot-2021-10-06T164952.475-1200x587.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/Screenshot-2021-10-06T164952.475-1200x587.png)
+![Squarespace Connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/Screenshot-2021-10-06T164952.475-1200x587.png)
 
-[![Squarespace Connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/Screenshot-2021-10-06T165329.425-1200x589.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/Screenshot-2021-10-06T165329.425-1200x589.png)
+![Squarespace Connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/Screenshot-2021-10-06T165329.425-1200x589.png)
 
 Hit the **Generate** button and you will have the keys.
 
-[![API Key ](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/screenshot-vuvuzela-finch-lmjg.squarespace.com-2021.10.06-16_59_09-1-1200x590.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/screenshot-vuvuzela-finch-lmjg.squarespace.com-2021.10.06-16_59_09-1-1200x590.png)
+![API Key ](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/screenshot-vuvuzela-finch-lmjg.squarespace.com-2021.10.06-16_59_09-1-1200x590.png)
 
 Once done, the sellers can proceed to import products from Squarespace to the Multi-vendor app.
 
@@ -99,7 +99,7 @@ Before the product import, the seller needs to map the admin’s store product t
 
 For this, the seller will visit the **Tag Mapping** section and then, select the admin’s collection to map with his/her own Squarespace store’s collection.
 
-[![Screenshot-2021-10-07T160655.950](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/Screenshot-2021-10-07T160655.950-1200x591.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/Screenshot-2021-10-07T160655.950-1200x591.png)
+![Screenshot-2021-10-07T160655.950](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/10/Screenshot-2021-10-07T160655.950-1200x591.png)
 
  Seller Importing Products – Squarespace to Wix
 --------------
@@ -107,18 +107,18 @@ After all these settings, the seller will proceed to import products from his/he
 
 Clicking the **Import Product** button, the seller will have two methods to import products.
 
-[![screenshot-ravikant-sh.webkul.com-2021.10.07-16_10_58](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/imprtbtn.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/imprtbtn.webp)
+![screenshot-ravikant-sh.webkul.com-2021.10.07-16_10_58](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/imprtbtn.webp)
 
 *   **Method 1**: The seller will **select the duration** to import products from Squarespace to Wix.
 *   **Method 2:** The seller will enter the **comma-separated product IDs** (that the seller wants to import)..
 
-[![screenshot-ravikant-sh.webkul.com-2021.10.07-16_14_09](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/test.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/test.webp)
+![screenshot-ravikant-sh.webkul.com-2021.10.07-16_14_09](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/test.webp)
 
 This way, the products will get imported.
 
 Please note: Sellers will have to update the products manually in case there is any updates on product on seller's square space store.
 
-[![squarespace](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/01/squarespace-1200x509.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/01/squarespace-1200x509.png)
+![squarespace](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/01/squarespace-1200x509.png)
 
  Squarespace Connector Price Rule
 ---------------
@@ -133,7 +133,7 @@ Now, the seller needs to enable “Price Rule” status and select the options a
 
 enter the amount that needs to be changed.
 
-[![Squarespace Connector Price rule](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/pricerules-1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/pricerules-1.webp)
+![Squarespace Connector Price rule](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/pricerules-1.webp)
 
 So, that's all about the Squarespace Connector feature app.
 

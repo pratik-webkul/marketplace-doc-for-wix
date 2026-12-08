@@ -29,20 +29,20 @@ These are all the points that you need to remember. Now, let's jump into the con
 -----------------
 The admin needs to visit **Multivendor Admin panel** \> **Configuration** > **Marketplace Shipping Configuration**. Here, you need to click on the following option:
 
-[![Home-_-Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/multi.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/multi.webp)
+![Home-_-Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/multi.webp)
 
 *   Enable the '**Create Multiple Shipping**' option.
 *   Choose where you want the shipping methods to display: **Checkout Page** or **Product Page**.
 
-[![image-15](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/create.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/create.webp)
+![image-15](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/create.webp)
 
 On the same page, it is mandatory to enable the [shipping calculator](https://webkul.com/blog/wix-multivendor-marketplace-shipping-calculator/) option:
 
-[![image-5](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/calculator.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/calculator.webp)
+![image-5](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/calculator.webp)
 
 On the bottom on this page, you will have the code that you need to paste for shipping calculator. **Note**: In the case of multiple shipping, this code needs to be pasted in the **product.liquid** file.
 
-[![image-6](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/code.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/code.webp)
+![image-6](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/code.webp)
 
  Single To Multiple Shipping Transfer 
 -----------------
@@ -52,21 +52,21 @@ You can migrate the existing ranges by entering shipping method name.
 
 Further, the existing products with marketplace shipping will be replaced by this new shipping method.
 
-[![download](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/02/download-1200x546.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/02/download-1200x546.png)
+![download](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/02/download-1200x546.png)
 
  Add Shipping Method
 ------------
 Visit **Multivendor Admin panel** \> **Configuration** > **Shipping Methods**. On this page, click on **Add Shipping Method**:
 
-[![image-35](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/addshippingmethod.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/addshippingmethod.webp)
+![image-35](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/addshippingmethod.webp)
 
 On the redirected page, add the Shipping Method:
 
-[![Add-Shipping-Method-Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/addmethod.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/addmethod.webp)
+![Add-Shipping-Method-Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/addmethod.webp)
 
 Next, enable these added methods:
 
-[![Configuration-Admin-1-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/editmethod.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/editmethod.webp)
+![Configuration-Admin-1-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/editmethod.webp)
 
 Once added & enabled, the following methods will be listed on the seller end. Let's move on to the seller end configuration.
 
@@ -74,15 +74,15 @@ Once added & enabled, the following methods will be listed on the seller end. Le
 ---------------
 Visit **Multivendor Seller Panel** \> **Configuration** > **Marketplace Shipping**: Enable the shipping status.
 
-[![image-21](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/shiipingname.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/shiipingname.webp)
+![image-21](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/shiipingname.webp)
 
 The seller needs to visit **Multivendor Seller Panel** \> **Configuration** > **Shipping Configuration**. Enable the shipping methods added by the admin:
 
-[![Shipping-Configuration-Seller-•-Multivendor-MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/spshipping.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/spshipping.webp)
+![Shipping-Configuration-Seller-•-Multivendor-MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/spshipping.webp)
 
 Further, the seller needs to add **Range Details**:
 
-[![Shipping-Configuration-Seller-•-Multivendor-MarketPlace-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/rangedetails.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/rangedetails.webp)
+![Shipping-Configuration-Seller-•-Multivendor-MarketPlace-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/rangedetails.webp)
 
 After clicking on the Range Detail option, the seller will be redirected to the following page.
 
@@ -90,23 +90,23 @@ The seller then needs to click on the **Add New Range** button to set a shipping
 
 These rates will be applied on the basis of the product’s price or product’s weight.
 
-[![Range-Details-Seller-•-Multivendor-MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/addrange.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/addrange.webp)
+![Range-Details-Seller-•-Multivendor-MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/addrange.webp)
 
 Seller can set up to 8 ranges for a shipping method. Also, the seller can edit/delete the ranges.
 
-[![Range-Details-Seller-•-Multivendor-MarketPlace-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/newrange.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/newrange.webp)
+![Range-Details-Seller-•-Multivendor-MarketPlace-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/newrange.webp)
 
 Click on the **View Shipping** button as shown in the above image. Here, click on the marked location to add zone wise rates:
 
-[![Shipping-Details-Seller-•-Multivendor-MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/zonewise.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/zonewise.webp)
+![Shipping-Details-Seller-•-Multivendor-MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/zonewise.webp)
 
 Further, enter the shipping range prices:
 
-[![Shipping-Details-Seller-•-Multivendor-MarketPlace-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/addzone.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/addzone.webp)
+![Shipping-Details-Seller-•-Multivendor-MarketPlace-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/addzone.webp)
 
 Once added, the rates can be deleted/edited/disabled.
 
-[![Shipping-Details-Seller-•-Multivendor-MarketPlace-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/editzone.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/editzone.webp)
+![Shipping-Details-Seller-•-Multivendor-MarketPlace-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/editzone.webp)
 
 This flow is as per zone-wise shipping. In case you want to know the flow to add country-wise shipping, refer: [Country Wise Shipping](/zenith/marketplace-shipping/marketplace-shipping.html#country-wise-shipping-2)
 
@@ -114,15 +114,15 @@ This flow is as per zone-wise shipping. In case you want to know the flow to add
 -----------------
 Visit **Multivendor Seller Panel** > **Products** > **Product Listing** > **Add/Edit Product**. Add the shipping to the products (more than once shipping can be added to a product):
 
-[![Edit-Product-Seller-•-Multivendor-MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/select.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/select.webp)
+![Edit-Product-Seller-•-Multivendor-MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/select.webp)
 
 ### Shipping on Product Page:
 
-[![collage](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/10/collage.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/10/collage.png)
+![collage](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/10/collage.png)
 
 ### Shipping on Checkout Page:
 
-[![Shipping-Sanjay-store-trunk-Checkout](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/10/Shipping-Sanjay-store-trunk-Checkout-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/10/Shipping-Sanjay-store-trunk-Checkout-1200x597.png)
+![Shipping-Sanjay-store-trunk-Checkout](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/10/Shipping-Sanjay-store-trunk-Checkout-1200x597.png)
 
  Admin Managing Shipping Ranges
 -------------
@@ -130,33 +130,33 @@ In case you want to manage multiple shipping ranges & set rates on your own then
 
 For this, you need to visit the Multi-vendor admin panel **Configuration** >> **Marketplace Shipping Configuration**.
 
-[![screenshot-sp-seller.webkul.com-2021.08.13-10_46_57-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/config.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/config.webp)
+![screenshot-sp-seller.webkul.com-2021.08.13-10_46_57-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/config.webp)
 
 Now, make sure to select shipping type as Create Multiple Shipping and then enable the tab "**Manage Shipping Range by Admin**" and **Save** the changes.
 
-[![manage shipping](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/manageshipping.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/manageshipping.webp)
+![manage shipping](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/manageshipping.webp)
 
 Once you enable this tab, you will get the option to choose if you want to enable multiple shipping on the seller's products or not.
 
 Enabling the **"Multiple Shipping on Seller Products"** configuration, all the active shipping methods of sellers will be selected on all (old and new) products of the sellers.
 
-[![multiple shipping](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/enable.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/enable.webp)
+![multiple shipping](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/enable.webp)
 
 Now, you will have a new sub-menu "**Global Shipping Range"** added to the **Configuration** menu of the app.
 
-[![global shipping range](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/globalranges.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/globalranges.webp)
+![global shipping range](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/globalranges.webp)
 
 From here, you can add new shipping ranges.
 
-[![new range](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/addglobal.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/addglobal.webp)
+![new range](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/addglobal.webp)
 
 Proceed to add shipping ranges based on the price & weight of the product.
 
-[![add range](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/setglobal.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/setglobal.webp)
+![add range](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/setglobal.webp)
 
 You can further edit the ranges and prices from the **Shipping Configuration** menu >> Select the shipping method and Edit Range/Price.
 
-[![screenshot-sp-seller.webkul.com-2021.08.13-16_03_01](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/editglobal.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/editglobal.webp)
+![screenshot-sp-seller.webkul.com-2021.08.13-16_03_01](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/editglobal.webp)
 
  Code pasting
 ---------------
@@ -164,7 +164,7 @@ In case you are using shipping on the product page, visit **Multivendor Marketpl
 
 Add the following sets of code to the restrictive template files:
 
-[![Instructions-Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/10/Instructions-Admin-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/10/Instructions-Admin-1200x597.png)
+![Instructions-Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/10/Instructions-Admin-1200x597.png)
 
 In case you are using the [**Hyperlocal Marketplace**](/zenith/featured-app/marketplace-miscellaneous-add-ons/hyperlocal-marketplace) module, kindly check out: [**Hyperlocal with Multiple Shipping**](/zenith/featured-app/marketplace-miscellaneous-add-ons/hyperlocal-marketplace.html#hyperlocal-with-multiple-shipping)
 

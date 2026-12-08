@@ -29,7 +29,7 @@ Admins can choose to enable OTP authentication for sellers as well. Once this se
 
 If the checkbox is selected, this becomes a mandatory step for all sellers.
 
-[![2 factor](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/1twofa.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/1twofa.webp)
+![2 factor](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/1twofa.webp)
 
 **Seller Staff Login Authentication:**
 
@@ -49,19 +49,19 @@ Admins can choose to enable **OTP authentication** for Influencers. Once this se
 
 Admins also have the flexibility to personalize the OTP email content. Simply click on the “Click here to edit mail template” link to customize the email according to your brand’s tone and messaging.
 
-[![edit](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/2mailtemplateedit.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/2mailtemplateedit.webp)
+![edit](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/2mailtemplateedit.webp)
 
 SMS Authentication
 ----------------------
-[![SMS](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/3sms.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/3sms.webp)
+![SMS](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/3sms.webp)
 
 Users add an extra layer of login security by enabling SMS Authentication. During login, they enter a mobile number with country code and verify it using an OTP.
 
-[![sh](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/4sendotp.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/4sendotp.webp)
+![sh](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/4sendotp.webp)
 
 Once verified, a login code is sent to verified number every time you sign in, ensuring secure access with each login.
 
-[![sms](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/5enterotp.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/5enterotp.webp)
+![sms](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/5enterotp.webp)
 
 SMS Authentication only works when the Sms Alert feature app is configured.
 
@@ -71,15 +71,15 @@ Note – If the seller changes the Contact no., he/she needs to verify the no. a
 
 Google Authentication
 ----------------------
-[![g](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/6googleauth.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/6googleauth.webp)
+![g](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/6googleauth.webp)
 
 The admin adds an extra layer of security by enabling the Google Authentication option and scanning a QR code with the Google Authenticator app during the first login.
 
-[![G](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/7scan.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/7scan.webp)
+![G](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/7scan.webp)
 
 Once linked, a new login code is generated in the app for each login, helping protect access to sensitive backend operations.
 
-[![G](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/8verify.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/8verify.webp)
+![G](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/8verify.webp)
 
 
 ## Google Authenticator 2FA Management
@@ -116,7 +116,7 @@ If the existing key is not deleted:
 
 **Step 2:** Disable the **2FA status** for the required Seller or Influencer.
 
-[![Disable 2FA Status](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/09/789535877671.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/09/789535877671.webp)
+![Disable 2FA Status](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/09/789535877671.webp)
 
 **Step 3:** A confirmation pop-up will appear asking whether you want to delete the existing Google Authenticator key.
 
@@ -125,11 +125,11 @@ If the existing key is not deleted:
 - **Delete:** Removes the existing Google Authenticator key.
 - **Keep:** Retains the existing Google Authenticator key.
 
-[![Google Authenticator Key Confirmation](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/09/789536164175.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/09/789536164175.webp)
+![Google Authenticator Key Confirmation](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/09/789536164175.webp)
 
 **Step 5:** If the key was deleted, the Seller or Influencer will need to **complete the Google Authenticator setup again during login** when 2FA setup is required.
 
-[![Google Authenticator Setup](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/09/789536194291.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/09/789536194291.webp)
+![Google Authenticator Setup](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/09/789536194291.webp)
 
 
 ### SCHEDULE DEMO

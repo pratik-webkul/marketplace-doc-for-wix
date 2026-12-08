@@ -27,11 +27,11 @@ To get this app, you have to pay 11$ (USD) per month over and above the monthly 
 ----------------
 Go to the feature app section and click on enable as shown in the screenshot below:
 
-[![Multivendor Marketplace for Wix: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/stockmanagement.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/stockmanagement.webp)
+![Multivendor Marketplace for Wix: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/stockmanagement.webp)
 
 Once you have clicked on enable, a new box will open where you need to agree:
 
-[![Multivendor Marketplace for Wix: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/1780384788713.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/1780384788713.webp)
+![Multivendor Marketplace for Wix: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/1780384788713.webp)
 
 Once the charge is approved, the app is enabled and can be used.
 
@@ -51,7 +51,7 @@ Once the featured app Stock Management is enabled then in configuration menu one
 
 *   Fulfillment Configuration
 
-[![Multivendor Marketplace for Wix: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/1780384850403.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/1780384850403.webp)
+![Multivendor Marketplace for Wix: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/1780384850403.webp)
 
 On the Fulfilment Configuration page, the admin needs to add labels and logos to make it visible on the product description page.
 
@@ -69,23 +69,23 @@ If you choose "ALLOW SELLERS TO CHOOSE THE SPECIFIC FULFILLMENT OPTION FOR THEIR
 
 In which we can select SELF FULFILLMENT and FULFILLMENT BY ADMIN
 
-[![fulfill-1-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781257663247.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781257663247.webp)
+![fulfill-1-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781257663247.webp)
 
-[![fulfill-2-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781257669243.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781257669243.webp)
+![fulfill-2-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781257669243.webp)
 
 Now, in this case, both you & your seller will have the option to separately fulfill each product in the order from the respective panels in the **Order Details** section of the seller panel.
 
 Product To Be Fulfilled by Admin
 
-[![Screenshot-2020-11-10T175429.871](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781259284455.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781259284455.webp)
+![Screenshot-2020-11-10T175429.871](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781259284455.webp)
 
 Product To Be Fulfilled by the Seller:-
 
-[![Screenshot-2020-11-10T173651.079](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781259519786.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781259519786.webp)
+![Screenshot-2020-11-10T173651.079](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781259519786.webp)
 
 Once the Order gets fulfilled, the details will be shown like this:-
 
-[![Screenshot-2020-11-10T173744.029](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260328814.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260328814.webp)
+![Screenshot-2020-11-10T173744.029](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260328814.webp)
 
 **Points To Be Noted:-**
 
@@ -94,21 +94,21 @@ Once the Order gets fulfilled, the details will be shown like this:-
 
 You will have the Fulfillment Request menu on sellers menu as shown in the screenshot below:
 
-[![Multivendor Marketplace for Wix: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260446767.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260446767.webp)
+![Multivendor Marketplace for Wix: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260446767.webp)
 
 In the fulfillment request page, the admin can see all the fulfillment requests from the sellers.
 
-[![Multivendor Marketplace for Wix: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Fulfillment-Request-Admin.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Fulfillment-Request-Admin.png)
+![Multivendor Marketplace for Wix: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Fulfillment-Request-Admin.png)
 
  Seller End
 ---------------
 New sub-menu 'Fulfillment configuration' will be added in the configuration menu of the seller panel:
 
-[![Multivendor Marketplace for Wix: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260766730.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260766730.webp)
+![Multivendor Marketplace for Wix: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260766730.webp)
 
 When you click on the Fulfilment configuration, you will get the option to choose who will fulfill the product for the customer.
 
-[![Multivendor Marketplace for Wix: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260794824.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260794824.webp)
+![Multivendor Marketplace for Wix: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260794824.webp)
 
 The seller can select whether he/she wants to fulfill the products on his own or wants the admin to fulfill the products.
 
@@ -119,7 +119,7 @@ Once the seller selects the **Self-fulfillment** service, the seller needs to up
 
 Thus, the seller will fulfill the products on his own in this case.
 
-[![Multivendor Marketplace for Wix: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260824459.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260824459.webp)
+![Multivendor Marketplace for Wix: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260824459.webp)
 
 **In Case of Fulfillment by admin:**
 ------------------------------------
@@ -134,19 +134,19 @@ Let's see how the seller sends the product quantity to the merchant so that he c
 
 Go to the products >> product listing >> click on edit:
 
-[![Multivendor Marketplace for Wix: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600798240.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600798240.webp)
+![Multivendor Marketplace for Wix: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600798240.webp)
 
 Click on More Action >> Send It:
 
-[![Multivendor Marketplace for Wix: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600839072.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600839072.webp)
+![Multivendor Marketplace for Wix: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600839072.webp)
 
 Enter the quantity and click on send to the merchant:
 
-[![Multivendor Marketplace for Wix: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600876853.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600876853.webp)
+![Multivendor Marketplace for Wix: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600876853.webp)
 
 The seller can see the products list sent to the admin in-stock products page in the product menu.
 
-[![Multivendor Marketplace for Wix: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600989316.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600989316.webp)
+![Multivendor Marketplace for Wix: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600989316.webp)
 
 **PLEASE NOTE:-**
 -----------------
@@ -161,7 +161,7 @@ You can also enable the "Send to merchant" configuration in the case of "Fulfill
 
 This configuration will allow the seller to send the ordered product to the admin and then they can manage the fulfillment upon receiving the product from the seller.
 
-[![send-to-merchant-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601055082.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601055082.webp)
+![send-to-merchant-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601055082.webp)
 
 In the case of **Fulfilled by both** when you go to the 'Edit product page' and select 'Admin fulfillment' then there are two new options in send to merchant.
 
@@ -170,40 +170,40 @@ In the case of **Fulfilled by both** when you go to the 'Edit product page' and 
 
 "Before delivery" and "After delivery" options would also be available in case of **Fulfilled by Admin** selected in fulfillment configuration.
 
-[![ss1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601115238.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601115238.webp)
+![ss1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601115238.webp)
 
 When an order is placed for products that have **After Delivery** selected, on admin side order will show as "Waiting for Approval".
 
-[![waiting-for-approval](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601377360.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601377360.webp)
+![waiting-for-approval](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601377360.webp)
 
 And at the Seller side, they would get the option of **Ship to Merchant** as shown below:
 
-[![ahio-to-merchant-](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601418048.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601418048.webp)
+![ahio-to-merchant-](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601418048.webp)
 
 Clicking on button, seller can update the merchant about the Shipped product by providing the necessary details as shown below:
 
-[![details](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601443208.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601443208.webp)
+![details](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601443208.webp)
 
 Once Seller ships product to Merchant, Admin will get an option to confirm that they received the order from Seller.
 
-[![confirm-](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601508200.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601508200.webp)
+![confirm-](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601508200.webp)
 
 Once the Merchant confirms it then they can fulfill the order. Please refer to the below image.
 
-[![fufill](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601541235.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601541235.webp)
+![fufill](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601541235.webp)
 
 Admin can also check these order lists by going to Admin Panel >> Orders >> Order Stock Management list.
 
 Here admin would be able to see the order status and other details as shown below:
 
-[![list](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601632987.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601632987.webp)
+![list](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601632987.webp)
 
  Wix Store Front
 -------------
 If the seller selects the product "fulfilled by the admin" then it will be shown on the product page.  
 Please refer to the screenshot below:  
 
-[![Multivendor Marketplace for Wix: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Designer-Shoes-–-stock-management-demo.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Designer-Shoes-–-stock-management-demo.png)
+![Multivendor Marketplace for Wix: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Designer-Shoes-–-stock-management-demo.png)
 
 ### SCHEDULE DEMO
 

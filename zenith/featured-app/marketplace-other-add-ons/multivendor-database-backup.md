@@ -42,7 +42,7 @@ Installation
 
 To install the **Multi-vendor Database Backup**, you need to go to admin panel >> 3dots >> feature app.
 
-[![21-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/dbbackup.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/dbbackup.webp)
+![21-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/dbbackup.webp)
 
 Now, search for it and click on the enable button to install the feature app.
 
@@ -63,13 +63,13 @@ Once the **Multi-vendor Database Backup** feature app is successfully installed,
 
 This section allows you to manage your backup settings and view available backup data.**.**
 
-[![11-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/databaseconf.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/databaseconf.webp)
+![11-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/databaseconf.webp)
 
 The process of creating the data backup here is known as the creation of instance.
 
 From this page you can create instance for the backup.
 
-[![321](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/databaseconfi.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/databaseconfi.webp)
+![321](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/databaseconfi.webp)
 
 **Creating a Backup Instance**
 ------------------------------
@@ -92,7 +92,7 @@ The system will create a backup from the date you installed the Multivendor app 
 **Launch Title**:  
 Provide a relevant **title** for the backup instance. This will help you easily identify it later.
 
-[![567](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/databaseconfig.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/databaseconfig.webp)
+![567](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/databaseconfig.webp)
 
 After creating an instance or the backup you will land on the **Multivendir Backup Instance** **page**
 

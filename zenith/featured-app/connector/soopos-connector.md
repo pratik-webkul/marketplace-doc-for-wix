@@ -33,7 +33,7 @@ The connector will work with newly added products, if the below three important 
 
 To enable this feature app, you need to visit the Feature app section and enable the SooPOS connector feature app. Click the **Enable** button to activate the feature app.
 
-[![Feature-Apps-Admin-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/soopos.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/soopos.webp)
+![Feature-Apps-Admin-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/soopos.webp)
 
  WorkFlow
 -----------------------
@@ -44,11 +44,11 @@ After activating the feature app, the seller will get a new configuration added 
 
 The seller needs to log into their seller panel. Then, go to Configurations>>SooPOS Configurations.
 
-[![Dashboard-Seller-•-Multivendor-MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/soopos1779172607004.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/soopos1779172607004.webp)
+![Dashboard-Seller-•-Multivendor-MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/soopos1779172607004.webp)
 
 From here, Seller needs to enable the SooPOS option.
 
-[![sooPOS-Details-Seller-•-Multivendor-MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/soopos1779172641257.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/soopos1779172641257.webp)
+![sooPOS-Details-Seller-•-Multivendor-MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/soopos1779172641257.webp)
 
 That's all required for sellers.
 
@@ -65,17 +65,17 @@ _**Please Note: It will work on newly added products only. For Old products, the
 
 Make Sure the **"SooPOS" Tag i**s available on **the products** that you are going to import to the app.
 
-[![ravikant-store1-Products-Cup-Cake-Wix](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/09/ravikant-store1-Products-Cup-Cake-Wix-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/09/ravikant-store1-Products-Cup-Cake-Wix-1200x597.png)
+![ravikant-store1-Products-Cup-Cake-Wix](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/09/ravikant-store1-Products-Cup-Cake-Wix-1200x597.png)
 
 Secondly, make sure that **the seller shop name in the app should match the "vendor" name** on Wix.
 
 Below screenshot shows the seller shop name on the multi-vendor app:-
 
-[![Edit-Seller-Admin-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/soopos1779172731809.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/soopos1779172731809.webp)
+![Edit-Seller-Admin-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/soopos1779172731809.webp)
 
 Below screenshot shows the "Vendor" field on Wix end:-
 
-[![ravikant-store1-Products-Cup-Cake-Wix-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/09/ravikant-store1-Products-Cup-Cake-Wix-1-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/09/ravikant-store1-Products-Cup-Cake-Wix-1-1200x597.png)
+![ravikant-store1-Products-Cup-Cake-Wix-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/09/ravikant-store1-Products-Cup-Cake-Wix-1-1200x597.png)
 
 That's all you need to check before importing products.
 

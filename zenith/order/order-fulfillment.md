@@ -22,7 +22,7 @@ The Admin can configure whether he wants his Sellers to fulfill orders or not.
 
 To configure this in the MultiVendor Marketplace app, the Admin needs to visit his MultiVendor Marketplace Admin Panel > Configuration > Seller Configuration:
 
-[![Configuration Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/allowsellertoflfillitem.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/allowsellertoflfillitem.webp)
+![Configuration Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/allowsellertoflfillitem.webp)
 
 CASE: I
 -------
@@ -33,27 +33,27 @@ So in this case, whenever an order gets placed, the Seller will fulfill & mark t
 
 MultiVendor Marketplace Seller Panel > Orders > Order Listing > View:
 
-[![Order Details Seller • Multivendor MarketPlace (3)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/proceedtofulfillorder-1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/proceedtofulfillorder-1.webp)
+![Order Details Seller • Multivendor MarketPlace (3)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/proceedtofulfillorder-1.webp)
 
 Clicking on the 'Fulfill' button, a pop-up will generate where the Seller needs to enter the tracking number, tracking URL & shipping method and then click on 'Fulfill items':
 
 > The tracking number & URL will be given by the shipment provider.
 
-[![Order-Details-Seller-•-Multivendor-MarketPlace-5](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/fulfillmentmethodtrckdetails.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/fulfillmentmethodtrckdetails.webp)
+![Order-Details-Seller-•-Multivendor-MarketPlace-5](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/fulfillmentmethodtrckdetails.webp)
 
 The admin can make the tracking number & shipping methods as mandatory details, i.e., the seller mandatorily has to enter these details before fulfilling the order.
 
 To configure this, Admin needs to go to MultiVendor Marketplace Admin Panel > Order Configuration:
 
-[![Configuration Admin (1)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/mandateordertrackingdeyails.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/mandateordertrackingdeyails.webp)
+![Configuration Admin (1)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/mandateordertrackingdeyails.webp)
 
 After fulfilling, the Seller can either edit tracking details or enter delivery details:
 
-[![Order Details Seller • Multivendor MarketPlace (5)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/editrackingdeliverydetails.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/editrackingdeliverydetails.webp)
+![Order Details Seller • Multivendor MarketPlace (5)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/editrackingdeliverydetails.webp)
 
 Check the box in front of Delivery Status to mark the order as delivered:
 
-[![Order Details Seller • Multivendor MarketPlace (7)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/deloverystatus.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/deloverystatus.webp)
+![Order Details Seller • Multivendor MarketPlace (7)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/deloverystatus.webp)
 
 The Seller can generate a shipping label from the **Additional Order Details** section only before he marks the order as delivered, after that he'll only be able to generate just the customer invoice.
 
@@ -120,7 +120,7 @@ Now, the seller will not get any option to fulfill the order (as shown in the im
 
 MultiVendor Marketplace Seller Panel > Orders > Order Listing > View:
 
-[![Order Details Seller • Multivendor MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/additionalorderdetails.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/additionalorderdetails.webp)
+![Order Details Seller • Multivendor MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/additionalorderdetails.webp)
 
 The seller can only generate a customer invoice from the Order Details section.
 
@@ -128,11 +128,11 @@ Coming to the Admin end, he can fulfill the order from Wix backend.
 
 Wix Backend > Orders > All Orders > Click on the order ID:
 
-[![multivendor marketplace 4 Orders Wix](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Orders-Wix.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Orders-Wix.png)
+![multivendor marketplace 4 Orders Wix](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Orders-Wix.png)
 
 On this page, the Admin will capture the payment & mark the order as fulfilled.
 
-[![multivendor marketplace 4 Orders 1038 Wix](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Orders-1038-Wix.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Orders-1038-Wix.png)
+![multivendor marketplace 4 Orders 1038 Wix](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Orders-1038-Wix.png)
 
 After clicking on the 'Mark as fulfilled' button, the Admin needs to enter the tracking number & shipping carrier. These are optional fields.
 
@@ -140,7 +140,7 @@ If the Admin is using a carrier other than Wix Shipping, then he needs to enter 
 
 To send the shipping information to your customers right after the fulfillment, check the 'Send shipment details to your customers now' option.
 
-[![multivendor marketplace 4 Fulfillment Wix](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Fulfillment-Wix.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Fulfillment-Wix.png)
+![multivendor marketplace 4 Fulfillment Wix](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Fulfillment-Wix.png)
 
 The fulfillment details will auto-update on both Admin & Seller Panel.
 
@@ -151,13 +151,13 @@ MultiVendor Marketplace Admin Panel > Orders > Order Listing > View:
 
 Furthermore, admin can only generate an invoice or raise RMA request now-
 
-[![Order Details Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/additionalorderdetails.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/additionalorderdetails.webp)
+![Order Details Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/additionalorderdetails.webp)
 
 Whereas, the Seller can mark the order as delivered, print customer invoice & generate shipping labels:
 
 MultiVendor Marketplace Seller Panel > Orders > Order Listing > View:
 
-[![Order Details Seller • Multivendor MarketPlace (2)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/additionalorderdetails.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/additionalorderdetails.webp)
+![Order Details Seller • Multivendor MarketPlace (2)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/additionalorderdetails.webp)
 
 CASE: III
 ---------
@@ -166,7 +166,7 @@ CASE: III
 
 Then, in this case, The Admin can enable this tab, to restrict Seller to fulfillment for fraud orders whose fraud risk is high.
 
-[![configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/restrictsellerfraudorder.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/restrictsellerfraudorder.webp)
+![configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/restrictsellerfraudorder.webp)
 
 [For more information check the below reference ](/zenith/order/fraud-analysis)
 

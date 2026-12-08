@@ -31,9 +31,9 @@ This Global Product app will be visible in the "feature apps" section of the Mul
 
 Just click on the three dots available on the upper right corner of the admin's dashboard. There, you will get "Global Product" in the feature app section.
 
-[![Dashboard-Admin-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/first.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/first.webp)
+![Dashboard-Admin-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/first.webp)
 
-[![global product](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/gloabalproduct.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/gloabalproduct.webp)
+![global product](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/gloabalproduct.webp)
 
 Click on the "**Enable"** button to activate the "Global Product" feature of the Multivendor app.
 
@@ -45,13 +45,13 @@ Now, the Global Product menu will appear both on admin as well as seller panel.
 --------------------
 Go to Configurations\>>Visit Global Product Configuration\>>Configure the settings>>Save.
 
-[![Global product configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/globaltwo.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/globaltwo.webp)
+![Global product configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/globaltwo.webp)
 
 As soon as you enable the Global Product Feature app, You will get a new menu added in the "Configuration" i.e. Global Product Configuration.
 
 On the redirected page, Merchant will have the following configurations. Let’s dive into each one at a time.
 
-[![screencapture-sp-seller-webkul-admin-index-php-2019-06-17-10_45_19](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/globalthree-scaled.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/globalthree-scaled.webp)
+![screencapture-sp-seller-webkul-admin-index-php-2019-06-17-10_45_19](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/globalthree-scaled.webp)
 
  **Sort By**
 ---------------
@@ -61,9 +61,9 @@ Admin can choose whether he wants to display the sellers of the global product o
 
 **Frontend View**
 
-[![Global-Product-2-â-demo-store](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/06/Global-Product-2-%E2%80%93-demo-store-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/06/Global-Product-2-%E2%80%93-demo-store-1200x597.png)
+![Global-Product-2-â-demo-store](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/06/Global-Product-2-%E2%80%93-demo-store-1200x597.png)
 
-[![Global-Product-2-â-demo-store-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/06/Global-Product-2-%E2%80%93-demo-store-1-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/06/Global-Product-2-%E2%80%93-demo-store-1-1200x597.png)
+![Global-Product-2-â-demo-store-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/06/Global-Product-2-%E2%80%93-demo-store-1-1200x597.png)
 
 Now, the customer will be redirected to the seller profile page after clicking on the seller's name
 
@@ -75,11 +75,11 @@ These properties can be enabled or disabled using four corresponding checkboxes 
 
 By checking or unchecking the boxes, the admin can choose which details appear on the product page.
 
-[![Config](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc.webp)
+![Config](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc.webp)
 
 On frontend, it will look like this.
 
-[![p](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/global-1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/global-1.webp)
+![p](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/global-1.webp)
 
  **Manage Variants For Global Product**
 --------------
@@ -89,25 +89,25 @@ Using this option, the Admin can add variants to global products. Furthermore, t
 
 So, to add variants, the admin can simply add a new global product & on the ‘add product’ form, he will get an option to add variants.
 
-[![Add-Product-Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/06/Add-Product-Admin-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/06/Add-Product-Admin-1200x597.png)
+![Add-Product-Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/06/Add-Product-Admin-1200x597.png)
 
 After the admin adds variants, the seller can choose whichever variant he wants to sell. Multivendor Marketplace Seller Panel > Global Products > Sell Product.
 
-[![Global-Product-Seller-â¢-Multivendor-MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/globalfive.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/globalfive.webp)
+![Global-Product-Seller-â¢-Multivendor-MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/globalfive.webp)
 
 Now, on the following page, the seller will have the list of all the added variants which he is not selling in the **Unlisted Variants** section.
 
-[![Sell-Global-Products-Seller-â¢-Multivendor-MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gsix.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gsix.webp)
+![Sell-Global-Products-Seller-â¢-Multivendor-MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gsix.webp)
 
 Single Variant Selection
 
-[![Sell-Global-Products-Seller-â¢-Multivendor-MarketPlace-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gseven.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gseven.webp)
+![Sell-Global-Products-Seller-â¢-Multivendor-MarketPlace-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gseven.webp)
 
 **Multiple Variant Selection**
 
 After clicking on the ‘Sell Variant’ button, the seller will have a pop-up where he can change the price, compare at price, inventory tracking option & quantity of the variant.
 
-[![Sell-Global-Products-Seller-â¢-Multivendor-MarketPlace-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/geight.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/geight.webp)
+![Sell-Global-Products-Seller-â¢-Multivendor-MarketPlace-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/geight.webp)
 
 #### **Note**
 
@@ -119,7 +119,7 @@ Next, the variants which the seller is selling will now list in the **Variants 
 
 (The seller can edit(update price/quantity) the variants he is selling anytime.)
 
-[![variant details](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gnine.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gnine.webp)
+![variant details](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gnine.webp)
 
 Moving on, if the seller doesn’t want to sell a particular variant of the product anymore then he can unlist the variants from the **Variants Details** Section anytime.
 
@@ -127,19 +127,19 @@ Moving on, if the seller doesn’t want to sell a particular variant of the prod
 
 > To unlist the variants from the **Variants Details** section, the seller needs to have at least one variant other than the one he wants to unlist.
 
-[![unlist variant](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gten.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gten.webp)
+![unlist variant](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gten.webp)
 
 Now, if the seller wants to stop selling that particular global product then instead of unlisted the variants, he needs to unlist the whole product from
 
 Multivendor Seller Panel > Global Products > Unlist
 
-[![Global-Product-Seller-â¢-Multivendor-MarketPlace-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/geleven.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/geleven.webp)
+![Global-Product-Seller-â¢-Multivendor-MarketPlace-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/geleven.webp)
 
 #### Global Product Variants: Frontend View
 
-[![Global-Product-2-â-demo-store-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/06/Global-Product-2-%E2%80%93-demo-store-2.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/06/Global-Product-2-%E2%80%93-demo-store-2.png)
+![Global-Product-2-â-demo-store-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/06/Global-Product-2-%E2%80%93-demo-store-2.png)
 
-[![Global-Product-2-â-demo-store-3](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/06/Global-Product-2-%E2%80%93-demo-store-3.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/06/Global-Product-2-%E2%80%93-demo-store-3.png)
+![Global-Product-2-â-demo-store-3](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/06/Global-Product-2-%E2%80%93-demo-store-3.png)
 
 #### **Please Make A Note:**
 
@@ -151,13 +151,13 @@ Enable this option if you want to grant your sellers the rights to change the gl
 
 Disable if you don’t want sellers to change the global product/variant price & sell on the same price as mentioned by you (admin).
 
-[![manage global product price](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gtwelve.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gtwelve.webp)
+![manage global product price](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gtwelve.webp)
 
  Allow Sellers To Manage Global Product Inventory
 ---------------
 Enable this option if you want your sellers to update the global product/variant quantity else keep it disabled.
 
-[![Screenshot-2020-02-04T154031.222](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gthirteen.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gthirteen.webp)
+![Screenshot-2020-02-04T154031.222](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gthirteen.webp)
 
 #### **Manage Seller Global Product Via Admin Global Product Inventory**
 
@@ -165,7 +165,7 @@ In case you want to manage seller's global product inventory on the basis of pro
 
 you can disable the "Allow Sellers to Manage Global Product Inventory" tab and enable **Manage Seller Global Product Using Admin Inventory** tab.
 
-[![download-23](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gfourteen.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gfourteen.webp)
+![download-23](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gfourteen.webp)
 
 Once you enable this tab, seller’s global product quantity will be managed according to admin’s product inventory.
 
@@ -177,13 +177,13 @@ With this feature enabled, sellers can upload a custom image for each variant wh
 
 This allows for better product representation and helps buyers easily differentiate between variants. Please note that sellers can upload only one image per variant.
 
-[![global-product-image-variant-level](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gfifteen.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gfifteen.webp)
+![global-product-image-variant-level](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gfifteen.webp)
 
 #### **Enable Sellers to Add Custom Descriptions for Variants**
 
 This feature allows sellers to add a custom description for each variant when setting up their products. It helps provide detailed information about individual variants.
 
-[![global-product-description](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gsixten.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gsixten.webp)
+![global-product-description](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gsixten.webp)
 
 #### **Track Seller Inventory Status Using Meta fields**
 
@@ -191,7 +191,7 @@ Enable this feature to track seller inventory status seamlessly with the help of
 
 This helps in tracking whether the product is in stock or out of stock using the meta field (wk\_track\_inventory\_for\_gb ).
 
-[![global-product inventory track](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gseventeen.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gseventeen.webp)
+![global-product inventory track](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gseventeen.webp)
 
  Create Seller Global Product Handle With Seller Shop Name
 ----------------
@@ -199,13 +199,13 @@ By enabling this option, sellers can include their shop name in the handle of an
 
 To enable, Admin needs to navigate to the Admin panel of marketplace>> Configurations>> Global Product configuration>> enable Create Seller Global Product Handle With Seller Shop Name >> save.
 
-[![Create Seller Global Product Handle With Seller Shop Name](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc3.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc3.webp)
+![Create Seller Global Product Handle With Seller Shop Name](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc3.webp)
 
 To see the seller shop on the seller global product handle, Admin needs to navigate to the Wix backend >> Product >> select seller's Global product >>
 
 you can see the seller shop name in the URL handle.
 
-[![seller shop name in url handle](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/01/global2-1200x943.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/01/global2-1200x943.webp)
+![seller shop name in url handle](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/01/global2-1200x943.webp)
 
  Allow Sellers to Manage Global Product SKU
 ----------------
@@ -213,21 +213,21 @@ You can now allow sellers to manage SKUs while selling global products from thei
 
 For this, You need to visit Configurations\>>Click Global Product Configuration\>>Enable the option **Allow Sellers to Manage SKUs of Global Product**\>>Save.
 
-[![allow sellers](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/geighteen.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/geighteen.webp)
+![allow sellers](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/geighteen.webp)
 
 Once this option is enabled, the sellers will get the option to add SKUs while selling global products from their seller panels.
 
 Seller will click the SELL PRODUCT button to sell this global product.
 
-[![sell products](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/globalfive.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/globalfive.webp)
+![sell products](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/globalfive.webp)
 
 In the product form, the seller will have the option to enter the global product SKU.
 
-[![SKU ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/goblproductssku.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/goblproductssku.webp)
+![SKU ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/goblproductssku.webp)
 
 Moreover, sellers can update the SKUs of global product variants.
 
-[![Screenshot-2020-02-05T120148.486](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gninteen.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gninteen.webp)
+![Screenshot-2020-02-05T120148.486](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gninteen.webp)
 
 #### Manage Seller Global Product SKU via Admin Product SKU
 
@@ -237,7 +237,7 @@ For this, you need to enable the option from the Global Product Configuration me
 
 In case SKU is blank or null in seller's products, the admin's global product SKUs will be updated in the seller's global products SKU field.
 
-[![download-25-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gtwenty.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gtwenty.webp)
+![download-25-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gtwenty.webp)
 
  Add Global Product via CSV
 --------------
@@ -247,7 +247,7 @@ You can now add global products to the app via CSV upload in a go. To do this, y
 *   Click the **Global Product** sub-menu.
 *   Visiting this section, you need to click the "Add Global Product by CSV" in the **Action** menu.
 
-[![Global-Product-Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gtwentyone.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gtwentyone.webp)
+![Global-Product-Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gtwentyone.webp)
 
   
 
@@ -255,7 +255,7 @@ You can download the instruction file in the app to know how to prepare your glo
 
 Also, **we recommend** to download the sample CSV from the app, edit the CSV file as per the requirement and then, upload the CSV file for validation in the app.
 
-[![Add-Global-Product-By-CSV-Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttwo.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttwo.webp)
+![Add-Global-Product-By-CSV-Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttwo.webp)
 
 This way, you can add global products via CSV. In case you need help with the CSV upload, please feel free connect via **support@webkul.com**.
 
@@ -269,13 +269,13 @@ For this, you need to enable an option from the "Global Product Configuration" m
 
 Go to Configuration>>Global Product Configuration>>Enable the option "**Display the Cheapest Global Product**">>Save.
 
-[![display global product](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gtthree.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gtthree.webp)
+![display global product](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gtthree.webp)
 
 > **Note**:- In case, two sellers are selling a global product at the same price then the product that is firstly approved by the admin will be displayed on the product page.
 
 Here is the global product with the lowest price:-
 
-[![Global product with lowest price](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/High-Brand-Watch-%E2%80%93-multivendor-global-product-1200x564.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/High-Brand-Watch-%E2%80%93-multivendor-global-product-1200x564.png)
+![Global product with lowest price](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/High-Brand-Watch-%E2%80%93-multivendor-global-product-1200x564.png)
 
  Auto Publish Global Products
 ---------------
@@ -283,7 +283,7 @@ You will now have an option to choose whether you want to auto-publish the globa
 
 For this, Go to the Configuration\>>Global Product Configuration\>>Enable **Auto Publish Global Products**\>>Save.
 
-[![Auto publish global product](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gtfour.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gtfour.webp)
+![Auto publish global product](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gtfour.webp)
 
 After enabling this option, global products will get auto-published once the seller clicks the “Sell Product” button.
 
@@ -291,32 +291,32 @@ After enabling this option, global products will get auto-published once the sel
 
 In case, this tab is disabled, the global product's variants will remain in unpublished status till the time it is manually published by the admin.
 
-[![unpublished global product](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gtfive.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gtfive.webp)
+![unpublished global product](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gtfive.webp)
 
  Label Configuration
 ----------------
 On the same page, the admin can customize the frontend labels as per his requirements.
 
-[![Global-Product-Configuration-Admin-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gtsix.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gtsix.webp)
+![Global-Product-Configuration-Admin-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gtsix.webp)
 
 The global product menu is visible in the **Products** section of the admin panel.
 
-[![Global Product14](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gtseven.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gtseven.webp)
+![Global Product14](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gtseven.webp)
 
 Similarly, the Global product menu is visible in the **Products** menu of the seller panel of the Multivendor app.
 
-[![Global Product16](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gteight.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gteight.webp)
+![Global Product16](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gteight.webp)
 
 **Let's see how this feature works on the admin end.**
 ------------------------------------------------------
 
 After clicking on "Global product", a page appears to you where you will get a "**Add Global Product**" button. You can click this button to create a global product.
 
-[![Global Product17](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gtnine.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gtnine.webp)
+![Global Product17](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gtnine.webp)
 
 In order to add global products to your store, just click the "Add Global Product" button and fill all the global product details.
 
-[![Global Product18](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gthirty.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gthirty.webp)
+![Global Product18](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gthirty.webp)
 
 Once you fill the details, you will end up creating a new global product that is sold by various sellers.
 
@@ -328,7 +328,7 @@ from where he/she can choose any of the global product for himself/herself and s
 
 Have a look:
 
-[![Global Product19](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttyone.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttyone.webp)
+![Global Product19](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttyone.webp)
 
 **NOTE:-** If you want to assign your pre-existing Wix store product as a Global Product then do refer the below-given procedure:
 
@@ -336,11 +336,11 @@ Multivendor Admin Panel>>Visit Products section>>Click on "Import Products">>Sel
 
 which you want to assign as a Global Product>>Click on "Assign Product to Seller" (Action menu)>>Select **Global Product** from the drop-down menu>>Click on "Assign".
 
-[![Global Product1123](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc4.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc4.webp)
+![Global Product1123](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc4.webp)
 
 You can refer the below-given screenshot for the same:
 
-[![Global Product120](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc5.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc5.webp)
+![Global Product120](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc5.webp)
 
 ### **Now** Admin can also edit Global product listing in bulk(admin side)
 
@@ -350,11 +350,11 @@ It is designed to help administrators efficiently update multiple product record
 
 Steps to Perform Bulk Edit:
 
-[![Steps to show bulk edit in global product listing.](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttytwo.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttytwo.webp)
+![Steps to show bulk edit in global product listing.](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttytwo.webp)
 
 \-On Admin Panel -> Products -> Global Products -> Select multiple products -> click on 'Bulk Action' -->click on Bulk Edit.
 
-[![global product bulk edit ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc6.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc6.webp)
+![global product bulk edit ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc6.webp)
 
 Table with listed global products will appear, Edit product's entry accordingly.
 
@@ -377,7 +377,7 @@ The global product supports the following [commission types](/zenith/commission/
 
 **[CLICK HERE](https://webkul.com/blog/wix-multivendor-marketplace-commissions-new-theme/)** to know more about commissions in the multi-vendor app.
 
-[![global product price](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc7-scaled.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc7-scaled.webp)
+![global product price](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc7-scaled.webp)
 
 > Commission will be applied in this manner:
 > 
@@ -387,21 +387,21 @@ The global product supports the following [commission types](/zenith/commission/
 --------------
 Once the seller clicks the global product menu from the product section of the seller panel, he will get the same list of global products that the admin has added.
 
-[![Global Product image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttythree.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttythree.webp)
+![Global Product image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttythree.webp)
 
 Through this section of the app, the seller can view all the global products that the admin has added and he can sell any of them as per his wish.
 
 The seller just needs to click on the "Sell Product" button in the action menu of the global product section. Now, he can add the product's detail and finally click on the "Sell" button.
 
-[![Seller End](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttyfour.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttyfour.webp)
+![Seller End](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttyfour.webp)
 
 Clicking on the Seller Product button, the seller will get redirected to the edit product section.
 
-[![seller end](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttyfive.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttyfive.webp)
+![seller end](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttyfive.webp)
 
 The seller can also edit or delete that global product that is sold by him.
 
-[![Global Product122](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttysix.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttysix.webp)
+![Global Product122](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttysix.webp)
 
 Talking about the admin, he can edit, delete, enable/disable the global product which he has created.
 
@@ -409,13 +409,13 @@ Also, he can view the complete details of the seller who has sold the global pro
 
 He just needs to click the "Seller Detail" button on the global product detail page of the admin panel.
 
-[![Global Product177](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttyseven.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttyseven.webp)
+![Global Product177](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttyseven.webp)
 
 Note:- If the admin will make any change in global product details or update any info on his end,
 
 the seller can also see all the updates excluding Global Product Image on his end.
 
-[![Global Product188](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttyeight.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttyeight.webp)
+![Global Product188](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttyeight.webp)
 
 Note:- The global product sold by the seller will now be visible in the product listing section.
 
@@ -429,7 +429,7 @@ After enabling the ‘Global Product’ feature app, the Admin needs to do some 
 
 Admin can get all the instructions and codes from the following page: Multivendor Marketplace Admin Panel > Configuration > Instructions for Marketplace:
 
-[![Instructions-Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttynine.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttynine.webp)
+![Instructions-Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gttynine.webp)
 
 1. **Display The Global Product On Your Store’s Product Description**:
 
@@ -445,13 +445,13 @@ Admin can get all the instructions and codes from the following page: Multivendo
 ```
 This is how it appears on front end:
 
-[![front end look](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/01/High-Brand-Watch-%E2%80%93-multivendor-global-product-1200x627.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/01/High-Brand-Watch-%E2%80%93-multivendor-global-product-1200x627.png)
+![front end look](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/01/High-Brand-Watch-%E2%80%93-multivendor-global-product-1200x627.png)
 
  Global Product Label Translation
 --------------
 You can also rename the labels as per your requirement for various sections of the Global Product feature app. Go to the Translation\>>Global Product Label-Feature.
 
-[![global product label feature](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gfourty.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gfourty.webp)
+![global product label feature](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gfourty.webp)
 
 In this way, you can translate the labels for various sections of the Global Product feature app.
 
@@ -467,11 +467,11 @@ You can now either delete seller's products or convert the global products to no
 
 Once you disable the Global Product feature, you will get two options. You will be asked either to "**Convert seller global product to normal product**" or "**Delete seller global product**".
 
-[![Screenshot19-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc8.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc8.webp)
+![Screenshot19-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc8.webp)
 
 Once you choose to "Delete seller global products", you can choose if you want to delete the products from Wix too or not. Select the option and click the **Deactivate** button.
 
-[![Screenshot-2020-10-09T134432.793](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc9.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc9.webp)
+![Screenshot-2020-10-09T134432.793](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc9.webp)
 
  Allow Wix connector sellers to sell **global product**
 ---------------
@@ -479,7 +479,7 @@ This feature enables sellers using Wix connector to sell global products. To act
 
 Admin needs to enable “ Map Global Product with Normal Product” 
 
-[![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gfone.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gfone.webp)
+![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gfone.webp)
 
 Upon enabling this configuration, you will get the option to enable/disable the configuration "Seller can sell only global product"
 
@@ -491,7 +491,7 @@ We’ve introduced a new configuration in the **Global Product** feature of the 
 
 When "Sync Seller Country to Wix Product Metafield" is enabled, the seller's country is automatically added to the metafield wk\_origin\_country.seller\_country whenever they list a product for sale.
 
-[![sync seller country](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gftwo.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gftwo.webp)
+![sync seller country](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gftwo.webp)
 
 ### **Unlink the seller page from the global product**
 
@@ -501,7 +501,7 @@ To configure this Admin needs to navigate to:
 
 **Admin Dashboard>>Configuration>>Global Product Configuration>>Add Seller Profile link on Global Product widget**
 
-[![Unlink seller profile](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gfthree.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gfthree.webp)
+![Unlink seller profile](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/gfthree.webp)
 
 Once disabled, the seller profile will no longer be linked to the Global Product widget
 
@@ -509,9 +509,9 @@ Once disabled, the seller profile will no longer be linked to the Global Product
 --------------
 Wix connector sellers will import the products from their wix store. Products imported will only be approved once they are mapped with the Admin's global product.
 
-[![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc10.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc10.webp)
+![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc10.webp)
 
-[![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc11.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc11.webp)
+![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/gpc11.webp)
 
 **Note: Seller global product will only be mapped with admin product if SKU and option value are the same.**
 
@@ -600,7 +600,7 @@ Below is a sample of how you can utilize this API in your code to fetch this inf
 
 **Output:**
 
-[![output](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/03/output.jpeg)](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/03/output.jpeg)
+![output](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/03/output.jpeg)
 
 We have introduced a new configuration for Global Products called **“Show View in Store for Global Product.”** This configuration allows administrators to easily view global products directly at the store level.
 
@@ -611,11 +611,11 @@ To enable this feature, follow the steps below:
 - Open Global Product Configuration  
 - Enable “Show View in Store for Global Product”  
 
-[![Refer:](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/globalproductnewc.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/globalproductnewc.webp) 
+![Refer:](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/globalproductnewc.webp) 
 
 Once this configuration is enabled, a **“View in Store”** option will appear in the Global Product Listing. Using this option, you can directly access and verify global products in the store, making product validation faster and more convenient.
 
-[![Refer:](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/globalproductnewconfig.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/globalproductnewconfig.webp)  
+![Refer:](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/globalproductnewconfig.webp)  
 
 
 ## Search by SKU

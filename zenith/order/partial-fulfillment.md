@@ -18,25 +18,25 @@ Visit **Multivendor Admin Panel** > **Configuration** > **Order Configuration**
 
 **NOTE: Once you enable the partial fulfillment option, you can’t disable it further!**
 
-[![Enable Partial Fulfillment](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/02/download-1-1-1200x567.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/02/download-1-1-1200x567.png) -->
+![Enable Partial Fulfillment](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/02/download-1-1-1200x567.png) -->
 
  Steps to Partially Fulfill the Orders
 ---------------
 The seller needs to visit **MVM Seller Panel** > **Orders** > **Order Listing**\> **View** the order you want to fulfill > **Accept** the order and then proceed to fulfill:
 
-[![Proceed to partial fulfill order](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/partialproceedtofulfill.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/partialproceedtofulfill.webp)
+![Proceed to partial fulfill order](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/partialproceedtofulfill.webp)
 
 Next, enter the quantity of products you want to fulfill and proceed.
 
-[![image-3](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/fulfillnowpartial.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/fulfillnowpartial.webp)
+![image-3](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/fulfillnowpartial.webp)
 
 Further, enter the fulfillment method, enter the tracking details if needed and fulfill.
 
-[![image-4](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/fulfillpopuppartial.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/fulfillpopuppartial.webp)
+![image-4](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/fulfillpopuppartial.webp)
 
 On the order page, you will have the fulfilled & unfilled products listed:
 
-[![image-5](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/unfulfilledandfulfilledorderpartial.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/unfulfilledandfulfilledorderpartial.webp)
+![image-5](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/unfulfilledandfulfilledorderpartial.webp)
 
 Drop your query/suggestion at support@webkul.com or create your ticket at [Webkul UV Desk](https://webkul.uvdesk.com/en/customer/create-ticket/).
 

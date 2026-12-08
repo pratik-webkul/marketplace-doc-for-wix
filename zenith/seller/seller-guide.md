@@ -47,7 +47,7 @@ The seller will be provided a URL from the admin, which you can use to signup/lo
 
 This the signup/login page for the seller.
 
-[![Seller Guide](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/sellerlogsign.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/sellerlogsign.webp)
+![Seller Guide](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/sellerlogsign.webp)
 
 To start adding products to the store, the seller needs to register/log in.
 
@@ -59,7 +59,7 @@ If more than 20 requests are made from the same IP within the same time frame, *
 ----------------
 This is the view of the seller dashboard once the seller has successfully logged in.
 
-[![Seller Guide Dashboard](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellerdasboard.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellerdasboard.webp)
+![Seller Guide Dashboard](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellerdasboard.webp)
 
 The seller can have an idea of the products, orders, commission (admin share in the order), etc by just looking at the dashboard.
 
@@ -69,7 +69,7 @@ The Seller can manage the invoice and all the other configuration (if enabled fr
 
 Here is the screenshot of the invoice configuration that will be sent from the seller to the customer.
 
-[![Seller Guide Invoice](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellerconfiguration.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellerconfiguration.webp)
+![Seller Guide Invoice](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellerconfiguration.webp)
 
 This way seller can manage the invoice.
 
@@ -77,13 +77,13 @@ This way seller can manage the invoice.
 ----------------
 Under this menu- products >> product listing, all the product-related information will be there and the product can be edited, viewed and deleted from here :
 
-[![Seller Products](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellerproductlisting.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellerproductlisting.webp)
+![Seller Products](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellerproductlisting.webp)
 
 Further, from the "bulk edit" option in the above screenshot, the seller can bulk edit the products and can add the products via CSV file to the app
 
 This is the "add product" form :
 
-[![Add Products](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/selleraddproduct-scaled.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/selleraddproduct-scaled.webp)
+![Add Products](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/selleraddproduct-scaled.webp)
 
 This way you can add the product.
 
@@ -93,29 +93,29 @@ This is how you add a new product.
 
 We have another menu here: Products > Smart Collections: A list of all the automated/smart collections made at Wix end.
 
-[![Smart Collection • Multivendor MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellersmartcollection.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellersmartcollection.webp)
+![Smart Collection • Multivendor MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellersmartcollection.webp)
 
  orders
 -------------
 A seller can view and can manage all the order from the "orders" menu under order listing :
 
-[![track order](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellerorderlisting.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellerorderlisting.webp)
+![track order](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellerorderlisting.webp)
 
 The order listing page will list all the orders placed for the seller and the seller can fulfill the order by viewing the order from the order view page.
 
 Moreover, from the order view, the seller can enter the tracking number for the order and can also print the invoice for that particular order.
 
-[![edit tracking](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/sellerguidetracking.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/sellerguidetracking.webp)
+![edit tracking](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/sellerguidetracking.webp)
 
 Under the order menu, the submenu "payment received", this section shows the payment due and the total payment received by the seller.
 
 Orders > Payment Received: A list of all the payments received by the seller with payment status:
 
-[![Payment Receive Seller • Multivendor MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellerorderpayment.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellerorderpayment.webp)
+![Payment Receive Seller • Multivendor MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellerorderpayment.webp)
 
 Orders > Commission Listing: A list of all the admin commissions on his orders:
 
-[![Commissions Seller • Multivendor MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellercommission.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellercommission.webp)
+![Commissions Seller • Multivendor MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellercommission.webp)
 
  Profile
 ----------------
@@ -123,15 +123,15 @@ Sellers can manage their accounts from the "My Account" submenu under the Profi
 
 With the "My Account" page, sellers can manage their profile picture, banner image, and all personal information:
 
-[![seller my account](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellermyaccount-scaled.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellermyaccount-scaled.webp)
+![seller my account](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellermyaccount-scaled.webp)
 
 Under the "Payment Details" submenu, a seller can add the details of the payment mode by which he wishes to receive his earning from the store owner:
 
-[![payment detail](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellerpaymentdetails.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellerpaymentdetails.webp)
+![payment detail](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellerpaymentdetails.webp)
 
 The feedback submenu will show all the feedback received by the seller from the customer from the seller profile page.
 
-[![Feedback Seller • Multivendor MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellerfeedback.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellerfeedback.webp)
+![Feedback Seller • Multivendor MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellerfeedback.webp)
 
 ### Multivendor Marketplace: Seller Guide Demo
 

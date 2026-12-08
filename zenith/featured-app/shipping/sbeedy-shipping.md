@@ -23,11 +23,11 @@ Note: Sbeedy shipping is used for both fulfillment and checkout.
 ---------------------------
 To enable the featured app, all you need to do is to visit the “**Feature Apps**” section of the admin panel and enable it from there.
 
-[![feature-app](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/featuredapps.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/featuredapps.webp)
+![feature-app](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/featuredapps.webp)
 
 Once you click on “Feature Apps”, you will get the list of apps listed in this section. There, You will get the Sbeedy shipping feature. You just need to click the **enable** button.
 
-[![enable-sbeedy](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/sbeedy.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/sbeedy.webp)
+![enable-sbeedy](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/sbeedy.webp)
 
 After enabling this you have to accept the charges and click on agree to enable the shipping on your store .
 
@@ -41,11 +41,11 @@ Once you enable this feature app, a new sub-menu gets added in the Configuration
 
 Before this, You need to visit Configuration>>Shipping Methods and enable **Sbeedy Shipping** as shown in the below screenshot:
 
-[![enable-sbeedy ](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/speedyone.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/speedyone.webp)
+![enable-sbeedy ](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/speedyone.webp)
 
 Once enabled, navigate to the **Configuration** menu, scroll down, and go to **Admin Sbeedy Configuration**.
 
-[![admin-sbeedy](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/speedytwo.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/speedytwo.webp)
+![admin-sbeedy](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/speedytwo.webp)
 
 After this, you will be redirected to the **Sbeedy Shipping Configuration** page, where you need to enter the **Sbeedy API key**.
 
@@ -57,13 +57,13 @@ These charges are separate from what the customer has paid.
 
 **Set Shipping Rate**: The shipping rate entered will be displayed to the customer on the checkout page only if the rate is not available from the Sbeedy API.
 
-[![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/speedythree.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/speedythree.webp)
+![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/speedythree.webp)
 
 ### Seller Panel
 
 Once you configure these details, the sellers will also get the option to enable the Sbeedy shipping from the **Shipping** **method** menu of their seller panel.
 
-[![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/speedyfour.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/speedyfour.webp)
+![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/speedyfour.webp)
 
 Select Sbeedy shipping for the product.
 ---------------------------------------
@@ -72,11 +72,11 @@ To select Sbeedy shipping, both the admin and the seller can do so when adding o
 
 At the time of adding or editing the product, the admin or seller can select **Sbeedy** shipping from the **Shipping Details** section and choose **Sbeedy** as the shipping method.
 
-[![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/speedyfive.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/speedyfive.webp)
+![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/speedyfive.webp)
 
 If the customer selects Sbeedy shipping for the product, the checkout page will display the Sbeedy shipping cost.
 
-[![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/11/sbeedy4-1200x545.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/11/sbeedy4-1200x545.webp)
+![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/11/sbeedy4-1200x545.webp)
 
  How to fulfill orders using sbeedy shipping ?
 ------------------------
@@ -84,11 +84,11 @@ To fulfill orders using **Sbeedy Shipping** on the seller's end, select **Sbeedy
 
 Then, enter the **pickup and delivery date and time** as shown in the image below, and simply click **Agree and Fulfill**.
 
-[![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/11/sbeedy5-1200x433.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/11/sbeedy5-1200x433.webp)
+![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/11/sbeedy5-1200x433.webp)
 
 After this, you will receive the tracking number for the product, along with the delivery and pickup date and time that you had entered previously.
 
-[![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/11/sbeedy6-1200x518.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/11/sbeedy6-1200x518.webp)
+![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/11/sbeedy6-1200x518.webp)
 ### SCHEDULE DEMO
 
 [Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)

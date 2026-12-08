@@ -25,7 +25,7 @@ There is one more option to add custom fields to the orders. Go through the docu
 --------------------------
 These are the by-default Seller Signup page fields: Seller Name, Email, Password & Confirm Password.
 
-[![seller signup page](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/1signuppage.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/1signuppage.webp)
+![seller signup page](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/1signuppage.webp)
 
 Now, if the admin wants to add extra fields on this page, he can do so by creating custom fields from his MultiVendor Admin Panel.
 
@@ -33,11 +33,11 @@ Let's jump into the process of adding these fields.
 
 Go to **MultiVendor Marketplace Admin Panel** > **Configuration** > **Custom** **Fields** > **+Add Custom Fields**
 
-[![add custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/addcustomfield.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/addcustomfield.webp)
+![add custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/addcustomfield.webp)
 
 The system will redirect you to the following page:
 
-[![fill the custom field details](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/addcustomfieldform.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/addcustomfieldform.webp)
+![fill the custom field details](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/addcustomfieldform.webp)
 
 FIELD FOR: Select SELLER
 
@@ -61,7 +61,7 @@ The system displays the TEXT input type on the frontend like this:
 
 Because I have marked this field to be mandatory from the backend, there is an asterisk mark on this field. Making it mandatory for sellers to provide this information for creating the account.
 
-[![custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/2contactsignup.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/2contactsignup.webp)
+![custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/2contactsignup.webp)
 
 ### TEXT AREA
 
@@ -71,7 +71,7 @@ This input type provides a larger text column to fill up lengthy information.
 
 Frontend:
 
-[![custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/3addresssignup.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/3addresssignup.webp)
+![custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/3addresssignup.webp)
 
 ### FILE
 
@@ -81,7 +81,7 @@ This input type is used to fetch information like seller's GST documents, policy
 
 Frontend:
 
-[![custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/4filesignup.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/4filesignup.webp )
+![custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/4filesignup.webp)
 
 ### DROPDOWN
 
@@ -92,11 +92,11 @@ So, when the admin selects 'Dropdown' as the input field, he will get options to
 **  
 Refer:
 
-[![custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/editcustomfieldform.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/editcustomfieldform.webp)
+![custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/editcustomfieldform.webp)
 
 Frontend:
 
-[![custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/5dropdownsignup.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/5dropdownsignup.webp)
+![custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/5dropdownsignup.webp)
 
 **Note: On editing the Custom Field, the admin will not be able to change the type of Custom Field.**
 
@@ -128,7 +128,7 @@ For example, a seller can now enter their **expected delivery time in days** in 
 
 The number input field will appear with the ability to accept both whole numbers and decimal values.
 
-[![number type custom filed](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/6numbersignup.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/6numbersignup.webp)
+![number type custom filed](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/6numbersignup.webp)
 
 ### Help Text for Seller Custom fields
 
@@ -136,21 +136,21 @@ The number input field will appear with the ability to accept both whole numbers
 
 *   To add help text to the custom field for the sellers, navigate to the Multivendor Admin panel, then go to Configuration > Custom Field.
 
-[![help text](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/helptextcustomfield.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/helptextcustomfield.webp)
+![help text](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/helptextcustomfield.webp)
 
 If the **"Show Custom Field"** setting is enabled, the help text will appear directly beneath the custom field title. (making it always visible to users)
 
-[![Text](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/7helptextsignup.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/7helptextsignup.webp)
+![Text](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/7helptextsignup.webp)
 
 However, if this setting is disabled, the help text will only appear when users click the (?) question mark icon next to the field title.
 
-[![Question](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/8helptextsignup.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/8helptextsignup.webp)
+![Question](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/8helptextsignup.webp)
 
  Custom Fields on the Seller's Account Page:
 --------------------------
 After registration, the seller can view the custom fields details on the following page: **MultiVendor Marketplace Seller Panel** > **Profile** > **My Account**:
 
-[![seller custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/sellerextrainfo.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/sellerextrainfo.webp)
+![seller custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/sellerextrainfo.webp)
 
 The seller can update this information from this section.
 
@@ -158,13 +158,13 @@ The seller can update this information from this section.
 -----------------------------------------
 This is how the custom details will be present on the storefront for your customers.
 
-[![seller custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/24071303/AwesomeScreenshot-Seller-Profile-demo-store-2019-07-24-12-07-10.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/24071303/AwesomeScreenshot-Seller-Profile-demo-store-2019-07-24-12-07-10.png)
+![seller custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/24071303/AwesomeScreenshot-Seller-Profile-demo-store-2019-07-24-12-07-10.png)
 
 ### How can the admin download the files uploaded by the seller via custom field?
 
 The admin can easily download the files by visiting Multivendor Marketplace Admin Panel > Sellers > Seller Listing > Edit:
 
-[![custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/downloadimgcustomfield.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/downloadimgcustomfield.webp)
+![custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/downloadimgcustomfield.webp)
 
 The admin can view all the custom fields detail on the following page. Moreover, he can also upload or download the files if any.
 
@@ -182,11 +182,11 @@ So, when the admin chooses "Multiselect" as the input type, he/she will get the 
 
 The added options will be available for multiple selections while adding/editing product.
 
-[![screenshot-sp-seller.webkul.com-2022.02.01-10_15_43](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/addcustomfieldproductform.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/addcustomfieldproductform.webp)
+![screenshot-sp-seller.webkul.com-2022.02.01-10_15_43](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/addcustomfieldproductform.webp)
 
 On product form:
 
-[![screenshot-sp-seller.webkul.com-2022.02.01-10_20_46](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/customfieldmultiselect.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/customfieldmultiselect.webp)
+![screenshot-sp-seller.webkul.com-2022.02.01-10_20_46](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/customfieldmultiselect.webp)
 
 **NOTE**: Admin or seller can select multiple options by holding the **CTRL** key and then clicking on the desired options.
 
@@ -214,14 +214,14 @@ it will also be automatically added as a tag for that particular product.
 
 IMPORTANT NOTE:- Textarea is not supported in the case of Custom Field for products.
 
-[![image-4](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/dropdownaddtagtoproduct.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/dropdownaddtagtoproduct.webp)
+![image-4](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/dropdownaddtagtoproduct.webp)
 
 ```liquid
     <div class="wk_product_custom_file_type clearfix" data-productid ="{{product.id}}" style="display:none; border-bottom:1px solid #ddd; border-top:1px solid #ddd; padding:5px;"></div>
 ```
 Find the code on multivendor **admin** panel > **Configuration** > **Instruction** **for** **Marketplace**.
 
-[![seller custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/extrainfofiletype.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/extrainfofiletype.webp)
+![seller custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/extrainfofiletype.webp)
 
 **Adding Field:**
 
@@ -231,11 +231,11 @@ Once the admin creates the custom product fields from his end, the seller will h
 
 **MultiVendor Marketplace Seller Panel** > **Products** > **Products Listing** > + **Add Product**:
 
-[![custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/customfieldsseller.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/customfieldsseller.webp)
+![custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/customfieldsseller.webp)
 
 Furthermore, once the seller will add a new product with the following details, here is how it will be visible on the storefront:
 
-[![custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/Custom-Field-Test-Product-%E2%80%93-JohnDoe2-1.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/Custom-Field-Test-Product-%E2%80%93-JohnDoe2-1.png)
+![custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/Custom-Field-Test-Product-%E2%80%93-JohnDoe2-1.png)
 
 If the admin has added a file type custom field then he can download the file from the edit product page > multivendor admin panel.
 
@@ -245,23 +245,23 @@ If the admin has added a file type custom field then he can download the file fr
 
 *   To add help text to the custom field for the product, navigate to the Multivendor Admin panel, then go to Configuration > Custom Field.
 
-[![help test](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/helptextcustomfield.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/helptextcustomfield.webp)
+![help test](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/helptextcustomfield.webp)
 
 If the **"Show Custom Field"** setting is enabled, the help text will appear directly beneath the custom field title.  
 (making it always visible to users)
 
-[![plz enter](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/customfieldhelptext.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/customfieldhelptext.webp)
+![plz enter](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/customfieldhelptext.webp)
 
 However, if this setting is disabled, the help text will only appear when users click the (?) question mark icon next to the field title.
 
-[![No help text](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/helptextsymbol.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/helptextsymbol.webp)
+![No help text](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/helptextsymbol.webp)
 
 ### Default Value for Product Custom fields
 
 *   You can set a Default Value for a custom field for Products. This allows you to pre-fill the field with a specific value, making it easier for sellers to provide consistent information and ensuring a smoother data entry process.
 *   To enable the default value on the custom field option, you can navigate to the Multivendor Admin panel, and then go to Configuration > Custom Field. When you add a custom field and select "Product" for the field type, then the “Enable default value on Custom field” option will become available.
 
-[![Default](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/customfielddefaultvalue.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/customfielddefaultvalue.webp)
+![Default](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/customfielddefaultvalue.webp)
 
 _**Note:** For the input type "File," a default value can not be set. However, for the other input type, a default value can be established._
 
@@ -273,7 +273,7 @@ After this, the admin will get the option to add custom fields on orders.
 
 Go to **MultiVendor Marketplace Admin Panel** > **Customization** > **Order Configuration**.
 
-[![order-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/allowsellertoaddextrainfo.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/allowsellertoaddextrainfo.webp)
+![order-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/allowsellertoaddextrainfo.webp)
 
 ALLOW SELLER TO ADD EXTRA INFORMATION FOR ORDER: Enable this option to let your sellers add extra information regarding the order.
 
@@ -283,7 +283,7 @@ Now, the admin can add these fields to the order by going to **MultiVendor Mark
 
 > INPUT TYPE can be Text & File. You can SHOW FIELD either on note attribute or order note.
 
-[![Add custom field ](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/ordercustomfield.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/ordercustomfield.webp)
+![Add custom field ](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/ordercustomfield.webp)
 
 ### Code Pasting
 
@@ -291,7 +291,7 @@ To reflect the product custom fields on the product description page, the admin 
 
 Admin will have the code on the following page: **MultiVendor Marketplace Admin Panel** > **Configuration** > **Instruction for Marketplace**:
 
-[![custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/extrainfoproductcode.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/extrainfoproductcode.webp)
+![custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/extrainfoproductcode.webp)
 
 Display extra information about the product on your store's product description page by pasting the following code in the **product-template.liquid** file:
 ```liquid
@@ -345,11 +345,11 @@ Respectively, to show the product custom detail on the desired page, you need to
 
 Simply, go to **Wix backend** \> **Online Store** > **Themes** > **Actions** > **Edit Code**
 
-[![edit theme](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/24085248/AwesomeScreenshot-demo-store-Themes-Wix-2019-07-24-14-07-54.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/24085248/AwesomeScreenshot-demo-store-Themes-Wix-2019-07-24-14-07-54.png)
+![edit theme](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/24085248/AwesomeScreenshot-demo-store-Themes-Wix-2019-07-24-14-07-54.png)
 
 Search for the file name, paste the codes and save.
 
-[![liquid files](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/24085524/AwesomeScreenshot-demo-store-Edit-Debut-Wix-2019-07-24-14-07-73.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/24085524/AwesomeScreenshot-demo-store-Edit-Debut-Wix-2019-07-24-14-07-73.png)
+![liquid files](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/24085524/AwesomeScreenshot-demo-store-Edit-Debut-Wix-2019-07-24-14-07-73.png)
 
 If you are having any trouble regarding the code-pasting or any other configuration, please don’t hesitate to contact us at support@webkul.com.
 
@@ -359,7 +359,7 @@ You can now restrict custom fields for your marketplace products based on produc
 
 So, to enable this feature, visit **Marketplace Admin Panel** > **Configuration** > **Restriction Configuration** \> **Enable** the option shown in the image below:
 
-[![Restrict ](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/restrictcustomfieldproduct.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/restrictcustomfieldproduct.webp)
+![Restrict ](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/restrictcustomfieldproduct.webp)
 
 Once the admin enable this configuration, a new option will be added on the **Add Product** page.
 
@@ -369,7 +369,7 @@ After enabling this option, you can further select which fields you want to disp
 
 If you don't restrict custom fields, all the fields will be displayed by default.
 
-[![Product Type](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/restrictcustomfieldaddproduct.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/restrictcustomfieldaddproduct.webp)
+![Product Type](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/restrictcustomfieldaddproduct.webp)
 
 Grouping of Custom Fields
 -----------------------------
@@ -377,27 +377,27 @@ The admin can group multiple custom fields into different groups for improved di
 
 To do that, first, enable this configuration from the Admin Panel>>Configuration>>General configuration  
 
-[![general config](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/groupingcustomfield.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/groupingcustomfield.webp)
+![general config](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/groupingcustomfield.webp)
 
 Once this configuration is enabled, an option called "Manage Groups" will start to appear under Configuration>>Custom fields
 
-[![manage groups](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/managegroup.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/managegroup.webp)
+![manage groups](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/managegroup.webp)
 
 Clicking on manage groups will redirect you to this page, where you can add a group.
 
-[![Add Group](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/addgroup.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/addgroup.webp)
+![Add Group](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/addgroup.webp)
 
 Add the Group Name, select whether it is for Seller or Products, and enter the sequence.
 
-[![Add groups](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/addcustomfieldgroup.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/addcustomfieldgroup.webp)
+![Add groups](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/addcustomfieldgroup.webp)
 
 Next, select which custom fields you want to be included in this group.
 
-[![select custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/secectcustomfield.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/secectcustomfield.webp)
+![select custom fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/secectcustomfield.webp)
 
 On the Add product page, the custom fields will be displayed in their respective groups.
 
-[![Add product page](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/editproduct.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/editproduct.webp)
+![Add product page](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/editproduct.webp)
 
 How to edit Custom Field default value on seller side ?
 ----------------------------------
@@ -409,7 +409,7 @@ How to Enable This Feature:
 *   Go to the **Admin Panel**.
 *   Navigate to **Seller Configuration**.
 
-[![customfield edit default value ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/defaultvalue.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/defaultvalue.webp)
+![customfield edit default value ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/defaultvalue.webp)
 
 Once enabled, sellers will be able to update the default values of their custom fields by following these steps:
 
@@ -417,9 +417,9 @@ Once enabled, sellers will be able to update the default values of their custom 
 *   Go to **Configuration >>** **Custom Fields**.
 *   Select **"Edit Default Value"** to update the value.
 
-[![edit custom field default value ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/1customfield.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/1customfield.webp)
+![edit custom field default value ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/1customfield.webp)
 
-[![edit custom field ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/2editvalue.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/2editvalue.webp)
+![edit custom field ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/2editvalue.webp)
 
 Now if you want to update multiple custom fields at once?
 
@@ -427,9 +427,9 @@ Now if you want to update multiple custom fields at once?
 *   Click on **Bulk Action > Edit Default Value**.
 *   Enter the updated values and save
 
-[![edit default value in bulk ](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/07/editinbulk-edited.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/07/editinbulk-edited.webp)
+![edit default value in bulk ](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/07/editinbulk-edited.webp)
 
-[![edit in bulk ](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/07/save-edited.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/07/save-edited.webp)
+![edit in bulk ](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/07/save-edited.webp)
 
 Don't have a marketplace but want to build one?  
 Get the app: [Multi-Vendor Marketplace for Wix](https://www.wix.com/app-market/multi-vendor-marketplace).
