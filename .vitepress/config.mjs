@@ -307,11 +307,11 @@ markdown: {
           collapsible: true,
           collapsed: true,
           items: [
-            { text: '2-Step Auth configuration', link: '/zenith/configuration/2-step-auth-configuration' },
-            { text: 'Analytics', link: '/zenith/configuration/analytics' },
+            // { text: '2-Step Auth configuration', link: '/zenith/configuration/2-step-auth-configuration' },
+            // { text: 'Analytics', link: '/zenith/configuration/analytics' },
             { text: 'Configuration updates', link: '/zenith/configuration/configuration-updates' },
-            { text: 'Custom fields', link: '/zenith/configuration/custom-fields' },
-            { text: 'Discount configuration', link: '/zenith/configuration/discount-configuration' },
+            // { text: 'Custom fields', link: '/zenith/configuration/custom-fields' },
+            // { text: 'Discount configuration', link: '/zenith/configuration/discount-configuration' },
             { text: 'General configuration', link: '/zenith/configuration/general-configration' },
             { text: 'Invoice configuration', link: '/zenith/configuration/invoice-configuration' },
             { text: 'Label translations', link: '/zenith/configuration/label-translations' },
@@ -319,8 +319,8 @@ markdown: {
             { text: 'Minimum purchase quantity', link: '/zenith/configuration/minimum-purchase-quantity' },
             { text: 'Product configuration', link: '/zenith/configuration/product-configration' },
             { text: 'Seller configuration', link: '/zenith/configuration/seller-configuration' },
-            { text: 'Shipping Calculator', link: '/zenith/configuration/shipping-calculator' },
-            { text: 'Wix custom apps', link: '/zenith/configuration/wix-custom-apps' },
+            // { text: 'Shipping Calculator', link: '/zenith/configuration/shipping-calculator' },
+            // { text: 'Shopify custom apps', link: '/zenith/configuration/shopify-custom-apps' },
             // Add more configuration if needed 
           ]
         },
@@ -330,11 +330,11 @@ markdown: {
           collapsed: true,
           items: [
             { text: 'Seller guide', link: '/zenith/seller/seller-guide' },
-            { text: 'Seller profile page settings', link: '/zenith/seller/seller-profile-page-settings' },
-            { text: 'Seller notification', link: '/zenith/seller/seller-notification' },
-            { text: 'Seller currencies', link: '/zenith/seller/seller-currencies' },
-            { text: 'Seller policy', link: '/zenith/seller/advanced-seller-policy' },
-            { text: 'Seller navigation', link: '/zenith/seller/seller-navigation' },
+            // { text: 'Seller profile page settings', link: '/zenith/seller/seller-profile-page-settings' },
+            // { text: 'Seller notification', link: '/zenith/seller/seller-notification' },
+            // { text: 'Seller currencies', link: '/zenith/seller/seller-currencies' },
+            // { text: 'Seller policy', link: '/zenith/seller/advanced-seller-policy' },
+            // { text: 'Seller navigation', link: '/zenith/seller/seller-navigation' },
             { text: 'Seller terms and conditions', link: '/zenith/seller/seller-terms-and-conditions' },
             { text: 'Seller URL customisation', link: '/zenith/seller/seller-URL-customisation' }
             // { text: 'Seller Updates', link: '/zenith/seller/seller-updates' } 
@@ -348,16 +348,16 @@ markdown: {
           items: [
             { text: 'Add products', link: '/zenith/products/add-products' },
             { text: 'Add products via CSV', link: '/zenith/products/add-products-via-CSV' },
-            { text: 'Amazon S3 Setup', link: '/zenith/products/amazon-s3-setup' },
+            // { text: 'Amazon S3 Setup', link: '/zenith/products/amazon-s3-setup' },
             { text: 'Import products', link: '/zenith/products/import-products' },
-            { text: 'Digital products', link: '/zenith/products/digital-products' },
-            { text: 'Directory listing', link: '/zenith/products/directory-listing' },
+            // { text: 'Digital products', link: '/zenith/products/digital-products' },
+            // { text: 'Directory listing', link: '/zenith/products/directory-listing' },
             { text: 'Collection sync', link: '/zenith/products/collection-sync' },
             { text: 'Multilevel collection', link: '/zenith/products/multilevel-collection' },
-            { text: 'Product policy', link: '/zenith/products/product-policy' },  
+            // { text: 'Product policy', link: '/zenith/products/product-policy' },  
             // { text: 'Dual sync', link: '/zenith/products/dual-sync' },
-            { text: 'Transaction Charges', link: '/zenith/products/transaction-charges' },
-            { text: 'Handling & Transaction Charges', link: '/zenith/products/handling-and-transaction-charges' },                                             
+            // { text: 'Transaction Charges', link: '/zenith/products/transaction-charges' },
+            // { text: 'Handling & Transaction Charges', link: '/zenith/products/handling-and-transaction-charges' },                                             
             // { text: 'Products updates', link: '/zenith/products/products-updates' },
           ]
         },
@@ -369,7 +369,7 @@ markdown: {
             { text: 'Order fulfillment', link: '/zenith/order/order-fulfillment' },
             { text: 'Partial fulfillment', link: '/zenith/order/partial-fulfillment' },
             { text: 'Order prepare status', link: '/zenith/order/order-prepare-status' },
-            { text: 'Fraud analysis', link: '/zenith/order/fraud-analysis' },            
+            // { text: 'Fraud analysis', link: '/zenith/order/fraud-analysis' },            
 
           ]
         },

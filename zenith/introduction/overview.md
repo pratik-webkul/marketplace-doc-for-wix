@@ -297,7 +297,7 @@ Admin can view the list of all the Products added by the Sellers and can manage 
 
 ![Add Product Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/08/productlisting.webp)
 
-**Product Tags**
+<!-- **Product Tags**
 -----------------
 
 Admin can add the product tags from here and for this admin firstly needs to enable "restrict the product tags" button from the app under the "restriction configuration" menu.
@@ -318,9 +318,9 @@ A new tag added to the app :
 
 Please note:- The tags which are created by admin from the Wix Store cannot be synced in the multivendor marketplace app.
 
-Admin needs to create new product tags from this section as shown in the above screenshots.
+Admin needs to create new product tags from this section as shown in the above screenshots. -->
 
-**Product Types**
+<!-- **Product Types**
 -------------------
 
 Admin can add product types from here and for this admin needs to enable "restrict the product type" section from the app under the "restriction configuration" menu.
@@ -333,15 +333,15 @@ By this seller cannot be able to add any new Product types while creating the pr
 
 ![Add product Type Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/08/addtype.webp)
 
-![Edit Product Type Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/08/edittype.webp)
+![Edit Product Type Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/08/edittype.webp) -->
 
-## Product Type-Based Access Restriction
+<!-- ## Product Type-Based Access Restriction
 
 The **Product Type-Based Access Restriction** feature allows the admin to restrict which product types sellers can use while creating or managing products. Sellers can also apply similar restrictions to their staff members.
 
-Once the restriction is enabled and specific product types are assigned to a seller or staff member, they will only be able to use the assigned product types for their products. They will not be able to perform actions on products that use a product type outside their assigned access.
+Once the restriction is enabled and specific product types are assigned to a seller or staff member, they will only be able to use the assigned product types for their products. They will not be able to perform actions on products that use a product type outside their assigned access. -->
 
-## Configure Product Type Restriction for Sellers
+<!-- ## Configure Product Type Restriction for Sellers
 
 ### Step 1: Enable Product Type Restriction
 
@@ -412,7 +412,7 @@ This ensures that staff members can only manage products belonging to the produc
 - Staff members can only use product types assigned to them.
 - A staff member can only be assigned product types that are already available to their seller.
 - Users cannot manage products whose product type falls outside their assigned access.
-- The restriction applies both when **creating new products** and when **managing existing products**.
+- The restriction applies both when **creating new products** and when **managing existing products**. -->
 
 **Collections** 
 ------------------
@@ -427,13 +427,13 @@ You can also disable the collections and those will not be visible to the seller
 
 ![Add Collection Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/08/addcoll.webp)
 
-Smart collections are synced this way: 
+<!-- Smart collections are synced this way: 
 
 ![Add Product Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/smartcollection.webp)
 
 To know more about **Collection Sync**, [Please refer to the user guide for collection sync:](/zenith/products/collection-sync)
 
-If you want the seller to view the smart collections then you can disable the "restrict smart collection" from the "Restrict Configuration"
+If you want the seller to view the smart collections then you can disable the "restrict smart collection" from the "Restrict Configuration" -->
 
 **Import  Products** 
 ----------------------
@@ -453,13 +453,19 @@ This way you can successfully import the products from your Wix Store into a mul
 
 **Import Products from Wix Store to the App** [know more about import products:](/zenith/products/import-products)
 
+**Product Form Customization** 
+----------------------
+
 **Product Form Customization** With this Admin can manage the "Add Product Form" for normal as well as digital products in the app.
 
 ![Product Form Customization Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/productform.webp)
 
+<!-- **Batch CSVs** 
+----------------------
+
 **Batch CSVs** This section will have the list of all the CSVs you have upload on your store till now. They can be the product, seller or any other CSV file.*   It can be approved/disapproved & deleted by the Admin.
 
-![Batch CSVs Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/batchcsv.webp)
+![Batch CSVs Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/batchcsv.webp) -->
 
 This way you can manage the "Product" menu in the App.
 
@@ -475,7 +481,7 @@ Admin can see the orders from here, manage the invoice and can send the Reminder
 All the orders are listed and admin can send fulfill reminders to the sellers.
 
 Admin can export order details in the CSV file from the Multi-vendor app.  
-**NOTE**:- From now onward, both **product properties**, as well as **shipping label**, is also supported in the order export CSV.
+<!-- **NOTE**:- From now onward, both **product properties**, as well as **shipping label**, is also supported in the order export CSV. -->
 
 ### Video Guide: Order Process
 
@@ -493,7 +499,7 @@ You can go through the **Video Guide** to know the complete order process on the
   </iframe>
 </div>
 
-**RMA Configuration**
+<!-- **RMA Configuration**
 -----------------------
 
 Admin can manage the status used in Return request initiation for the seller products.
@@ -508,14 +514,14 @@ and by this seller will get the information about the order in case of cancellat
 
 Once you click on the Raise RMA Request button, a new window will open, where you can initiate the RMA request, you can also mark the comment/ reasons for the RMA.
 
-![unnamed-file](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/raiserequest.webp)
+![unnamed-file](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/raiserequest.webp) -->
 
-**Invoice Configuration**
+<!-- **Invoice Configuration**
 ---------------------------
 
 Admin can configure the details of the invoice sent to the sellers from here. Also, allow the sellers to generate & print invoice once generated by the admin.
 
-![Invoice Configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/invoice-scaled.webp)
+![Invoice Configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/invoice-scaled.webp) -->
 
 **Invoice template** 
 -----------------------
@@ -573,7 +579,7 @@ Admin can also have a commission based on the Collections. See how :
 
 After setting this admin can have the commission based on specific collection/category.
 
-Please note that it's applicable only to manual collections not on automated or smart collection.
+<!-- Please note that it's applicable only to manual collections not on automated or smart collection. -->
 
 You can also refer to the user manual of the commission to know about commissions in detail. [**Click here**](/zenith/commission/commission-type)
 
@@ -616,13 +622,13 @@ You will now have the option to pay the sellers **the whole amount of all the o
 
 Go to the **Multivendor Marketplace app** >>**Payment** >> **Seller Payment Configuration** >> Payment Setting >> Seller Payment Type >> Select the option and save
 
-![payment](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/pay5.webp)
+<!-- ![payment](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/pay5.webp)  -->
 
 ![payment](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/1paymetsetting.webp)
 
-### Pay the total Amount
-
 ![payment](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/2paymetsetting.webp)
+
+### Pay the total Amount
 
 Now, to pay to sellers, the admin needs to visit the “Seller Payments” section under the “payment” menu in the admin panel of the multivendor marketplace app
 
@@ -683,9 +689,12 @@ Seller end of Multivendor Marketplace app->> Profile->> Payment details->> Here 
 
 The admin can edit or change the payment methods that the sellers add from their respective panels.
 
-### Mail Settings
+**Mail Settings**
+-----------------
 
 Admin can configure all the emails sent to the Sellers/Customers from the App.
+
+### Mail Templates
 
 Moreover, the admin can set the header and footer background color of the mail templates from here.
 
@@ -697,8 +706,7 @@ Now, You can also edit the table content of the Order Placed Mail templates as s
 
 ![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/editordermail-scaled.webp)
 
-**Mail** Settings
------------------
+### Mail Settings
 
 Admin can now have your own email in the “from” and “reply-to” section of the email sent to the sellers/vendors for the order notification, product approval, etc.
 
@@ -706,14 +714,14 @@ Refer to the user guide given below for the same.
 
 ![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/mailsmtp-scaled.webp)
 
-[To know More, Please refer:](/zenith/mail-configuration/mail-smtp)
+To know More, Please refer: [Here](/zenith/mail-configuration/mail-smtp)
 
-**Mail Counter** 
+<!-- **Mail Counter** 
 ------------------
 
 This section will display you the mail details as shown in the image below:
 
-![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/mailcounter.webp)
+![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/mailcounter.webp) -->
 
 ### Translation
 
