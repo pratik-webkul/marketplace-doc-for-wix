@@ -8,9 +8,9 @@ author: Chirag Tyagi
 # User Guide for Multivendor Marketplace configuration Updates
 
 
-We keep on updating the [Multivendor Marketplace app for Wix](https://store.webkul.com/Wix-Multi-Vendor-Marketplace.html) to make it even more desirable. Bookmark this blog to check the configuration updates for the app!
+We keep on updating the [Multivendor Marketplace app for Wix](https://store.webkul.com/multi-vendor-marketplace-for-wix.html) to make it even more desirable. Bookmark this blog to check the configuration updates for the app!
 
-Product Status Management from Edit Product Page
+<!-- Product Status Management from Edit Product Page
 -----------------
 We’re pleased to introduce a new enhancement that allows sellers to manage the product status directly from the **Edit Product Page**.
 
@@ -20,7 +20,7 @@ We’re pleased to introduce a new enhancement that allows sellers to manage the
 
 With this update, users can now conveniently update the product status directly from the **Edit Product Page**, improving usability and saving time.
 
-![Product Status Option on Edit Product Page](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/disable.webp)
+![Product Status Option on Edit Product Page](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/disable.webp) -->
 
 Enable Manual Searching of Collections on Add/Edit Product Page (Vendor Panel)
 -------------------------
@@ -43,7 +43,7 @@ To improve usability while assigning collections to a product, a manual search o
 - Search results are dynamically filtered based on the entered keyword
 - Reduces manual scrolling and improves overall efficiency
 
-## New Product Notification Control for Sellers
+<!-- ## New Product Notification Control for Sellers
 
 We have introduced a new configuration for notifications sent to customers who follow a seller. This enhancement provides administrators and sellers with greater control over when and how new product notification emails are sent.
 
@@ -94,9 +94,9 @@ The popup will allow the seller to:
 
 ![Notify Customer Popup](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/08/newconfignotify1.webp)
 
-Once the seller clicks **Send Notification**, the notification email will be sent to the customers who follow the seller.
+Once the seller clicks **Send Notification**, the notification email will be sent to the customers who follow the seller. -->
 
-Auto Fulfillment Reminder For Seller
+<!-- Auto Fulfillment Reminder For Seller
 --------------------------
 You can now enable the tab to send fulfillment reminders to sellers automatically via the app. For this, visit the admin panel of the app>>Configuration>>**Order Configuration** and enable the tab.
 
@@ -104,9 +104,9 @@ You can now enable the tab to send fulfillment reminders to sellers automaticall
 
 Once you enable it, you can enter the number of days after which the system will send the fulfillment email to sellers.
 
-Moreover, get the option to enter the no of days up to which you want to send the fulfillment email.
+Moreover, get the option to enter the no of days up to which you want to send the fulfillment email. -->
 
-DISPLAY VENDOR LOCATION ON COLLECTION PAGE
+<!-- DISPLAY VENDOR LOCATION ON COLLECTION PAGE
 -------------------------
 Visit **Multivendor Admin Panel** > **Configuration** > **Instructions for Marketplace**, add the following code to the **collection-template.liquid** file:
 
@@ -114,7 +114,7 @@ Visit **Multivendor Admin Panel** > **Configuration** > **Instructions for Marke
 
 This is how it will look on the storefront:
 
-![collage-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/10/collage-1.png)
+![collage-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/10/collage-1.png) -->
 
 SELLER DELETE
 -------------------
@@ -130,7 +130,7 @@ Clicking on **Delete Seller** will give you a pop-up like so. You can check-mark
 
 ![image-26](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/deletesellerpop-up.webp)
 
-Seller Notification
+<!-- Seller Notification
 ------------------------
 Now, store admins can easily send notifications to sellers directly from the MVM admin panel. Follow these steps to add a new seller notification:
 
@@ -159,7 +159,7 @@ Additionally, you can now **disable a notification** when needed:
 
 ![update](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/sellernotifstatus.webp)
 
-This feature ensures better communication between store admins and sellers, improving overall store management.
+This feature ensures better communication between store admins and sellers, improving overall store management. -->
 
 ADD SELLER TOTAL DUE EARNING
 ------------------------
@@ -179,7 +179,7 @@ You can update the total due for seller payment after the following events:
 
 ![image-97](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/4sellertotaldueearning.webp)
 
-Display Total Due Amount on Seller Dashboard
+<!-- Display Total Due Amount on Seller Dashboard
 ---------------------------------
 Enabling the "ALLOW SELLER TO VIEW TOTAL DUE" configuration allows sellers to view the total due amount directly on their dashboard.
 
@@ -194,9 +194,9 @@ Here's how you can enable this setting:
 3.  Enable this setting.
 4.  Save the changes.
 
-![seller dashboard](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/totaldueearning.webp)
+![seller dashboard](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/totaldueearning.webp) -->
 
-ACCEPT AND FULFILL ORDER
+<!-- ACCEPT AND FULFILL ORDER
 ------------------------
 You can now choose whether you want your seller to accept and fulfill the order at the same time.
 
@@ -220,9 +220,9 @@ As soon as the seller will accept the order, he will automatically get a fulfill
 
 ![Order-Details-Seller-•-Multivendor-MarketPlace-2-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/fulfillorderproduct.webp)
 
-The seller needs to enter the required fields & complete the fulfillment step. This way the steps to order fulfillment reduces & you can save the time.
+The seller needs to enter the required fields & complete the fulfillment step. This way the steps to order fulfillment reduces & you can save the time. -->
 
-DISPLAY SELLER'S STORE LOGO CAROUSEL ON HOMEPAGE
+<!-- DISPLAY SELLER'S STORE LOGO CAROUSEL ON HOMEPAGE
 ---------------------------------------
 You will now get an option to add a logo carousel to the home page of your store. For this, you need to follow the below-given steps:-
 
@@ -263,9 +263,9 @@ Furthermore, on this page, the admin will have all the featured apps he has enab
 
 ![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/regenerateseller.webp)
 
-The Admin just needs to click on the **Regenerate** button to automatically recreate the files for the desired feature.
+The Admin just needs to click on the **Regenerate** button to automatically recreate the files for the desired feature. -->
 
-SELLER FEEDBACK CONFIGURATION
+<!-- SELLER FEEDBACK CONFIGURATION
 ----------------------------
 Now, the admin can configure the following options regarding the Seller Feedbacks:
 
@@ -290,20 +290,23 @@ Moreover, the customers can edit the feedback given by them by visiting the 'All
 
 ![download-1-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/04/download-1-1-1200x554.png)
 
-Note that the customer needs to log in to the store to edit the review.
+Note that the customer needs to log in to the store to edit the review. -->
 
 MAKE COLLECTION MANDATORY
 ----------------------------------
-With this setting in the product section of the configuration, you can enable/disable the make collection mandatory button,
+With this setting in the product configuration section of the configuration, you can enable/disable the make collection mandatory button,
 
 In case enabled it will make sellers mandatorily choose the collection at the time of adding product.
 
-Go to Configuration >>> Select Product Setting >>> Enable option of Make collection mandatory >>> Click on save.
+Go to Configuration >>> Product Configuration >>> Enable option of Make collection mandatory >>> Click on save.
 
 ![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/makecollectionmandatory.webp)
 
 ALLOW SELLERS TO VIEW CUSTOMER DETAILS
 -------------------------------
+
+Find the below configuration in the Multivendor Admin Panel > Configuration > Seller Configuration:
+
 **Allow Seller To View Customer Details**  
 With this setting, admin can allow/disallow the seller to view customer details.
 
@@ -315,7 +318,7 @@ With this setting, admin can also allow/disallow the seller to view the customer
 
 ![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/viewcustomerdetails.webp)
 
-SSO (SINGLE SIGN-ON) FOR SELLER
+<!-- SSO (SINGLE SIGN-ON) FOR SELLER
 ------------------------
 If an admin has multiple Wix stores and is using our MVM app on these different stores, they often have to go to each store individually to add sellers in MVM.
 
@@ -343,15 +346,15 @@ The seller can also log in from one account to another account with just a simpl
 
 The option to select the Admin's store to sellers will display on the seller signup page as shown below:
 
-![screenshot_2023_09_05_183840](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/09/screenshot_2023_09_05_183840-1200x696.png)
+![screenshot_2023_09_05_183840](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/09/screenshot_2023_09_05_183840-1200x696.png) -->
 
-DISPLAY TOTAL ORDER AMOUNT & TOTAL ORDER COMMISSION
+<!-- DISPLAY TOTAL ORDER AMOUNT & TOTAL ORDER COMMISSION
 ---------------------------------
 Visiting the restriction setting of the configuration, the admin can now also enable/disable the display Total order amount & Total order commission on the dashboard.
 
-![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/totalorderamount.webp)
+![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/totalorderamount.webp) -->
 
-PAYFAST PAYMENT GATEWAY INTRODUCED
+<!-- PAYFAST PAYMENT GATEWAY INTRODUCED
 -----------------------------
 The PayFast payment gateway is newly introduced as a payment mode between admin and seller.
 
@@ -409,7 +412,7 @@ After clicking on the seller portal button it will redirect you to the terms and
 
 If the customer tick and click on submit tab it will redirect you to the seller portal but customer click on the cancel tab it will redirect to the previous page.
 
-![s12](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellerdashboard.webp)
+![s12](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellerdashboard.webp) -->
 
 **PAYPAL MASSPAY**
 ------------------------------
@@ -421,7 +424,7 @@ Go to configuration >>> payment setting >>> Enable paypal masspay >>> SAVE.
 
 ![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/paypalautopay.webp)
 
-HANDLING & TRANSACTION CHARGES
+<!-- HANDLING & TRANSACTION CHARGES
 -------------------------------
 We have introduced [Handling charges and Transaction charges](https://webkul.com/blog/wix-multivendor-marketplace-handling-transaction-charges/) on the Sales Price
 
@@ -475,9 +478,9 @@ Clicking on Add zone, you will be redirected to the page where you will name the
 On the seller end:  
 Go to shipping Configuration and add ranges. Then click on the eye button to view the range and set the prices range-wise.
 
-![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/selectcountries.webp)
+![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/selectcountries.webp) -->
 
-AUTO DISABLE PRODUCTS
+<!-- AUTO DISABLE PRODUCTS
 --------------------------------
 Admin can now auto-disable the product after a certain duration. Yes, you read it right. With the feature of Auto disable Admin can set to disable a product after X days.
 
@@ -491,9 +494,9 @@ OR
 
 To enable this feature visit configuration >>> Product >>> enable “auto-disable product” >>> Enter value and save.
 
-![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/autodisableproduct.webp)
+![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/autodisableproduct.webp) -->
 
-DIRECTORY LISTING
+<!-- DIRECTORY LISTING
 ---------------------------
 Multivendor App Directory Listing Feature for Wix enables you as admin to convert the marketplace into a directory listing marketplace.
 
@@ -501,9 +504,9 @@ You just have to enable this directory listing feature, and then sellers can red
 
 Configuration >> product tab >> enable directory listing >> enter the button label as per your wish and click on save. To know the full details [**click here**](/zenith/products/directory-listing.html).
 
-![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/directorylisting.webp)
+![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/directorylisting.webp) -->
 
-ORDER PREPARE & FULFILLMENT STATUS
+<!-- ORDER PREPARE & FULFILLMENT STATUS
 ------------------------
 **Step 1:  
 **To enable the functionality, refer to the below screen-shot
@@ -538,9 +541,9 @@ Now at the admin side, the shipping status of that order is in the “Collect”
 **Step 5:  
 **Now the admin collects the product, to notify the seller he clicks the collecting button. Here the status changes to “collected” at both sides.
 
-![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/admincollected.webp)
+![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/admincollected.webp) -->
 
-ADD PRODUCT TAG BY CSV
+<!-- ADD PRODUCT TAG BY CSV
 -----------------------
 In the Multivendor Marketplace app, Admin can now add the product tags in bulk by uploading the CSV file.
 
@@ -568,9 +571,9 @@ For this admin first, need to Enable the “Restrict Product Type” button from
 
 Further, visit the Product types section of the multivendor app and here add the product types in bulk by uploading CSV.
 
-![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/addproducttype.webp)
+![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/addproducttype.webp) -->
 
-C2C MARKETPLACE: ADD TAG TO CUSTOMERS
+<!-- C2C MARKETPLACE: ADD TAG TO CUSTOMERS
 ------------------------
 In the C2C Marketplace, You can display a “Seller Portal” button on the customer’s “My Account” page clicking on which your valuable customers will be converting into sellers on your Marketplace.
 
@@ -585,9 +588,9 @@ Now, we have added an option to add Tag to Customers who become sellers from the
 
 After adding the tag, as soon as the customer becomes the seller on your marketplace, you can view this Tag for the customer from the Wix backend in the Customer section.
 
-![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2016/02/Demo-Store-Customers-Test-Customer1-Wix.png)
+![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2016/02/Demo-Store-Customers-Test-Customer1-Wix.png) -->
 
-ADDITIONAL FIELDS FOR SELLERS TO MANAGE PRODUCTS
+<!-- ADDITIONAL FIELDS FOR SELLERS TO MANAGE PRODUCTS 
 --------------------------------
 ALLOW SELLERS TO ADD PRODUCT HANDLE & META-FIELDS
 
@@ -628,9 +631,9 @@ However, when the product is disabled, this meta field is updated with a "null" 
 
 To enable Admin need to navigate to the Admin panel of the marketplace >> Configurations >> Product Configurations>> Enable Sync Approval Datetime to Wix Metafield.
 
-![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/syncproductdatetime.webp)
+![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/syncproductdatetime.webp) -->
 
-SELLER NAVIGATION
+<!-- SELLER NAVIGATION   
 -------------------------
 Above all, introduced the Seller Navigation menu in the Multivendor admin panel using which You as an admin can manage menus of Your Seller’s Dashboard.
 
@@ -663,9 +666,9 @@ For instance, let's take this case: In the above screenshot, the first product i
 
 So, as you can see, the Vendor Name at Wix end says ‘demo-store’ (the name of the admin’s store).
 
-Whereas the second product is added when the following option was enabled, in this case, the Vendor Name is ‘Seller 1’ (name of the seller selling this product).
+Whereas the second product is added when the following option was enabled, in this case, the Vendor Name is ‘Seller 1’ (name of the seller selling this product). -->
 
-Minimum Purchase Amount for Orders
+<!-- Minimum Purchase Amount for Orders
 ---------------------------
 You can now allow sellers to set a minimum purchase amount for orders. That is, using this feature, you can restrict purchases for customers if the checkout condition is not satisfied. 
 
@@ -709,7 +712,7 @@ Once you add the codes to their respective liquid files, this will be the visibi
 
 In short, if the cart amount is equal or greater than the minimum purchase amount, the customer can proceed for checkout.
 
-![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/06/Your-Shopping-Cart-%E2%80%93-Demo-Shop-1-1135x1024.png)
+![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/06/Your-Shopping-Cart-%E2%80%93-Demo-Shop-1-1135x1024.png) -->
 
 MANAGE DEFAULT TRACK PRODUCT INVENTORY
 ---------------------
@@ -729,7 +732,7 @@ So, go to the multivendor marketplace admin panel > Configuration > Product Conf
 
 Further, enable the following option to make the inventory of all the newly added products to be by default set to ‘track’.
 
- ALTERNATIVE TEMPLATE FILE FOR SELLER PRODUCTS
+<!--  ALTERNATIVE TEMPLATE FILE FOR SELLER PRODUCTS
 -----------------------------------
 Now, you can set a template for your seller’s product from the **Product** **Configuration** menu of the app.
 
@@ -747,9 +750,9 @@ So, if you **want to have the seller’s product designs different from the nor
 
 **Note**: Make sure you have an [alternate template](https://www.wix.in/partners/blog/wix-alternate-templates) created at the Wix admin end.
 
-This will directly assign the mentioned template to the products once added by the seller.
+This will directly assign the mentioned template to the products once added by the seller. -->
 
-Google Recaptcha Configuration
+<!-- Google Recaptcha Configuration
 -------------------------------
 You can now add Google reCaptcha to the seller sign-up form.The seller sign-up form is a form that the seller needs to fill out once they register for your marketplace.
 
@@ -794,7 +797,7 @@ Select the language for reCaptcha
 --------------------------
 Now, while configuring the reCaptcha you can also choose the language in which you want the reCaptcha to be visible to the sellers during the signup process.
 
-![select Recaptcha language](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/recaptchalanguage.webp)
+![select Recaptcha language](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/recaptchalanguage.webp) -->
 
 Sync Product price
 -----------------------
@@ -1123,7 +1126,7 @@ An OTP will be sent for verification to the admin store mail , and upon entering
 ![enter otp](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/otpsent.webp)
 
  
-**2-Step Authentication for seller and staff logins**
+<!-- **2-Step Authentication for seller and staff logins**
 ----------------------------------------
 To enhance security across the platform, we've introduced a 2-Step Authentication process for both sellers and admin users.
 
@@ -1182,7 +1185,7 @@ Once linked, a new login code is generated in the app for each login, helping pr
 ![G](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/8verify.webp)
 
   
-There is also a feature for admin staff and seller staff login.
+There is also a feature for admin staff and seller staff login. -->
 
  **Seller Internal Notes functionality**
 ------------------------------------
