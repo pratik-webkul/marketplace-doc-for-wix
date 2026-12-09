@@ -799,15 +799,15 @@ Now, while configuring the reCaptcha you can also choose the language in which y
 
 ![select Recaptcha language](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/recaptchalanguage.webp) -->
 
-Sync Product price
+<!-- Sync Product price
 -----------------------
 Now admin can allow sellers to sync the product price with their store. This configuration is only applicable if the seller is using the connector app.
 
 Admin can find this configuration on the edit Seller page.
 
-![sync](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/syncproductprice.webp)
+![sync](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/syncproductprice.webp) -->
 
-Allow seller to send feedback notification to customer
+<!-- Allow seller to send feedback notification to customer
 -----------------------
 Now, you can send automated emails to the customers for their feedback once you deliver or fulfill their order.
 
@@ -845,9 +845,9 @@ You will also have the option to configure the e-mail template of the feedback e
 
 ![screenshot_1689428786325-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/mailtemp.webp)
 
-**Note - If the status of the seller feedback notification is disabled, the option to send the feedback mail will not be visible in the orders in the seller panel.**
+**Note - If the status of the seller feedback notification is disabled, the option to send the feedback mail will not be visible in the orders in the seller panel.** -->
 
-Change the Copyright label of the app footer
+<!-- Change the Copyright label of the app footer
 -----------------------------------
 Now, you can change the copyright label of the app footer, for this visit-
 
@@ -855,9 +855,9 @@ App admin panel>>Configuration>>General Configuration
 
 ![screenshot_1695927184457](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/footertext.webp)
 
-**NOTE**- This feature is available only in the Max plan of the app.
+**NOTE**- This feature is available only in the Max plan of the app. -->
 
-Restrict sellers from adding option names
+<!-- Restrict sellers from adding option names
 -------------------------------------------------------
 In the Multivendor Marketplace app, Admin can now restrict the sellers from adding option names while adding a new product.
 
@@ -871,7 +871,7 @@ Go to the Admin panel of the Multivendor app>> Configuration >> Restriction Conf
 
 Now, go to Products>>Product Option>>Add Product Option and add the option names that you want to be available for the sellers to choose from while adding a product.
 
-![add option names](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/productoption.webp)
+![add option names](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/productoption.webp) -->
 
 **Seller-wise auto-approve product**
 --------------------------------------
@@ -887,7 +887,7 @@ Then, the Admin can manually go to the seller edit section of the marketplace ad
 
 ![seller edit](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/sellerwiseproductapprove.webp)
 
-**Manage product visibility for all sales channels & Markets**
+<!-- **Manage product visibility for all sales channels & Markets**
 -------------------------------
 We now offer the option to list products on all sales channels and Wix markets as soon as they are added to the marketplace panel.
 
@@ -897,9 +897,9 @@ For this, navigate to the marketplace Admin panel >> configuration >> product co
 
 ![shopifty markets](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/allowsellertopublish.webp)
 
-Note - Disabling the product will result in its removal from all sales channels and markets.
+Note - Disabling the product will result in its removal from all sales channels and markets. -->
 
-Send Email Notification To Sellers If Product Inventory Is Low
+<!-- Send Email Notification To Sellers If Product Inventory Is Low
 ---------------------------------
 Now, you can enable the configuration to send email notifications to the sellers if the product inventory is low.
 
@@ -911,7 +911,7 @@ Once you enable the tab, the system automatically sends an email notification to
 
 The template for this email can be configured by navigating to Mail configuration>>Mail Configuration>>Click on the three dots(...) and choose the email template for low inventory>>Edit.
 
-![Mail configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/lowinventorymail.webp)
+![Mail configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/lowinventorymail.webp) -->
 
 Future Publishing: Schedule products for publishing on Wix
 ---------------------------------------------------
