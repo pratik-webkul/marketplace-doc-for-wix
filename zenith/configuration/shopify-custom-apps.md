@@ -1,6 +1,6 @@
 ---
-title: Wix Custom Apps
-description: Wix Custom Apps
+title: Shopify Custom Apps
+description: Shopify Custom Apps
 author: Chirag Tyagi
 ---
 
