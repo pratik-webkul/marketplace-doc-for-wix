@@ -2,7 +2,7 @@
 title: Seller Policy
 description: Seller Policy
 date: 2025-07-10
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Seller Policy

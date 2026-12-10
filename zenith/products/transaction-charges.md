@@ -1,7 +1,7 @@
 ---
 title: Transaction Charges
 description: Transaction Charges
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Transaction Charges

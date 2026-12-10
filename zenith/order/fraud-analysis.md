@@ -1,7 +1,7 @@
 ---
 title: Fraud Analysis
 description: Fraud Analysis
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Fraud Analysis

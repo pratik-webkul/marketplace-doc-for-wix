@@ -1,7 +1,7 @@
 ---
 title: Marketplace UGC
 description: Marketplace UGC
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Marketplace Ugc

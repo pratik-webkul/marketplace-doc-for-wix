@@ -1,7 +1,7 @@
 ---
 title: Seller URL customisation
 description: Seller URL customisation
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Seller Url Customisation

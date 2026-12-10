@@ -2,7 +2,7 @@
 title: SELLER WIX STORE CONNECTOR
 description: SELLER WIX STORE CONNECTOR
 date: 2025-07-20
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Seller Wix Store Connector

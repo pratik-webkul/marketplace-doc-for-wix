@@ -1,7 +1,7 @@
 ---
 title: Analytics
 description: Analytics
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 

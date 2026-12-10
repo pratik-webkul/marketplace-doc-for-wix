@@ -1,7 +1,7 @@
 ---
 title: CROWDFUNDING MARKETPLACE
 description: CROWDFUNDING MARKETPLACE
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # About Crowdfunding Marketplace

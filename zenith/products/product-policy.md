@@ -1,7 +1,7 @@
 ---
 title: Product Policy
 description: How to add Product Policy
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for How To Add Product Policies

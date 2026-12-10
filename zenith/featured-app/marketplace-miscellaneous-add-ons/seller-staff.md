@@ -2,7 +2,7 @@
 title: Seller Staff
 description: Seller Staff
 date: 2025-07-25
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Seller Staff

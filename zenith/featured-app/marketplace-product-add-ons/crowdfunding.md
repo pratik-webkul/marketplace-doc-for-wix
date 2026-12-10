@@ -1,7 +1,7 @@
 ---
 title: CROWDFUNDING
 description: CROWDFUNDING
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Crowdfunding

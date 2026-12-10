@@ -1,7 +1,7 @@
 ---
 title: Live Commerce
 description: Live Commerce
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Live Commerce

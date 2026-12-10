@@ -1,7 +1,7 @@
 ---
 title: Add products via CSV
 description: Add products via CSV 
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Add Products Via Csv

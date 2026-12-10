@@ -2,7 +2,7 @@
 title: Multi-location Inventory
 description: Multi-location Inventory
 date: 2025-07-25
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Multi-location Inventory

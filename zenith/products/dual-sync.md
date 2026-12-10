@@ -2,7 +2,7 @@
 title: Dual Sync
 description: Dual Sync
 date: 2025-09-24
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Dual Sync

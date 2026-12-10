@@ -1,7 +1,7 @@
 ---
 title: Seller Guide & Management for Wix Multivendor Marketplace
 description: "Complete seller guide covering signup, dashboard, profile settings, policies, notifications, navigation, currencies, updates, URL customisation, and terms for multivendor marketplace vendors."
-author: Chirag Tyagi
+author: Amandeep
 date: 2025-07-01
 ---
 

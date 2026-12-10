@@ -1,7 +1,7 @@
 ---
 title: Service-Based Marketplace
 description: Service-Based Marketplace
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # About Service-based Marketplace

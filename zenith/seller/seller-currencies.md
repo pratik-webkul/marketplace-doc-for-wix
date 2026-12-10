@@ -1,7 +1,7 @@
 ---
 title: Seller Currencies
 description: Seller Currencies 
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Seller Currencies

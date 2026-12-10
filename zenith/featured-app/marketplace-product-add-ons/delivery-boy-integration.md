@@ -1,7 +1,7 @@
 ---
 title: DELIVERY BOY INTEGRATION
 description: DELIVERY BOY INTEGRATION
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Delivery Boy Integration

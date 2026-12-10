@@ -2,7 +2,7 @@
 title: SLOT PRICING
 description: SLOT PRICING
 date: 2025-08-04
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Slot Pricing

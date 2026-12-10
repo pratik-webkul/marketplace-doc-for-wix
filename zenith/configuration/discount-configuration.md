@@ -2,7 +2,7 @@
 title: Discount Configuration 
 description: Discount Configuration 
 date: 2025-09-10
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Discount Configuration

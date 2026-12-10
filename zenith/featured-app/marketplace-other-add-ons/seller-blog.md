@@ -1,7 +1,7 @@
 ---
 title: SELLER BLOG
 description: SELLER BLOG
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Seller Blog

@@ -1,7 +1,7 @@
 ---
 title: Appointment & Booking Marketplace
 description: Appointment & Booking Marketplace
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # About Appointment & Booking Marketplace

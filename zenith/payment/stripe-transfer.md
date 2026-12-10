@@ -1,7 +1,7 @@
 ---
 title: Stripe Transfer
 description: Stripe Transfer
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Stripe Transfer

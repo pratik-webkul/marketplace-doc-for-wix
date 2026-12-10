@@ -2,7 +2,7 @@
 title: WOOCOMMERCE CONNECTOR
 description: WOOCOMMERCE CONNECTOR
 date: 2025-07-20
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Woocommerce Connector

@@ -2,7 +2,7 @@
 title: Seller Navigation
 description: Seller Navigation
 date: 2025-09-26
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Seller Navigation

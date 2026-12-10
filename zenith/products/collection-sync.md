@@ -2,7 +2,7 @@
 title: Collection sync
 description: Collection sync
 date: 2025-07-02
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Collection Sync

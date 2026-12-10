@@ -1,7 +1,7 @@
 ---
 title: Artist Marketplace
 description: Artist Marketplace
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # About Artist Marketplace

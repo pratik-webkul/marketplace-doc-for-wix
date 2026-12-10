@@ -1,7 +1,7 @@
 ---
 title: Seller Guide
 description: Seller Guide
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Seller Guide

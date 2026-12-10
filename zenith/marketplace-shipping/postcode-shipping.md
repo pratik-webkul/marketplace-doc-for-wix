@@ -1,7 +1,7 @@
 ---
 title: Postcode Shipping
 description: Postcode Shipping
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Postcode Shipping

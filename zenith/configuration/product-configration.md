@@ -2,7 +2,7 @@
 title: Multivendor Marketplace:Product configuration
 description: Learn about product configuration.
 date: 2025-06-25
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Multivendor Marketplace Product Configuration

@@ -2,7 +2,7 @@
 title: PRODUCT AUCTION FOR SELLER
 description: PRODUCT AUCTION FOR SELLER
 date: 2025-08-04
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Product Auction For Seller

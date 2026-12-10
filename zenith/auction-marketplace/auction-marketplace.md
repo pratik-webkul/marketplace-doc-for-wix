@@ -2,7 +2,7 @@
 title: AUCTION MARKETPLACE
 description: AUCTION MARKETPLACE
 date: 2025-08-04
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # About Auction Marketplace

@@ -1,7 +1,7 @@
 ---
 title: Print-on-Demand Marketplace
 description: Print-on-Demand Marketplace
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # About Print-on-demand Marketplace

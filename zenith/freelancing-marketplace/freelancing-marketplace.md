@@ -1,7 +1,7 @@
 ---
 title: Freelancing Marketplace
 description: Freelancing Marketplace
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # About Freelancing Marketplace

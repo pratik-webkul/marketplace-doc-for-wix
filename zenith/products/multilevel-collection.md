@@ -2,7 +2,7 @@
 title: Multivendor Marketplace:Multilevel Collection
 description: Multilevel Collection.
 date: 2025-09-10
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Multilevel Collection

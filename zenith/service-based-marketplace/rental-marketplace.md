@@ -1,7 +1,7 @@
 ---
 title: Rental Marketplace
 description: Rental Marketplace
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # About Rental Marketplace

@@ -1,7 +1,7 @@
 ---
 title: DAILY DEALS
 description: DAILY DEALS
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Daily Deals

@@ -1,7 +1,7 @@
 ---
 title: Squarespace connector
 description: Squarespace connector
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Squarespace Connector

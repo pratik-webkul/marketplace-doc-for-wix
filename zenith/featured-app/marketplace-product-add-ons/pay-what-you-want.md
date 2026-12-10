@@ -1,7 +1,7 @@
 ---
 title: PAY WHAT YOU WANT
 description: PAY WHAT YOU WANT
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Pay What You Want

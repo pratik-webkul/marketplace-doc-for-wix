@@ -2,7 +2,7 @@
 title: Import Products
 description: Import Products
 date: 2025-07-02
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Import Products

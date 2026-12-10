@@ -2,7 +2,7 @@
 title: FEDEX SHIPPING
 description: FEDEX SHIPPING
 date: 2025-07-18
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Fedex Shipping

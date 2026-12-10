@@ -2,7 +2,7 @@
 title: Multivendor Marketplace:Seller configuration
 description: Learn about Seller configuration.
 date: 2025-06-25
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Multivendor Marketplace Seller Configuration

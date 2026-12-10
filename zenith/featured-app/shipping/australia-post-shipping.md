@@ -2,7 +2,7 @@
 title: AUSTRALIA POST SHIPPING
 description: AUSTRALIA POST SHIPPING
 date: 2025-07-18
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Australia Post Shipping

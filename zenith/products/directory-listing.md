@@ -1,7 +1,7 @@
 ---
 title: Directory listing 
 description: Directory listing 
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Directory Listing

@@ -2,7 +2,7 @@
 title: EASYSHIP 
 description: EASYSHIP 
 date: 2025-07-18
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Easyship

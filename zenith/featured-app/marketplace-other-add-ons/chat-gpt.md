@@ -2,7 +2,7 @@
 title: CHAT GPT
 description: CHAT GPT
 date: 2025-07-25
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Chat Gpt

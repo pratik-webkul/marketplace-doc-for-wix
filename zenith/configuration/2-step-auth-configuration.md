@@ -2,7 +2,7 @@
 title: 2-Step Auth Configuration
 description: 2-Step Auth Configuration
 date: 2025-10-07
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for 2-step Auth Configuration

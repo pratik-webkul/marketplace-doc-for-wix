@@ -2,7 +2,7 @@
 title: Multivendor Marketplace:Configuration Updates
 description: Configuration Updates.
 date: 2025-09-10
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Multivendor Marketplace configuration Updates

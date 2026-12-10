@@ -1,7 +1,7 @@
 ---
 title: Multilocation Inventory+Store Pickup
 description: Multilocation Inventory+Store Pickup
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Multilocation Inventory+Store Pickup

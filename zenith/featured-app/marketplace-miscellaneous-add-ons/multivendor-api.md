@@ -2,7 +2,7 @@
 title: Multivendor API
 description: Multivendor API
 date: 2025-07-25
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Multivendor Api

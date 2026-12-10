@@ -1,7 +1,7 @@
 ---
 title: Seller Membership Payment Methods
 description: Seller Membership Payment Methods
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 ## User guide for Seller Membership Payment Methods

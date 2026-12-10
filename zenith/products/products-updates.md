@@ -2,7 +2,7 @@
 title: Product
 description: Product Configuration
 date: 2025-06-25
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Product

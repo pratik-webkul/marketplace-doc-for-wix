@@ -2,7 +2,7 @@
 title: SELLER VACATION APP
 description: SELLER VACATION APP
 date: 2025-07-29
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Seller Vacation App

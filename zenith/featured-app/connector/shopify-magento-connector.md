@@ -2,7 +2,7 @@
 title: WIX MAGENTO CONNECTOR
 description: WIX MAGENTO CONNECTOR
 date: 2025-07-20
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Wix Magento Connector

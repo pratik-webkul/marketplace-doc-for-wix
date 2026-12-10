@@ -1,7 +1,7 @@
 ---
 title: Featured App Overview
 description: Featured App Overview
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Featured App Overview

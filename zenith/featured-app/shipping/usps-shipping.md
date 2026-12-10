@@ -2,7 +2,7 @@
 title: USPS SHIPPING
 description: USPS SHIPPING
 date: 2025-07-18
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Usps Shipping

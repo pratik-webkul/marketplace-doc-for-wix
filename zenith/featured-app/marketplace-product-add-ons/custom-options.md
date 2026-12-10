@@ -1,7 +1,7 @@
 ---
 title: CUSTOM OPTIONS
 description: CUSTOM OPTIONS
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Custom Options

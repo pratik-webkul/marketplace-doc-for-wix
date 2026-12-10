@@ -1,7 +1,7 @@
 ---
 title: shopify Custom Apps
 description: shopify Custom Apps
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for  Custom Apps

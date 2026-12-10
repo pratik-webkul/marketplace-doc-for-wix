@@ -2,7 +2,7 @@
 title: DYTEL POS CONNECTOR
 description: DYTEL POS CONNECTOR
 date: 2025-07-25
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Dytel Pos Connector

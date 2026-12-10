@@ -2,7 +2,7 @@
 title: GLOBAL PRODUCT
 description: GLOBAL PRODUCT
 date: 2025-08-04
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Global Product

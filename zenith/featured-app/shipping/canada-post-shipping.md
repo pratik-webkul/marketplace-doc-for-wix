@@ -2,7 +2,7 @@
 title: CANADA POST SHIPPING
 description: CANADA POST SHIPPING
 date: 2025-07-18
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Canada Post Shipping

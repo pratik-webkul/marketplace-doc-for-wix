@@ -2,7 +2,7 @@
 title: Multivendor Marketplace:General configuration
 description: Learn about General configuration.
 date: 2025-06-25
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Multivendor Marketplace General Configuration

@@ -2,7 +2,7 @@
 title: How to add Products
 description: How to add Products
 date: 2025-07-02
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for How To Add Products

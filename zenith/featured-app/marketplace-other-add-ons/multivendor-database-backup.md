@@ -1,7 +1,7 @@
 ---
 title: MULTIVENDOR DATABASE BACKUP
 description: MULTIVENDOR DATABASE BACKUP
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Multivendor Database Backup

@@ -1,7 +1,7 @@
 ---
 title: Digital Storage
 description: Digital Storage
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 

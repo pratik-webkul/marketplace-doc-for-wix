@@ -2,7 +2,7 @@
 title: WIX PRESTASHOP CONNECTOR
 description: WIX PRESTASHOP CONNECTOR
 date: 2025-07-20
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Wix Prestashop Connector

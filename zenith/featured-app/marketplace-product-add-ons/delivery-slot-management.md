@@ -1,7 +1,7 @@
 ---
 title: DELIVERY SLOT MANAGEMENT
 description: DELIVERY SLOT MANAGEMENT
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Delivery Slot Management

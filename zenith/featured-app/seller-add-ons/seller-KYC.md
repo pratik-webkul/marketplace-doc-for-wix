@@ -1,7 +1,7 @@
 ---
 title: Seller KYC
 description: Seller KYC
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Seller Kyc

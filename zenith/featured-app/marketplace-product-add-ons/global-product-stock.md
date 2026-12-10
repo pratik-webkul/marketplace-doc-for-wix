@@ -1,7 +1,7 @@
 ---
 title: Global Product Stock Management
 description: Global Product Stock Management
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Global Product Stock Management

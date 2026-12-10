@@ -2,7 +2,7 @@
 title: PRODUCT EXPIRY
 description: PRODUCT EXPIRY
 date: 2025-08-07
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Product Expiry

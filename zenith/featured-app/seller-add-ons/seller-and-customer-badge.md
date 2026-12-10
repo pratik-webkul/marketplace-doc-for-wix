@@ -2,7 +2,7 @@
 title: SELLER AND CUSTOMER BADGE
 description: SELLER AND CUSTOMER BADGE
 date: 2025-07-29
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Seller And Customer Badge

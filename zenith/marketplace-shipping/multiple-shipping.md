@@ -1,7 +1,7 @@
 ---
 title: Multiple Shipping
 description: Multiple Shipping
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Multiple Shipping

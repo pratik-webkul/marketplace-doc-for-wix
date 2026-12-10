@@ -2,7 +2,7 @@
 title: SMS ALERT
 description: SMS ALERT
 date: 2025-07-25
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Sms Alert

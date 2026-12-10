@@ -2,7 +2,7 @@
 title: Seller Payment Configuration
 description: Seller Payment Configuration
 date: 2025-07-10
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Seller Payment Configuration

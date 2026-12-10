@@ -2,7 +2,7 @@
 title: FAVORITE PRODUCT|SELLER
 description: FAVORITE PRODUCT|SELLER
 date: 2025-08-04
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Favorite Product|seller

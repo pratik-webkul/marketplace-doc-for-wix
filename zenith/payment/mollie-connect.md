@@ -1,7 +1,7 @@
 ---
 title: Mollie Connect
 description: Mollie Connect
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User guide for Mollie Connect

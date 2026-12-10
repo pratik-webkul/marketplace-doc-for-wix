@@ -2,7 +2,7 @@
 title: INDIAN GST
 description: INDIAN GST
 date: 2025-08-07
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Indian Gst

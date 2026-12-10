@@ -1,7 +1,7 @@
 ---
 title: Whitelisted IPs
 description: Whitelisted IPs
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Whitelisted IPs

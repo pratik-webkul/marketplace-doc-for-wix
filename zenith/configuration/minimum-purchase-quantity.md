@@ -2,7 +2,7 @@
 title: Minimum Purchase Quantity
 description: Minimum Purchase Quantity
 date: 2025-07-10
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Minimum Purchase Quantity

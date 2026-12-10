@@ -1,7 +1,7 @@
 ---
 title:  Shipping Calculator
 description:  Shipping Calculator
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for  Shipping Calculator

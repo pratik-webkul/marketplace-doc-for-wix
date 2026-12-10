@@ -1,7 +1,7 @@
 ---
 title: Zone Wise Shipping
 description: Zone Wise Shipping
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Zone Wise Shipping

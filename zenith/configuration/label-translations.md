@@ -1,7 +1,7 @@
 ---
 title: Label Translations
 description: Label Translations 
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Label Translations

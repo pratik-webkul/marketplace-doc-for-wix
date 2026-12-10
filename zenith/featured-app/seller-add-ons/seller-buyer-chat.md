@@ -2,7 +2,7 @@
 title: SELLER BUYER CHAT
 description: SELLER BUYER CHAT
 date: 2025-07-29
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Seller Buyer Chat

@@ -2,7 +2,7 @@
 title: SPONSORED PRODUCT
 description: SPONSORED PRODUCT
 date: 2025-08-07
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Sponsored Product

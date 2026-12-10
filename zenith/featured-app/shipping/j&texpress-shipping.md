@@ -2,7 +2,7 @@
 title: J&TEXPRESS SHIPPING
 description: J&TEXPRESS SHIPPING
 date: 2025-07-18
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for J&texpress Shipping

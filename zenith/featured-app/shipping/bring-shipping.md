@@ -2,7 +2,7 @@
 title: BRING SHIPPING
 description: BRING SHIPPING
 date: 2025-07-18
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Bring Shipping

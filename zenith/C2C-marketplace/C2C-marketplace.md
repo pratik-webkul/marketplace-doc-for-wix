@@ -1,7 +1,7 @@
 ---
 title: C2C Marketplace
 description: C2C Marketplace
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # About C2C Marketplace

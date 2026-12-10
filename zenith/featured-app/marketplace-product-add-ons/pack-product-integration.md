@@ -1,7 +1,7 @@
 ---
 title: PACK PRODUCT INTEGRATION
 description: PACK PRODUCT INTEGRATION
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Pack Product Integration

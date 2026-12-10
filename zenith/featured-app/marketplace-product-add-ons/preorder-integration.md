@@ -1,7 +1,7 @@
 ---
 title: PREORDER INTEGRATION
 description: PREORDER INTEGRATION
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Preorder Integration

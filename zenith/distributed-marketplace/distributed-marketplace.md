@@ -1,7 +1,7 @@
 ---
 title: Distributed Marketplace
 description: Distributed Marketplace
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # About Distributed Marketplace 

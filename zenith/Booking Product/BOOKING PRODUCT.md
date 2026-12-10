@@ -2,7 +2,7 @@
 title: BOOKING PRODUCT
 description: BOOKING PRODUCT
 date: 2025-08-04
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Booking Product

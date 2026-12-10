@@ -1,7 +1,7 @@
 ---
 title: Easy Group Buy app
 description: Easy Group Buy app
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Easy Group Buy App

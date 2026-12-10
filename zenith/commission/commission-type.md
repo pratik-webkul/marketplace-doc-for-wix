@@ -1,7 +1,7 @@
 ---
 title: Commission Types
 description: Commission Types
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Commission Types

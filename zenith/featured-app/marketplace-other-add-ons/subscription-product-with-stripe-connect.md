@@ -1,7 +1,7 @@
 ---
 title: SUBSCRIPTION PRODUCT WITH STRIPE CONNECT
 description: SUBSCRIPTION PRODUCT WITH STRIPE CONNECT
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Subscription Product With Stripe Connect

@@ -2,7 +2,7 @@
 title: PRODUCT FEED
 description: PRODUCT FEED
 date: 2025-08-04
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Product Feed

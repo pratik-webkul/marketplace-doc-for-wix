@@ -2,7 +2,7 @@
 title: AIR SPEED SHIPPING
 description: AIR SPEED SHIPPING
 date: 2025-07-18
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Air Speed Shipping

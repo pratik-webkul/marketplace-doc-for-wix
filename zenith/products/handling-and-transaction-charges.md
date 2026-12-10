@@ -1,7 +1,7 @@
 ---
 title: Handling & Transaction Charges
 description: Handling & Transaction Charges
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Handling & Transaction Charges

@@ -2,7 +2,7 @@
 title: Digital Products
 description: Digital Products Configuration
 date: 2025-07-02
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Digital Products

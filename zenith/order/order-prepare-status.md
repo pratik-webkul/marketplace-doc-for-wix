@@ -1,7 +1,7 @@
 ---
 title: Order Prepare Status
 description: Order Prepare Status
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Order Prepare Status

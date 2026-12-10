@@ -1,7 +1,7 @@
 ---
 title: PRODUCT REVIEW
 description: PRODUCT REVIEW
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Product Review

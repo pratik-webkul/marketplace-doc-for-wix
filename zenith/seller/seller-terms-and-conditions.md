@@ -1,7 +1,7 @@
 ---
 title: Seller Terms & Conditions
 description: Seller Terms & Conditions
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User guide for Seller Terms & Conditions 

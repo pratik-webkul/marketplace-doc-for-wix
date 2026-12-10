@@ -1,7 +1,7 @@
 ---
 title: Influencer Marketplace
 description: Influencer Marketplace
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Influencer Marketplace

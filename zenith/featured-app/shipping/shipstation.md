@@ -2,7 +2,7 @@
 title: SHIPSTATION SHIPPING
 description: SHIPSTATION SHIPPING
 date: 2025-07-18
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Shipstation Shipping

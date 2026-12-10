@@ -1,7 +1,7 @@
 ---
 title: Locate Your Pickup Store
 description: Locate Your Pickup Store
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Locate Your Pickup Store

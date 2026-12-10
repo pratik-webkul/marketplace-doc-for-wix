@@ -2,7 +2,7 @@
 title: Subscription App Connector
 description: Subscription App Connector
 date: 2025-08-04
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Subscription App Connector

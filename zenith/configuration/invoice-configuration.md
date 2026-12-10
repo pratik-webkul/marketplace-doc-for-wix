@@ -2,7 +2,7 @@
 title: Invoice Configuration
 description: Invoice Configuration
 date: 2025-08-12
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Invoice Configuration

@@ -2,7 +2,7 @@
 title: DHL EXPRESS SHIPPING
 description: DHL EXPRESS SHIPPING
 date: 2025-07-18
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Dhl Express Shipping

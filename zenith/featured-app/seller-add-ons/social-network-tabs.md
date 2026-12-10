@@ -2,7 +2,7 @@
 title: SOCIAL NETWORK TABS
 description: SOCIAL NETWORK TABS
 date: 2025-07-29
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Social Network Tabs

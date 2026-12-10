@@ -1,7 +1,7 @@
 ---
 title: Shipentegra Shipping
 description: Shipentegra Shipping
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Shipentegra Shipping

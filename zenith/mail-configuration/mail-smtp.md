@@ -2,7 +2,7 @@
 title: Mail SMTP
 description: Mail SMTP.
 date: 2025-10-08
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Mail Smtp

@@ -2,7 +2,7 @@
 title: Payment
 description: Seller-Payment Configuration
 date: 2025-06-27
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Payment

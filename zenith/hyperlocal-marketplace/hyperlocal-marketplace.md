@@ -2,7 +2,7 @@
 title: HYPERLOCAL MARKETPLACE
 description: HYPERLOCAL MARKETPLACE
 date: 2025-07-25
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # About Hyperlocal Marketplace

@@ -1,7 +1,7 @@
 ---
 title: WATERMARK
 description: WATERMARK
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Watermark

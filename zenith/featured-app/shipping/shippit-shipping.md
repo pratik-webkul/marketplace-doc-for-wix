@@ -2,7 +2,7 @@
 title: SHIPPIT SHIPPING
 description: SHIPPIT SHIPPING
 date: 2025-07-18
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Shippit Shipping

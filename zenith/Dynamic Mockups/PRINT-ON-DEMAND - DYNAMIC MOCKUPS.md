@@ -2,7 +2,7 @@
 title: PRINT-ON-DEMAND - DYNAMIC MOCKUPS
 description: PRINT-ON-DEMAND - DYNAMIC MOCKUPS
 date: 2025-05-11
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Print-on-demand - Dynamic Mockups

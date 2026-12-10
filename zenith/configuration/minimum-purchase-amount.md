@@ -2,7 +2,7 @@
 title: Minimum Purchase Amount for Orders
 description: Minimum Purchase Amount for Orders
 date: 2025-07-10
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Minimum Purchase Amount For Orders

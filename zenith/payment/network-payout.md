@@ -1,7 +1,7 @@
 ---
 title: Network Payout
 description: Network Payout
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Network Payout

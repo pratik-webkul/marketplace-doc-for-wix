@@ -1,7 +1,7 @@
 ---
 title: ARTIST PRODUCT DESIGN
 description: ARTIST PRODUCT DESIGN
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Artist Product Design

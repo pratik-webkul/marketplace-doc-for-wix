@@ -1,7 +1,7 @@
 ---
 title: Commission Overview
 description: Commission Overview
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Commission Overview
@@ -21,9 +21,9 @@ A **commission** is the percentage or fixed fee that the **admin (store owner)**
 
 - **Global Commission**
 - **Seller-wise Commission**
-- **Product-wise Commission**
 - **Category/Collection-wise Commission**
-- **Variant-wise Commission**
+<!-- - **Product-wise Commission** -->
+<!-- - **Variant-wise Commission** -->
 
 >  Example:  
 > If Seller X lists Product A for $100 and the admin sets a 10% commission, then:  

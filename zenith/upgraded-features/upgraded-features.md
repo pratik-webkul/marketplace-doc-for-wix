@@ -1,7 +1,7 @@
 ---
 title: Upgraded Features
 description: Upgraded Features
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Upgraded Features

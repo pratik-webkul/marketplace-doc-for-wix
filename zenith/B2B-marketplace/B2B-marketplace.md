@@ -2,7 +2,7 @@
 title: B2B Marketplace
 description: B2B Marketplace
 date: 2025-08-04
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # About B2b Marketplace

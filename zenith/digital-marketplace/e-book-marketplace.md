@@ -2,7 +2,7 @@
 title: E-book Marketplace
 description: E-book Marketplace
 date: 2025-07-29
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # About E-book Marketplace

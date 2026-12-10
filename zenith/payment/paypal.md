@@ -2,7 +2,7 @@
 title: Paypal
 description: Paypal Configuration
 date: 2025-06-27
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Paypal

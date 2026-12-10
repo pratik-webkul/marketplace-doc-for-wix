@@ -2,7 +2,7 @@
 title: SOCIAL MEDIA LOGIN
 description: SOCIAL MEDIA LOGIN
 date: 2025-07-29
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Social Media Login

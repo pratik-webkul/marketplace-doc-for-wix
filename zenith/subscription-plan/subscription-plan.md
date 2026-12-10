@@ -1,7 +1,7 @@
 ---
 title: Subscription Pause
 description: Subscription Pause
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Subscription Pause

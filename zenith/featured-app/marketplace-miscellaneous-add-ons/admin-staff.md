@@ -2,7 +2,7 @@
 title: ADMIN STAFF
 description: ADMIN STAFF
 date: 2025-07-25
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Admin Staff

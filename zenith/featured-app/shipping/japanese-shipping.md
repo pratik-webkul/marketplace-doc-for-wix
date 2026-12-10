@@ -1,7 +1,7 @@
 ---
 title: Japanese shipping
 description: Japanese shipping
-author: Chirag Tyagi
+author: Amandeep
 ---
 
 # User Guide for Japanese Shipping
