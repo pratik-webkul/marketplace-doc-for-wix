@@ -13,7 +13,7 @@ From here, you can allow your sellers to fulfill items, enable the option to aut
 
 ![ seller configuration Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellerconfig-scaled.webp)
 
-This Guide is dedicated to letting you aware of all the new Seller menu of the [Multi-Vendor Marketplace App](/zenith/introduction/) for Wix. 
+This Guide is dedicated to letting you aware of all the new Seller menu of the [Multi-Vendor Marketplace App for Wix](https://www.wix.com/app-market/multi-vendor-marketplace). 
 
 Please keep following and tracking the **Seller Updates** to know about all the updates in the app.
 

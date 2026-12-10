@@ -913,7 +913,7 @@ The template for this email can be configured by navigating to Mail configuratio
 
 ![Mail configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/lowinventorymail.webp) -->
 
-Future Publishing: Schedule products for publishing on Wix
+<!-- Future Publishing: Schedule products for publishing on Wix
 ---------------------------------------------------
 In the Multivendor marketplace app for Wix, the Future Publishing feature lets sellers schedule when their products will go live on a shared storefront.
 
@@ -970,9 +970,9 @@ When a seller sets a future selling date for their product in the Multivendor Ma
 
 The product will appear on the front end of the store, along with the date on which it will be available for purchase.
 
-![F](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/12/futuredate.webp)
+![F](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/12/futuredate.webp) -->
 
- **Prefix on Product Title**
+ <!-- **Prefix on Product Title**
 ----------------------------------------
 This feature enables the addition of a prefix to product titles. When activated, the specified prefix will automatically be applied to the product titles.
 
@@ -1008,9 +1008,9 @@ To do this, navigate to the product listing page, click on the three-dot menu ne
 
 ![sold](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/markassold.webp)
 
-If you mark your product as **"Sold"**, its **inventory will automatically be set to 0**. This means the product will appear as **"Out of Stock"** to customers.
+If you mark your product as **"Sold"**, its **inventory will automatically be set to 0**. This means the product will appear as **"Out of Stock"** to customers. -->
 
-**Restrict the Number of product images and tags on Product Type.**
+<!-- **Restrict the Number of product images and tags on Product Type.**
 ------------------------------------------------
 In the Multivendor Marketplace App, you can now set limits on the number of images and tags a seller can add to a specific product type.
 
@@ -1054,9 +1054,9 @@ Now, once a seller adds a new product and selects a specific product type, the n
 
 ![add](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/addproduct.webp)
 
-![add](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/insideaddproduct.webp)
+![add](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/insideaddproduct.webp) -->
 
-**Restrict Seller to View Unpaid Orders**
+<!-- **Restrict Seller to View Unpaid Orders**
 -------------------------------------
 To restrict sellers from viewing unpaid orders, you can enable the “Restrict Seller to View Unpaid Orders” option. 
 
@@ -1070,16 +1070,16 @@ Follow these steps:
 4.  Enable the option by toggling it on.
 5.  Click Save to apply the changes.
 
-Once enabled, sellers will only have access to view paid orders. Until the order is marked as paid, it will not be displayed on the seller's dashboard.
+Once enabled, sellers will only have access to view paid orders. Until the order is marked as paid, it will not be displayed on the seller's dashboard. -->
 
-Default Currency Symbol
+<!-- Default Currency Symbol
 ----------------------------------
 This feature allows the admin to replace the default currency symbol displayed in the seller panel with a custom text/symbol of the admin's choice wherever the currency symbol appears.
 
 ![Currency](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/customcurrency-1.webp)
 
 To configure the default currency symbol for your sellers, the Admin needs to navigate to:  
-Admin Dashboard>General Configuration>Enable Custom Currency Symbol>Enter your Currency Symbol>Save changes.
+Admin Dashboard>General Configuration>Enable Custom Currency Symbol>Enter your Currency Symbol>Save changes. -->
 
 Export Order Payouts CSV
 -----------------------------
@@ -1091,7 +1091,7 @@ Upon clicking **Export Details**, a form will appear. Simply enter the desired d
 
 ![Order payouts csv](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/exportdetails.webp)
 
- Google Translation For Admin And Seller Panel
+ <!-- Google Translation For Admin And Seller Panel
 ---------------------------------------------
 We’ve added a new feature in our Multivendor Marketplace app that allows you to translate both the Admin and Seller panels using Google Translate.
 
@@ -1109,7 +1109,7 @@ From there, you can choose your preferred language, and the entire panel will be
 
 This makes it easier for admins and sellers from different regions to use the app in their own language, offering a more user-friendly and accessible experience.
 
-**Note** : **This feature is not compatible with the Weglot Translation featured app. If Weglot is enabled, this feature will not function as expected.**
+**Note** : **This feature is not compatible with the Weglot Translation featured app. If Weglot is enabled, this feature will not function as expected.** -->
 
 How to change seller Email ?
 --------------------------------------------
@@ -1208,7 +1208,7 @@ Once submitted, the internal note will be saved and **not visible to the seller*
 
 ![Seller internal note](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/internalnote-1.webp)
 
-**Save product as draft** :
+<!-- **Save product as draft** 
 ----------------------------
 We have provided a configuration titled “Save product as draft” which, when enabled, allows **both the Admin and the Seller** to create products in draft status.
 
@@ -1230,9 +1230,10 @@ Both the Admin and the seller will have the option to enable the draft product.
 
 **Update the status to approval pending**
 
-To proceed, they need to edit the draft product, change the status to "Ready for Approval", and then click Save.
+To proceed, they need to edit the draft product, change the status to "Ready for Approval", and then click Save. -->
 
-### Video Upload for products
+<!-- Video Upload for products
+----------------------------------------------
 
 Now Video upload option is available in product add/edit pages.
 
@@ -1260,19 +1261,21 @@ Now, both sellers and admins can upload videos directly from the Product Media s
 
 ![add](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/uploadmedia.webp)
 
-![edit](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/aftersave.webp)
+![edit](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/aftersave.webp) -->
 
-**Product Variant**
+Product Variant
+----------------------------------------------
 
-Now, it is possible to add up to 2000 variants per product!
+Now, it is possible to add up to 1000 variants per product!
 
-Previously, Wix limited the number of variants to just 100 per product, which often created challenges for merchants managing products with multiple attributes like size, color, material, etc.
+Previously, Wix limited the number of variants to just 300 per product, which often created challenges for merchants managing products with multiple attributes like size, color, material, etc.
 
 But with this significant upgrade, you can now offer far more choices to your customers without needing workarounds
 
 ![variant](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/variantdetail.webp)
 
-**Order listing in Seller Panel:**
+Order listing in Seller Panel
+----------------------------------------------
 
 Previously, the **Total Order Amount** was only visible to the **Admin** in the backend panel.
 
@@ -1284,7 +1287,7 @@ This amount represents the **complete order value placed by customers**, includi
 
 ![order amount](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/orderamount.webp)
 
-Product Review listing on Seller Profile page:
+<!-- Product Review listing on Seller Profile page:
 ----------------------------------------------
 
 Managing multiple sellers on a marketplace can get overwhelming especially when you want to make sure you're working with vendors who deliver great service and keep customers happy.
@@ -1314,13 +1317,11 @@ This opens the seller’s public store view inside the app.
 5. **Click on the “Reviews” Tab**  
 Once you're on the seller profile page, switch to the “Reviews” tab to see all the customer feedback for that seller sorted and displayed in an easy-to-read format.
 
-![sp1](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/orderamount.webp)
-
 ![sp2](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/viewinstore.webp)
 
 ![sp3](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/sp3-2-1200x519.webp)
 
-![sp4](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/sp4-3-1200x530.webp)
+![sp4](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/sp4-3-1200x530.webp) -->
 
 
 

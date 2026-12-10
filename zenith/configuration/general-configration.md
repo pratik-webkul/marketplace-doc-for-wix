@@ -10,7 +10,7 @@ author: Chirag Tyagi
 
 In this section of the blog, you’ll find everything related to the admin account. This includes all the essential settings and information specific to the admin’s configuration and control.
 
-From here, the admin can enter the business email, set the currency for the shop, choose the weight unit for products, and much more.
+From here, the admin can enter the business email, <!--set the currency for the shop--> choose the weight unit for products, and much more.
 
 ![General configuration Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/general.webp)
 
@@ -36,7 +36,7 @@ Now, only when the cart amount reaches the “minimum purchase amount”, the cu
 
 Else, the customer can either add more products to cart or increase product quantity so that the cart amount can reach the minimum purchase amount & he can easily proceed for checkout. -->
 
- C2C: CONVERT YOUR CUSTOMERS TO SELLERS
+ <!-- C2C: CONVERT YOUR CUSTOMERS TO SELLERS
 --------------------------
 Take advantage of the new functionality of converting your customers into sellers with ease.
 
@@ -132,7 +132,7 @@ Once you add the codes to their respective liquid files, this will be the visibi
 
 In short, if the cart amount is equal or greater than the minimum purchase amount, the customer can proceed for checkout.
 
-![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/06/Your-Shopping-Cart-%E2%80%93-Demo-Shop-1-1135x1024.png)
+![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/06/Your-Shopping-Cart-%E2%80%93-Demo-Shop-1-1135x1024.png) -->
 
 
  Login As Seller
@@ -155,7 +155,7 @@ Clicking this button, the seller will be redirected to the respective seller pan
 Note that the sellers will be notified every time you'll log in to their account using this option.  
 
 
- Change the Copyright label of the app footer
+ <!-- Change the Copyright label of the app footer
 -----------------------------
 Now, you can change the copyright label of the app footer, for this visit-
 
@@ -192,7 +192,7 @@ From there, you can choose your preferred language, and the entire panel will be
 
 This makes it easier for admins and sellers from different regions to use the app in their own language, offering a more user-friendly and accessible experience.
 
-**Note** : **This feature is not compatible with the Weglot Translation featured app. If Weglot is enabled, this feature will not function as expected.**
+**Note** : **This feature is not compatible with the Weglot Translation featured app. If Weglot is enabled, this feature will not function as expected.** -->
 
 ### SCHEDULE DEMO
 
