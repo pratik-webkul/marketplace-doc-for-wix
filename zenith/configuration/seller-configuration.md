@@ -19,7 +19,7 @@ Please keep following and tracking the **Seller Updates** to know about all the 
 
 Have a look at the newly introduced and updated features of the Seller menu of Multi vendor Marketplace app for Wix:
 
- Update Seller Handle
+ <!-- Update Seller Handle
 -----------------------------------------
 When a new seller gets registered to your marketplace, it creates a seller handle for the particular seller profile page that is same as the seller name.
 
@@ -37,9 +37,9 @@ Now, visit the **Sellers** menu>>**Seller Listing** sub-menu>>**Edit** seller>>E
 
 ![screenshot-sp-seller.webkul.com-2021.02.01-13_35_22](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/updatehand.webp)
 
-This is how you can update seller handle in the app.
+This is how you can update seller handle in the app. -->
 
-## Enable Global Profile Avatars for Sellers, Seller Staff, and Influencers
+<!-- ## Enable Global Profile Avatars for Sellers, Seller Staff, and Influencers
 
 ### Overview
 
@@ -144,9 +144,9 @@ If the influencer's name is **Emma Roy**, the avatar will display **ER**.
 
 When this option is selected, the influencer's uploaded profile image will be displayed as their avatar.
 
-![Influencer Profile Image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/08/a1787050772201.webp)
+![Influencer Profile Image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/08/a1787050772201.webp) -->
 
- Restrict Seller To Disable Feedback
+ <!-- Restrict Seller To Disable Feedback
 ----------------------------------------------
 In the Multi-vendor Marketplace app, the customers will have the option to provide feedback to a seller from the seller profile page.
 
@@ -168,10 +168,9 @@ TAB DISABLED i.e. Restricted sellers to hide the feedbacks received from the cus
 
 NO OPTION TO DISABLE FEEDBACK ON SELLER END
 
-![Feedback-Seller-•-Multivendor-MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/feedbackrest.webp)
+![Feedback-Seller-•-Multivendor-MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/feedbackrest.webp) -->
 
-
-## Customer Favorites and Email Notification Status
+<!-- ## Customer Favorites and Email Notification Status
 
 Sellers can now view additional customer engagement information for their products in the Seller Panel.
 
@@ -197,15 +196,15 @@ You can check the variables here:-
 ![Screenshot-2020-09-17T182325.932](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/variablezipcode.webp)
 
 **Note**:- The seller profile page theme code is editable only in Theme 1 & Theme 4.  
-[**Know More**](/zenith/configuration/seller-configuration.html)
+[**Know More**](/zenith/configuration/seller-configuration.html) -->
 
- PUBLISH/UNPUBLISH SELLER PROFILE PAGE
+ <!-- PUBLISH/UNPUBLISH SELLER PROFILE PAGE
 --------------------------------------
 The Admin can now decide whether he wants the seller profile of an individual seller to show up on the frontend or not.
 
 For this, visit Multivendor Admin Panel > Sellers > Seller Listing > Edit Seller. On the following page, you'll this option. Refer:
 
-![Edit-Seller-Admin-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/9publishsellerprofile.webp)
+![Edit-Seller-Admin-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/9publishsellerprofile.webp) -->
 
  Informative Seller Dashboard
 ------------------------------
@@ -213,9 +212,7 @@ Much more informative dashboard showing Total Seller, Recent Orders and their fu
 
 ![adwdwaw](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellerdashboard.webp)
 
-  
-
- Restrict Seller Signup
+ <!-- Restrict Seller Signup
 ------------------------------
 If you want to restrict new members to signup on your marketplace, you can enable the **Restrict Seller Signup** from the **Seller Configuration** page.
 
@@ -229,9 +226,9 @@ Here, you can enable the following functionality. Refer:
 
 ![Configuration-Admin-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellersignup.webp)
 
-**NOTE:** The admin can still add new sellers from his own marketplace admin panel.
+**NOTE:** The admin can still add new sellers from his own marketplace admin panel. -->
 
- Seller Email Verification
+ <!-- Seller Email Verification
 -------------------------------------
 If a seller registered to your marketplace is somehow not verified or missed the email verification email can now be verified via the app.
 
@@ -250,9 +247,9 @@ Clicking on it, the seller will get redirected to another page and get their ema
 With this feature, you can check if your newly registered seller is verified or not.  
 Go to the **Seller Listing** section and check the same.
 
-![seller listing](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/ci5.webp)
+![seller listing](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/ci5.webp) -->
 
- Seller Profile Page BANNER
+ <!-- Seller Profile Page BANNER
 -------------------------------------------
 Now, the Seller profile page on the front end will have the banner for his shop. Both admin and seller can upload the banner from their respective panels.
 
@@ -268,9 +265,9 @@ The banner showing on the seller profile page:-
 
 ![Seller Store Banner ](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellerbanneradmin.webp)
 
-In case you require this newly changed version of the seller profile page, do let us know as we are not updating it on every shop by default.  
+In case you require this newly changed version of the seller profile page, do let us know as we are not updating it on every shop by default.   -->
 
- Video on the Seller Profile page
+ <!-- Video on the Seller Profile page
 ---------------------------------------
 If you thought it was amazing to have banners on the seller profile page, then our new upgrade will make you feel extremely good.
 
@@ -283,11 +280,11 @@ Let’s know more about Multivendor Marketplace Seller Profile Video Feature.
 
 Seller Profile Page showing Video Banner:-
 
-![adawd](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/Seller-Profile-%E2%80%93-multivendor-marketplace-5-2.png)
+![adawd](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/Seller-Profile-%E2%80%93-multivendor-marketplace-5-2.png) -->
 
   
 
- Seller Rating Star Color
+ <!-- Seller Rating Star Color
 ---------------------------------------
 You can now select the **color of the rating star** given to your sellers in the Multivendor app from the “Seller Profile Page Settings” menu.
 
@@ -311,9 +308,9 @@ This upgraded feature of the Multivendor app will help the admin to select the b
 
 Once you set this from the “Seller Profile Page Settings” submenu, you can view it on the profile pages of your sellers.
 
-![dqDW](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/Screenshot11.png)
+![dqDW](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/Screenshot11.png) -->
 
- Display Seller's Store Logo Carousel on Homepage
+ <!-- Display Seller's Store Logo Carousel on Homepage
 -----------------------------------------
 You can now get an option to add a logo carousel to the home page of your store. For this, you need to follow the below-given steps:-
 
@@ -334,7 +331,7 @@ Wix backend>>Online Stores>>**Theme**\>>**Customize** Theme>>**Add** Section>>Se
 
 Now, the logos of all your seller's store will get displayed on the logo carousel of your home page.
 
-![Seller's Logo](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/final-1200x957.png)
+![Seller's Logo](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/final-1200x957.png) -->
 
 That's all!
 
