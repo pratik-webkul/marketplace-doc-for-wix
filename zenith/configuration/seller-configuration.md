@@ -335,7 +335,7 @@ Now, the logos of all your seller's store will get displayed on the logo carouse
 
 That's all!
 
- Mandatory Configurations for Sellers
+ <!-- Mandatory Configurations for Sellers
 ---------------------------------------------------------
 You can now restrict sellers to add products if the required details are not entered by the seller. These mandatory details include shipping details, payment details & seller's account details.
 
@@ -371,9 +371,9 @@ Please Note:- Before enabling these fields here, make sure that these fields are
 
   
 
-Thus, the sellers will be able to add products from their seller panels only after completing the above procedures (in case the admin has enabled these tabs & make these options mandatory).
+Thus, the sellers will be able to add products from their seller panels only after completing the above procedures (in case the admin has enabled these tabs & make these options mandatory). -->
 
- Customize Seller Login/Sign Up Page
+ <!-- Customize Seller Login/Sign Up Page
 ---------------------------------------------
 You can now edit the theme code of the seller login/sign up page. You can easily edit the theme template provided in the app and make the changes as per your requirements.
 
@@ -385,9 +385,9 @@ Now, select the custom page and click login or sign up page to edit the theme co
 
 ![Customise_Seller_pages_Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/ci7.webp)
 
-This way, you can edit the theme codes to make the changes in the seller login & sign up page.
+This way, you can edit the theme codes to make the changes in the seller login & sign up page. -->
 
- Re-approve Seller's Products
+ <!-- Re-approve Seller's Products
 -------------------------------------
 You can now re-approve the seller's products in case the seller has done any changes in the products from his/her seller panel.
 
@@ -404,9 +404,9 @@ You can either accept or deny the product re-approval request.
 
 ![Product-Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/reapproveadmin.webp)
 
-Keep following this blog of ours to know about all the recent updates.
+Keep following this blog of ours to know about all the recent updates. -->
 
- Advance Seller Feedback
+ <!-- Advance Seller Feedback
 ----------------------------------------------
 Now, the admin can define the points on which customers will give ratings to sellers on the seller profile page.
 
@@ -426,9 +426,8 @@ And on the seller profile page, it will be shown like the below image.
 
 ![Seller-Profile-–-Dipesh-Singh-Store1](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/02/Seller-Profile-%E2%80%93-Dipesh-Singh-Store1-1200x608.png)
 
-**Note:-  
-**The admin can create maximum 5 options or points for the star rating.  
-This feature is available for theme 1 and theme 4 only.
+**Note:- The admin can create maximum 5 options or points for the star rating.  
+This feature is available for theme 1 and theme 4 only. -->
 
  Seller's "Created Date" and "Last Login" dates on the Seller Edit Page
 ---------------------------------------
@@ -436,7 +435,7 @@ Now, the Admin can see the Seller's "Created Date" and "Last Login" date on the 
 
 ![Seller Edit Page](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/ci8.webp)
 
- **Sync Seller data to Wix MetaObjects**
+ <!-- **Sync Seller data to Wix MetaObjects**
 ------------------------------------
 Admins can now easily sync seller data directly into Wix using metaobjects.
 
@@ -458,7 +457,8 @@ Where to View Synced Seller Data in Wix:
 After syncing, the admin can view seller data by navigating to:  
 **Wix dashboard>>Content>>Metaobject>>Seller**
 
-![Seller data](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/sellerdata2-1200x569.webp)
+![Seller data](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/sellerdata2-1200x569.webp) -->
+
 ### SCHEDULE DEMO
 
 [Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
