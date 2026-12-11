@@ -57,9 +57,9 @@ Check the box in front of Delivery Status to mark the order as delivered:
 
 The Seller can generate a shipping label from the **Additional Order Details** section only before he marks the order as delivered, after that he'll only be able to generate just the customer invoice.
 
-Multivendor Marketplace App has some shipping feature apps which will allow you to ship orders & generate shipping labels. Dropping them down:
+<!-- Multivendor Marketplace App has some shipping feature apps which will allow you to ship orders & generate shipping labels. Dropping them down: -->
 
-ShipStation
+<!-- ShipStation
 -----------
 
 **[ShipStation](https://www.shipstation.com/)** is a web-based, multi-carrier shipping solution for ecommerce retailers. Designed to streamline the fulfillment process.
@@ -89,14 +89,14 @@ Using this featured app, the merchants can enable shipment through **FedEx**. M
 Ecom Express
 ------------
 
-his feature will help both the admin and the seller to manage the fulfillment in the best possible way. Once the customer places an order, the seller can directly fulfill it from the backend with the help of the Ecom Express Shipping feature. [Know More.](/zenith/featured-app/shipping/ecom-express-shipping)
+This feature will help both the admin and the seller to manage the fulfillment in the best possible way. Once the customer places an order, the seller can directly fulfill it from the backend with the help of the Ecom Express Shipping feature. [Know More.](/zenith/featured-app/shipping/ecom-express-shipping) -->
 <!-- 
 **USPS Shipping**
 -----------------
 
 The Admin can allow his sellers to ship their products using USPS and can allow them to generate shipping labels automatically using Stamps.com Integrationonce the order gets fulfilled. [Know More](https://webkul.com/blog/wix-multivendor-marketplace-usps-shipping-new-theme/). -->
 
-**Canada Post Shipping**
+<!-- **Canada Post Shipping**
 ------------------------
 
 Admin can allow his sellers of Canada to ship their products worldwide and also generate a “shipping label” from their panel. [Know More](/zenith/featured-app/shipping/canada-post-shipping).
@@ -109,12 +109,16 @@ The Admin can let his sellers ship the orders via Australia post shipping method
 **AirSpeed Shipping**
 ---------------------
 
-Using this featured app, Both the admin and sellers can notify the courier about the customer’s order from their respective panels. Also, Sellers will manage fulfillment and can generate shipping labels for fulfilled orders. [Know More](/zenith/featured-app/shipping/air-speed-shipping).
+Using this featured app, Both the admin and sellers can notify the courier about the customer’s order from their respective panels. Also, Sellers will manage fulfillment and can generate shipping labels for fulfilled orders. [Know More](/zenith/featured-app/shipping/air-speed-shipping). -->
 
 CASE: II
 --------
 
 **Admin doesn't want the Sellers to fulfill their orders, instead, he will fulfill the orders by himself.**
+
+To configure this in the MultiVendor Marketplace app, the Admin needs to visit his MultiVendor Marketplace Admin Panel > Configuration > Seller Configuration and Disable this configuration.
+
+![Configuration Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/allowsellertoflfillitem.webp)
 
 Now, the seller will not get any option to fulfill the order (as shown in the image below) whenever a customer places an order.
 
@@ -124,23 +128,23 @@ MultiVendor Marketplace Seller Panel > Orders > Order Listing > View:
 
 The seller can only generate a customer invoice from the Order Details section.
 
-Coming to the Admin end, he can fulfill the order from Wix backend.
+Coming to the Admin end, they can fulfill the order from Wix backend.
 
-Wix Backend > Orders > All Orders > Click on the order ID:
+Wix Backend > Sales > Orders > Click on the order ID:
 
-![multivendor marketplace 4 Orders Wix](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Orders-Wix.png)
+![multivendor marketplace 4 Orders Wix](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Orders-Shopify.png)
 
 On this page, the Admin will capture the payment & mark the order as fulfilled.
 
-![multivendor marketplace 4 Orders 1038 Wix](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Orders-1038-Wix.png)
+![multivendor marketplace 4 Orders 1038 Wix](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Orders-1038-Shopify.png)
 
 After clicking on the 'Mark as fulfilled' button, the Admin needs to enter the tracking number & shipping carrier. These are optional fields.
 
 If the Admin is using a carrier other than Wix Shipping, then he needs to enter the tracking number given by his shipping provider. The tracking URL will appear in the customer's shipping confirmation and shipping update emails.
 
-To send the shipping information to your customers right after the fulfillment, check the 'Send shipment details to your customers now' option.
+To send the shipping information to your customers right after the fulfillment, clik on the 'Send Shipping confirmation email' option.
 
-![multivendor marketplace 4 Fulfillment Wix](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Fulfillment-Wix.png)
+![multivendor marketplace 4 Fulfillment Wix](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Fulfillment-Shopify.png)
 
 The fulfillment details will auto-update on both Admin & Seller Panel.
 
