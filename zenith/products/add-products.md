@@ -48,7 +48,7 @@ Go to the Product Listing & get the option to **Add Products**. All the added pr
 *   Choose products that you want to sell i.e. **Normal** (Physical) or [Digital product](/zenith/products/digital-products.html).
 *   Enter seller **email** ID i.e. the seller to whom you want to assign the product.
 *   Write an appropriate **title** of the product.
-*   Enter product **type**, **description**, product **tags**, [policies](/zenith/products/product-policy.html).
+*   Enter product **type**, **description**, product **tags**.
 *   Upload upto 10 images at a time for your product.
 *   You can easily replace the product name with the product ID in the **Product Title** and **Product Handle** from the **Product Configuration** section under the **Configuration** menu.
 

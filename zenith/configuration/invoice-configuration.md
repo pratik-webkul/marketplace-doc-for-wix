@@ -22,7 +22,7 @@ Seller Bulk Invoice: Seller can generate the invoices in bulk from the Order Lis
 
 So let's understand its workflow:-
 
- Invoice configuration
+ <!-- Invoice configuration
 ---------------------
 Firstly visit the "Invoice Configuration" section of the app and from here admin can configure the order invoices of his/her store.
 
@@ -122,7 +122,7 @@ Here you can select multiple countries and add VAT as per your requirement.
 
 On the same page, you will get the list of added countries and the VAT, also you can edit and delete via the action button.
 
-![mv-9](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/vatlist.webp)
+![mv-9](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/vatlist.webp) -->
 
  ADMIN PANEL
 -----------------

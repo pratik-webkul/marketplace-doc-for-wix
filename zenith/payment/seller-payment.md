@@ -73,7 +73,7 @@ Seller end of Multivendor Marketplace app->> Profile->> Payment details->> Here 
 The admin can edit or change the payment methods that the sellers add from their respective panels.
 
  HOW ADMIN PAYS TO SELLERS:
-----------------
+----------------------------
 To proceed, the admin first needs to select the seller payment type based on how they wish to pay the seller.
 
 They can either choose to pay the total amount at once or, alternatively, opt for an order-wise payment method.
@@ -195,11 +195,11 @@ A pop-up will appear, allowing the admin to choose a payment method and proceed 
 
  **AUTO PAY**
 -----------------
-In the multivendor marketplace app, we have three automatic payment methods:
+In the multivendor marketplace app, we have two automatic payment methods:
 
-*   **Stripe Connect payment gateway**: This is an add-on to the marketplace.  
+<!-- *   **Stripe Connect payment gateway**: This is an add-on to the marketplace.  
     After the customer pays the amount for the order, the amount will go to the respective Seller and Admin account directly, as per the share configured on the basis of commission.  
-    Both the admin & seller need to have their respective Stripe accounts. [Know more](/zenith/payment/stripe).
+    Both the admin & seller need to have their respective Stripe accounts. [Know more](/zenith/payment/stripe). -->
 
 *   **PayPal Payout**: This is an inbuilt feature in the marketplace app.  
     This feature lets your sellers automatically receive their total earnings once they mark the order as delivered/fulfilled. [Know more](/zenith/payment/paypal).

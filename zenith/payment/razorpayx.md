@@ -35,7 +35,7 @@ Admin will get a pop-up for Admin RazorpayX Configuration
 
 You need to fill in this information and then save only then you would be able to "Enable" the razor payx on your Multivendor app.
 
-If you enable the Razor PayX without providing the details then Seller won't be able to add their Razor PayX method at their Seller panel.
+**Note:** If you enable the Razor PayX without providing the details then Seller won't be able to add their Razor PayX method at their Seller panel.
 
  Auto Pay Configuration
 -----------

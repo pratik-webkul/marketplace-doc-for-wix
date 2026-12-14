@@ -87,21 +87,21 @@ To enable this:
 
 ---
 
-  Variant-wise Commission
+  <!-- Variant-wise Commission
 ---------------------------
 Commission can be applied at the **variant level** by navigating to:
 `Products > Product Listing > Edit Product > Edit Variant`
 
-Set the commission on individual variants as needed.
+Set the commission on individual variants as needed. -->
 
 ---
 
-  Seller Panel – Commission Listing
+  <!-- Seller Panel – Commission Listing
 ------------------------
 Sellers can view commissions for each order from:  
 **Seller Panel > Orders > Commission Listing**
 
-![Seller Commission View](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/commi2.webp)
+![Seller Commission View](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/commi2.webp) -->
 
 ---
  Monthly Sales-Based Commission (Slab-Wise Commission)
@@ -175,7 +175,7 @@ This process continues **until the monthly cycle ends**, after which the calcula
 
 ---
 
-## Seller Panel Visibility
+<!-- ## Seller Panel Visibility
 
 Sellers can view the following details:
 
@@ -187,7 +187,7 @@ This information is available in:
 
 **Seller Panel → Orders → Commission Listing**
 
-As the seller’s **total earnings increase during the cycle**, the commission percentage will **automatically adjust according to the defined slab structure**.
+As the seller’s **total earnings increase during the cycle**, the commission percentage will **automatically adjust according to the defined slab structure**. -->
 
 ---
 

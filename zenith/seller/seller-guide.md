@@ -39,13 +39,13 @@ There are certain steps that the seller needs to follow :
 
  Seller Login/Sign up:
 ---------------
-**Note**: [Google Recaptcha](/zenith/configuration/configuration-updates.html#google-recaptcha-configuration) will be mandatory for Seller Signup after **24th September 2022.**
+<!-- **Note**: [Google Recaptcha](/zenith/configuration/configuration-updates.html#google-recaptcha-configuration) will be mandatory for Seller Signup after **24th September 2022.** -->
 
 The seller/vendor needs to sign up on the store or log in to access the account.
 
 The seller will be provided a URL from the admin, which you can use to signup/login. Or sellers can do it from the link on the admin Wix store.
 
-This the signup/login page for the seller.
+This is the signup/login page for the seller.
 
 ![Seller Guide](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/sellerlogsign.webp)
 
@@ -63,7 +63,7 @@ This is the view of the seller dashboard once the seller has successfully logged
 
 The seller can have an idea of the products, orders, commission (admin share in the order), etc by just looking at the dashboard.
 
- configuration
+ <!-- configuration
 --------------
 The Seller can manage the invoice and all the other configuration (if enabled from the admin).
 
@@ -71,7 +71,7 @@ Here is the screenshot of the invoice configuration that will be sent from the s
 
 ![Seller Guide Invoice](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellerconfiguration.webp)
 
-This way seller can manage the invoice.
+This way seller can manage the invoice. -->
 
  Products
 ----------------
@@ -91,11 +91,11 @@ In case you have selected "digital product" to be added then the form will diffe
 
 This is how you add a new product.
 
-We have another menu here: Products > Smart Collections: A list of all the automated/smart collections made at Wix end.
+<!-- We have another menu here: Products > Smart Collections: A list of all the automated/smart collections made at Wix end.
 
-![Smart Collection • Multivendor MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellersmartcollection.webp)
+![Smart Collection • Multivendor MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellersmartcollection.webp) -->
 
- orders
+ Orders
 -------------
 A seller can view and can manage all the order from the "orders" menu under order listing :
 
@@ -113,9 +113,9 @@ Orders > Payment Received: A list of all the payments received by the seller wit
 
 ![Payment Receive Seller • Multivendor MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellerorderpayment.webp)
 
-Orders > Commission Listing: A list of all the admin commissions on his orders:
+<!-- Orders > Commission Listing: A list of all the admin commissions on his orders:
 
-![Commissions Seller • Multivendor MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellercommission.webp)
+![Commissions Seller • Multivendor MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellercommission.webp) -->
 
  Profile
 ----------------

@@ -25,7 +25,7 @@ Upload videos:
 
 ![screenshot-sp-seller.webkul.com-2021.07.09-15_36_31](https://cdnblog.webkul.com/blog/wp-content/uploads/2021/07/screenshot-sp-seller.webkul.com-2021.07.09-15_36_31-1200x549.png) -->
 
- Add Product Origin Country/HSN code to the Product Description
+ <!-- Add Product Origin Country/HSN code to the Product Description
 ------------------------------------
 The admin can allow sellers to add the country of their product origin to the description page. Visit **Multivendor Admin Panel** > **Configuration** > **Product Configuration**:
 
@@ -45,9 +45,9 @@ This is how it will look on the storefront:
 
 ![image-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/11/image-2.png)
 
-**Note**: For existing products, you need to once save them to display this information on the frontend. Also, note that once the product is added, this can't be updated.
+**Note**: For existing products, you need to once save them to display this information on the frontend. Also, note that once the product is added, this can't be updated. -->
 
- ALLOW SELLER TO ADD COST PRICE
+ <!-- ALLOW SELLER TO ADD COST PRICE
 ---------------------------------
 Now, the admin can allow the seller to add the cost price which is the original product price.
 
@@ -61,7 +61,7 @@ Go to Admin panel >> Configurations >> product configuration >> Enable " ALLOW S
 
 Now, when the seller will add products from his panel then he will have an option to add the cost price which should be less than the sales price.
 
-![Add-Product-Seller-•-Multivendor-MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/costpriceseller.webp)
+![Add-Product-Seller-•-Multivendor-MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/costpriceseller.webp) -->
 
 Hide Product Tag Field
 -----------------------------
@@ -246,7 +246,7 @@ This is how they will look on the add product page (both admin & seller end):
 
 ![image-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/08/image-2-1200x584.png) -->
 
- Product Re-Approve feature
+ <!-- Product Re-Approve feature
 -----------------------------------
 Now, once a seller edits a product, the admin can approve/disapprove the updates before they become live on the storefront.
 
@@ -268,9 +268,9 @@ If the admin disapproves, he need to mention a reason for the same:
 
 Once approved, the product updates will become live on the storefront.
 
-**NOTE**: In case the admin saves the product after going on the edit product page, the product will get approved.
+**NOTE**: In case the admin saves the product after going on the edit product page, the product will get approved. -->
 
-Product Update by CSV
+<!-- Product Update by CSV
 ---------------------------------------
 Now, the admin/sellers can edit products in bulk. All you have to do is visit **Multivendor Admin Panel** > **Products** > **Product Listing** > **More Actions** \> **Add product via CSV**
 
@@ -308,9 +308,9 @@ Agar aap chaho to main poore Markdown content mein ye alt texts directly replace
 
 ek sath kro poore doc m 
 
-Bilkul — poore document ko ek saath, main headings ko hi index-worthy rakhte hue aur sabhi images ke descriptive alt text ke saath:
+Bilkul — poore document ko ek saath, main headings ko hi index-worthy rakhte hue aur sabhi images ke descriptive alt text ke saath: -->
 
-# Product Type-Based Access Restriction
+<!-- # Product Type-Based Access Restriction
 
 The **Product Type-Based Access Restriction** feature allows the admin to restrict which product types sellers can use while creating or managing products. Sellers can also apply similar restrictions to their staff members.
 
@@ -401,11 +401,10 @@ Once enabled:
 
 Sellers will not be able to delete the entire product.
 Sellers will be allowed to delete individual variants from the product.
-If a product has only one variant, the seller will not be allowed to delete that variant, as deleting the only variant would effectively remove the entire product.
-isko bhi kro
+If a product has only one variant, the seller will not be allowed to delete that variant, as deleting the only variant would effectively remove the entire product. -->
 
 
-## Allow Seller to Delete Variants
+<!-- ## Allow Seller to Delete Variants
 
 A new configuration has been introduced to provide sellers with control over deleting individual product variants.
 
@@ -417,9 +416,9 @@ Once enabled:
 
 - Sellers will **not** be able to delete the entire product.
 - Sellers will be allowed to **delete individual variants** from the product.
-- If a product has only **one variant**, the seller will **not** be allowed to delete that variant, as deleting the only variant would effectively remove the entire product.
+- If a product has only **one variant**, the seller will **not** be allowed to delete that variant, as deleting the only variant would effectively remove the entire product. -->
 
-ALLOW SELLERS TO SET THE PRODUCT PRICE TO ZERO
+<!-- ALLOW SELLERS TO SET THE PRODUCT PRICE TO ZERO
 -------------------------------
 The admin can allow his/her sellers to create products with product price being zero.
 
@@ -429,9 +428,9 @@ In that case, the product will become a free product. You can configure it by vi
 
 **Note**: No commission will be calculated on free product and if you have set fixed commission, this feature won't work with Display Sales Price.
 
-Also, this feature will only work if you have set fixed commission and not % or anything else.
+Also, this feature will only work if you have set fixed commission and not % or anything else. -->
 
-ALLOW SELLER TO SET MINIMUM PURCHASE QUANTITY PER PRODUCT
+<!-- ALLOW SELLER TO SET MINIMUM PURCHASE QUANTITY PER PRODUCT
 --------------------------------
 From this option, you can allow the seller to set a minimum purchase quantity for products.
 
@@ -447,9 +446,9 @@ Now, while adding products to the marketplace (admin panel or seller panel), you
 
 ![Add-Product-Admin-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/mpq.webp)
 
-[Know in-depth:](/zenith/configuration/minimum-purchase-quantity)
+[Know in-depth:](/zenith/configuration/minimum-purchase-quantity) -->
 
-WIX-MULTIVENDOR PRODUCT SYNC
+<!-- WIX-MULTIVENDOR PRODUCT SYNC
 --------------------------------------------
 If you make any changes to your products from Wix end, you need to sync the products each time with the app to reflect the updates made at the multivendor end too.
 
@@ -469,17 +468,17 @@ Now, on the redirected page, click on **more actions** \> **sync product**. Refe
 
 Go to **multivendor admin panel** > **products** > **product listing** > select the products you want to sync > from **bulk action**, click on **sync selected**.
 
-![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/adminsync.webp)
+![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/adminsync.webp) -->
 
- Sync Orders Updates
+ <!-- Sync Orders Updates
 ----------------------------------
 When an item is purchased from your Wix store, the inventory will only be synced with the app if the item is assigned to any seller registered on your marketplace.
 
 Now, to fetch orders into the app, you need to click the Sync Orders button and sync your Wix orders with the app.
 
-![Orders-Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/ordersync-scaled.webp)
+![Orders-Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/ordersync-scaled.webp) -->
 
- PRODUCT TYPE, PRODUCT TAG & COLLECTION AT SELLER PANEL
+ <!-- PRODUCT TYPE, PRODUCT TAG & COLLECTION AT SELLER PANEL
 ----------------------------------
 Now, the sellers have the following menus in their multivendor seller panel: Product Type, Product Tag & Collections.
 
@@ -491,7 +490,7 @@ Moreover, sellers will also have an option to **export** product tags, types &
 
 ![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/exportcollection.webp)
 
-Example: Multivendor Seller Panel > Products > Collections
+Example: Multivendor Seller Panel > Products > Collections -->
 
  EDIT IMAGE ALT TEXT
 -------------------------------
@@ -537,7 +536,7 @@ Click on Product Form Customization from the main menu of the app and select th
 
 ![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/productform-1-scaled.webp)
 
-## How to Make Shipping Method Selection Mandatory for Sellers
+<!-- ## How to Make Shipping Method Selection Mandatory for Sellers
 
 The Multivendor Marketplace app allows the admin to make shipping method selection mandatory for sellers when adding or editing products. This ensures that sellers select the required shipping method before saving a product.
 
@@ -564,9 +563,9 @@ Once this setting is enabled, sellers must select a shipping method while adding
 
 - **When disabled:** Selecting a shipping method is optional, allowing sellers to save products without selecting one.
 
-This configuration helps the admin ensure that sellers provide the required shipping information for their products before saving them.
+This configuration helps the admin ensure that sellers provide the required shipping information for their products before saving them. -->
 
- HIDE/SHOW PRODUCT IMAGES IN PRODUCT LISTING
+ <!-- HIDE/SHOW PRODUCT IMAGES IN PRODUCT LISTING
 ---------------------------------
 You can now hide/show the product images in the product listing section by enabling/disabling the below configuration from the product configuration section.
 
@@ -588,7 +587,7 @@ This is how the Admin and Seller Panel will look after the configuration is disa
 
 ![Product-_-Admin-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/admin-scaled.webp)
 
-![Product-_-Seller-•-Multivendor-MarketPlace-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/seller-scaled.webp)
+![Product-_-Seller-•-Multivendor-MarketPlace-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/seller-scaled.webp) -->
 
  EXPORT PRODUCT DETAILS AT SELLER PANEL
 -----------------------
@@ -598,7 +597,7 @@ Multivendor Marketplace App Seller Panel>>Products>>Product listing:
 
 ![Product-_-Seller-•-Multivendor-MarketPlace-5](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/export-scaled.webp)
 
- PRODUCT PRICE ROUND OFF
+ <!-- PRODUCT PRICE ROUND OFF
 -----------------------------
 Product price round-off will help the admin to replace a product price number with an approximate value that has decimal value representation. For example, replacing $23.883 with $23.88.
 
@@ -613,9 +612,9 @@ then decimal numbers like 22.673 round off to 22.7, 23.889 round off to 23.9
 ![round-off-](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/priceroundoff-scaled.webp)
 
 NOTE:  
-Product price round-off will be applied on product price, its compare at price, variant price, and its compare at price.
+Product price round-off will be applied on product price, its compare at price, variant price, and its compare at price. -->
 
- Product Price Round-Off Configuration
+ <!-- Product Price Round-Off Configuration
 ------------
 The Product Price Round-Off feature helps the admin replace product prices with an approximate value by controlling how decimal values are displayed across the marketplace.
 
@@ -629,10 +628,10 @@ When the Product Price Round-Off feature is enabled, a dropdown appears that all
 
 After selecting the desired round-off option, click the SAVE button to apply the changes.
 
-The selected option will be applied across the entire Multivendor Marketplace application, ensuring consistent price representation for product prices, orders, invoices, and other related areas throughout the platform.
+The selected option will be applied across the entire Multivendor Marketplace application, ensuring consistent price representation for product prices, orders, invoices, and other related areas throughout the platform. -->
 
 
- Product Variant Inventory Listings
+ <!-- Product Variant Inventory Listings
 -----------------------------
 When a customer purchases a product variant, the sold variant is listed in the Variant Inventory section of both the Admin and Seller panels.
 
@@ -648,9 +647,9 @@ Admins can easily manage inventory by filtering the product variant inventory li
 
 Seller Panel:
 
-![Variant Seller](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellervar-scaled.webp)
+![Variant Seller](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellervar-scaled.webp) -->
 
- Manage products as Draft Product
+ <!-- Manage products as Draft Product
 ----------------------------------
 **Introducing the Draft Feature for Sellers!**  
   
@@ -676,9 +675,9 @@ We’ve made the workflow even smoother! If the **"Auto Approve Product"** setti
 
 sellers can now **directly approve their own draft products** without waiting for manual approval.
 
-![draft-product](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/draftenable-scaled.webp)
+![draft-product](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/draftenable-scaled.webp) -->
 
- MVM Admin & Seller Draft product Reflected in Wix's draft product List
+ <!-- MVM Admin & Seller Draft product Reflected in Wix's draft product List
 --------------------------
 ![draft1](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/draftwix.webp)
 
@@ -698,9 +697,9 @@ Both MVM admin and seller panels now include a **Preview** **button** for draft 
 
 ![draft3](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/draftcsv-scaled.webp)
 
-Now, Products uploaded via CSV by both sellers and admins have option to select product status either as **Draft** status or Active Status.
+Now, Products uploaded via CSV by both sellers and admins have option to select product status either as **Draft** status or Active Status. -->
 
- Future Publish for Draft Products
+ <!-- Future Publish for Draft Products
 ---------------
 We have added a new option for draft products that allows the admin and seller to set a future publish date.
 
@@ -716,10 +715,10 @@ Also, please note that the Publish Date field will appear for draft products onl
 
 You can do this by navigating to the Multivendor Admin Panel >> Configuration >> Product Configuration.
 
-![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/draftt.webp)
+![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/draftt.webp) -->
 
 
-## Change an Active Product to Draft
+<!-- ## Change an Active Product to Draft
 
 Sellers can now change an active product's status back to **Draft** from the Seller Panel.
 
@@ -732,9 +731,9 @@ Once both configurations are enabled, sellers can change their active products t
 
 ![Change Active Product to Draft](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/draftproduct.webp)
 
-![Draft Product Configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/draftstatus.webp)
+![Draft Product Configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/draftstatus.webp) -->
 
-**Wix Taxonomy category added to the product form**
+<!-- **Wix Taxonomy category added to the product form**
 ------------------------------------------
 We've added a new option to the Product form: Wix Taxonomy Category, making product categorization easier and more accurate.
 
@@ -756,7 +755,7 @@ Additionally, this option has been added to **Dual Sync**.
 
 If the admin wants to sync product categories from **Wix to Multivendor**, they can go to the **Dual Sync** section and select **Product Taxonomy Category** for syncing.
 
-![Dual sync](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/dualsyncproducttax.webp)
+![Dual sync](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/dualsyncproducttax.webp) -->
 
 **Separate filters "Filter By" & "Search By" at Product Listing**
 ---------------------
@@ -774,7 +773,7 @@ Both the filter and search functionalities also work independently.
 
 However, admins and sellers can conveniently search using the “Search by” option.
 
- Product Activity Log
+ <!-- Product Activity Log
 -----------------
 We have introduced a new feature in the **Multivendor app** within the **Zenith theme**. Admins can now track detailed **product-related activity logs**, including:
 
@@ -791,7 +790,8 @@ To access the product activity logs, follow the steps below:
 2. Navigate to **Products**
 3. Click on **Activity Logs**
 
-![Product Activity Logs](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/listing.webp)
+![Product Activity Logs](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/listing.webp) -->
+
 ### SCHEDULE DEMO
 
 [Click here to Schedule the demo of Multivendor marketplace App for Wix ](https://webkul.bookingcommerce.com/en/wixsupport)
