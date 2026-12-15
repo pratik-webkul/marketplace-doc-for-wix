@@ -20,9 +20,9 @@ Let's dig deeper & follow the steps:-
 
  Add Seller Terms & Conditions
 --------------------
-The first & foremost step is to add terms & conditions from the admin panel of the Multi-vendor app.
+<!-- The first step is to add terms & conditions from the admin panel of the Multi-vendor app. -->
 
-Go to admin panel>>Click the three-dots (upper right corner of the admin dashboard). Now, click the **Terms & Conditions menu** in the drop-down.
+Go to Admin panel, in the menu section at the bottom you will find the **Terms & Conditions** menu. Now, click on the **Terms & Conditions**.
 
 ![seller terms & conditions ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/1780478127102.webp)
 

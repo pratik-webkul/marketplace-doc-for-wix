@@ -62,7 +62,7 @@ By default, merchants usually bear these charges. But with the Sales Price and T
 
 ---
 
-## 3. Enabling Sales Price Configuration
+<!-- ## 3. Enabling Sales Price Configuration
 
 **Steps:**
 
@@ -90,9 +90,9 @@ Let’s say:
 
 ![Handling Charges](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/priceddetails.webp)
 
----
+--- -->
 
-## 4. Manage Transaction Charges on Orders
+## 3. Manage Transaction Charges on Orders
 
 You can define whether the admin or the seller will bear the transaction charge on every order.
 
@@ -125,9 +125,9 @@ Suppose:
 - If Sales Price is ON, admin bears transaction charge.  
 - If Sales Price is OFF, you can assign it to seller/admin based on product/seller/order.
 
----
+<!-- --- -->
 
-## 5. Managing Discounts on Orders
+<!-- ## 5. Managing Discounts on Orders
 
 Discounts can affect seller earnings and admin commissions. You can configure how discounts are applied and who bears them.
 
@@ -171,20 +171,20 @@ By selecting the "No One" option, the admin ensures that both the commission and
 
 This simplifies calculations and keeps things consistent.
 
-![no one](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/discountchargesnoone.webp)
+![no one](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/discountchargesnoone.webp) -->
 
----
+<!-- --- -->
 
-### Wallet App Compatibility
+<!-- ### Wallet App Compatibility
 
 The [Wallet Management App](https://apps.wix.com/wallet-management) is compatible with this discount flow. Discounts given through wallet will reflect in seller/customer invoices.
 
 **Important:**  
-If you've saved older invoice templates, reset or [request support](https://webkul.uvdesk.com/en/customer/login) to display "Pay via Wallet" properly.
+If you've saved older invoice templates, reset or [request support](https://webkul.uvdesk.com/en/customer/login) to display "Pay via Wallet" properly. -->
 
 ---
 
-## 6. Seller Total Due Earning
+## 4. Seller Total Due Earning
 
 Admins can configure when seller earnings are added to the Total Due Amount.
 

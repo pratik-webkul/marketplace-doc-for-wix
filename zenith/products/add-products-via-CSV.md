@@ -139,7 +139,7 @@ Seller Panel-Upload Product in Bulk
 Make sure that the required fields in the CSV file cannot be empty.
 
  Mistake 7: Restricted Product Type, Tag & Collection!
-------------------------------------
+--------------------------------------------------------------
 In some cases, you may find a CSV error showing a message something like "**Product Type is restricted**".
 
 This error arises if the admin restricts the product type in the app & the sellers are adding types other than those restricted types in the product CSV file.
@@ -164,7 +164,7 @@ Thus, the sellers will be adding only those tags, types & collections to product
 
 ![Restriction Configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/sdferdgfreg.webp)
 
-## Restrict Collection Based On Product Type
+<!-- ## Restrict Collection Based On Product Type
 
 Now, the Admins can restrict collections based on the Product Type when products are added via CSV.
 
@@ -178,10 +178,11 @@ Then, while filling in the CSV, the seller or admin must select the correct coll
 
 If the correct collection is not selected, an error will be shown during CSV validation.
 
-Note: The Admin will need to enable the Restrict collection in order to add collection in the multivendor app.
+Note: The Admin will need to enable the Restrict collection in order to add collection in the multivendor app. -->
 
 
-### Add Product Description in One Line
+## Add Product Description in One Line
+
 
 NOTE:- The Product description of an item **should not** be added in multiple lines. To use more than one line, You need to use HTML tags.
 
@@ -196,7 +197,7 @@ No replacement for this product, 1-month warranty.
 </p>
 ```
 
-## New Configuration: Ignore Blank Columns from CSV
+<!-- ## New Configuration: Ignore Blank Columns from CSV
 
 We have introduced a new configuration, **"Ignore Blank Columns from CSV"**, under Product Configuration to make bulk product updates more flexible and efficient.
 
@@ -209,7 +210,7 @@ When this configuration is enabled, sellers can update products using a CSV file
 - If a column is left blank in the CSV file, the existing value for that product field will remain unchanged.
 - If a column contains data, the corresponding product field will be updated with the new value.
 
-This enhancement helps sellers manage product updates more efficiently while ensuring that existing product data remains intact when corresponding CSV columns are left blank.
+This enhancement helps sellers manage product updates more efficiently while ensuring that existing product data remains intact when corresponding CSV columns are left blank. -->
 
 ### Conclusion
 
@@ -225,7 +226,7 @@ To successfully validate and upload the CSV file in the Multi-vendor Marketplace
 
 \-Check the columns & fields in the CSV files in case you have **restricted product tags**, **product types** & **collections** in the app.
 
-\-Modify your CSV file once you add any **custom fields** in the app.
+<!-- \-Modify your CSV file once you add any **custom fields** in the app. -->
 
 > **In Short**  
 > **Keep updating Your Product CSV file in the app even if you make a small change in the Product Configuration.**

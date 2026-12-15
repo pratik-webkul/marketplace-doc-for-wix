@@ -336,7 +336,7 @@ markdown: {
             // { text: 'Seller policy', link: '/zenith/seller/advanced-seller-policy' },
             // { text: 'Seller navigation', link: '/zenith/seller/seller-navigation' },
             { text: 'Seller terms and conditions', link: '/zenith/seller/seller-terms-and-conditions' },
-            { text: 'Seller URL customisation', link: '/zenith/seller/seller-URL-customisation' }
+            // { text: 'Seller URL customisation', link: '/zenith/seller/seller-URL-customisation' }
             // { text: 'Seller Updates', link: '/zenith/seller/seller-updates' } 
 
           ]
