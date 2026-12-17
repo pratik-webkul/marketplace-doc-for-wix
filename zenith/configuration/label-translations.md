@@ -18,28 +18,30 @@ So now you can get the labels changed as per your requirement and also in your c
 
  How to Perform Label translation
 ----------------
-![Multivendor Marketplace for Wix: Label Translations](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/1labletrans.webp)
+You can do it from the **Mulitvendor Marketplace Admin Panel >> Translation** Section.
+
+![Multivendor Marketplace for Wix: Label Translations](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/translation.webp)
 
  Label Translation for add Product form
 ----------------
 Here you can rename the label of add product form. Also, you can choose different pages from the drop-down as shown in the screenshot.
 
-![Multivendor Marketplace for Wix: Label Translations](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/2labletrans.webp)
+![Multivendor Marketplace for Wix: Label Translations](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/labeltranslation.webp)
 
- For Payment Detail
+ <!-- For Payment Detail
 ------------
 Payment Labels translation, here you can rename the label of payment details. Also, you can choose different pages:
 
 *   Payment Details
 *   Payment Received
 
-![Multivendor Marketplace for Wix: Label Translations](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/3labletrans.webp)
+![Multivendor Marketplace for Wix: Label Translations](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/3labletrans.webp) -->
 
  Select different pages to change Labels
 --------------
 Lastly, from the below screen you can see how you can select different pages whose label you want to translate.
 
-![Multivendor Marketplace for Wix: Label Translations](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/4labletrans.webp)
+![Multivendor Marketplace for Wix: Label Translations](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/alltranslation.webp)
 
 
 ### SCHEDULE DEMO

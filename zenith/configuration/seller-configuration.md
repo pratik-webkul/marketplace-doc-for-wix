@@ -11,7 +11,7 @@ In this section of the blog, you’ll find everything related to seller configur
 
 From here, you can allow your sellers to fulfill items, enable the option to auto-approve the added sellers, allow sellers to view customers' details and much more.
 
-![ seller configuration Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellerconfig-scaled.webp)
+![ seller configuration Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/sellerconfig-1.webp)
 
 This Guide is dedicated to letting you aware of all the new Seller menu of the [Multi-Vendor Marketplace App for Wix](https://www.wix.com/app-market/multi-vendor-marketplace). 
 
@@ -210,7 +210,7 @@ For this, visit Multivendor Admin Panel > Sellers > Seller Listing > Edit Seller
 ------------------------------
 Much more informative dashboard showing Total Seller, Recent Orders and their fulfillment status and details of Total sales.
 
-![adwdwaw](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellerdashboard.webp)
+![adwdwaw](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/sellerdashboard.webp)
 
  <!-- Restrict Seller Signup
 ------------------------------
@@ -433,7 +433,7 @@ This feature is available for theme 1 and theme 4 only. -->
 ---------------------------------------
 Now, the Admin can see the Seller's "Created Date" and "Last Login" date on the Seller Edit Page.
 
-![Seller Edit Page](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/ci8.webp)
+![Seller Edit Page](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/sellercreatedate.webp)
 
  <!-- **Sync Seller data to Wix MetaObjects**
 ------------------------------------

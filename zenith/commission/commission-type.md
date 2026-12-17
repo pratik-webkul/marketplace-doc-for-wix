@@ -38,11 +38,11 @@ SETTING UP GLOBAL COMMISSION
 ----------------------------
 To set up the global commission you need to visit the Commission section in the main menu of the multivendor marketplace app.
 
-Admin Panel>> Commissions->> Global commission settings->> Choose the commission type and enter the commission value->> Save
+Admin Panel>> Commissions->> Global commission settings->> Choose the commission calculation based On, commission type and enter the commission value->> Save
 
-![Multi Vendor Marketplace Commission ](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/comm3.webp)
+![Multi Vendor Marketplace Commission ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/globalcommission.webp)
 
-![Multi Vendor Marketplace Commission](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/comm4.webp)
+![Multi Vendor Marketplace Commission](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/globalcommissiontype.webp)
 
 ### Fixed Commission Example:-
 
@@ -88,11 +88,11 @@ So Vendor Share: USD 700 and Merchant Share: USD 300
 
 Admin Panel->>Commissions->>Seller commission settings->> Add commission to sellers>> Enter seller email, Choose the commission type and Enter commission value->> Save
 
-![Multi Vendor Marketplace Commission](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/comm5.webp)
+![Multi Vendor Marketplace Commission](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/sellercommission.webp)
 
-![Multi Vendor Marketplace Commission](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/comm1-1.webp)
+![Multi Vendor Marketplace Commission](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/addsellercommission.webp)
 
-![Multi Vendor Marketplace Commission](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/comm6.webp)
+![Multi Vendor Marketplace Commission](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/sellercommissiontype.webp)
 
 So this way you can set up the seller commission.
 

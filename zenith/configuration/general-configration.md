@@ -12,7 +12,7 @@ In this section of the blog, you’ll find everything related to the admin accou
 
 From here, the admin can enter the business email, <!--set the currency for the shop--> choose the weight unit for products, and much more.
 
-![General configuration Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/general.webp)
+![General configuration Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/configurationadmin.webp)
 
 To know about the **Configuration Updates**, [Kindly refer :](/zenith/configuration/configuration-updates)
 
@@ -142,13 +142,13 @@ You as an admin will now have the access to login seller dashboards directly fro
 Firstly, you need to enable the option from the **General Configuration** menu of the app.  
 Multi-vendor admin panel>>**Configuration**\>>**General Configuration**\>>Enable Option>>**Save** Changes.
 
-![DWQd](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/loginsellerconfig.webp)
+![DWQd](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/loginasseller.webp)
 
 Once enabled, visit the **Seller Listing** section and click the “**Login as Seller**” from the Action menu.
 
 Multi-vendor Admin Panel>>**Sellers**\>>**Seller Listing**\>>Click **Login as Seller** (Action menu).
 
-![DQDD](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/loginasseller.webp)
+![DQDD](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/adminloginseller.webp)
 
 Clicking this button, the seller will be redirected to the respective seller panel.
 

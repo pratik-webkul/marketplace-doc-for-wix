@@ -367,8 +367,8 @@ markdown: {
           collapsed: true,
           items: [
             { text: 'Order fulfillment', link: '/zenith/order/order-fulfillment' },
-            { text: 'Partial fulfillment', link: '/zenith/order/partial-fulfillment' },
-            { text: 'Order prepare status', link: '/zenith/order/order-prepare-status' },
+            // { text: 'Partial fulfillment', link: '/zenith/order/partial-fulfillment' },
+            // { text: 'Order prepare status', link: '/zenith/order/order-prepare-status' },
             // { text: 'Fraud analysis', link: '/zenith/order/fraud-analysis' },            
 
           ]

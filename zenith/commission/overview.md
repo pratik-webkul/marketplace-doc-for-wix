@@ -65,7 +65,7 @@ If commission is set to **10% + $20**, and the total order is $1400:
 ------------------------
 You can override the global settings for specific sellers from the **Seller Commission Settings** page in the app.
 
-![Seller Commission Settings](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/comm1.webp)
+![Seller Commission Settings](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/addsellercommission.webp)
 
 ---
 
@@ -119,7 +119,7 @@ This commission structure is applied **globally to all sellers** and **resets au
 3. Select the option **“Sales/Slab-Wise Commission”**.
 4. Click **Save**.
 
-![Enable Monthly Sales Commission](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/monthly-salescommission.webp)
+![Enable Monthly Sales Commission](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/salesslabwise.webp)
 
 Once enabled, the admin can define **commission slabs based on monthly total sales**.
 
@@ -135,7 +135,7 @@ For each slab, configure the following:
 - **Maximum Sales Amount**
 - **Commission Percentage**
 
-![Set Commission Slabs](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/set-slabs.webp)
+![Set Commission Slabs](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/salesslabwiserange.webp)
 
 ### Example Commission Structure
 
