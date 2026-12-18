@@ -56,7 +56,7 @@ Then the admin will be redirected to the Multivendor admin dashboard where the a
 
 Once you install the Multivendor app on your store you will be straightaway land to the home page of the Multivendor Marketplace app.
 
-![Home Page Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/08/dashboard-new-theme.webp)
+![Home Page Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/dashboard-scaled.webp)
 
 This is the view of the Home Page from where you can check all the recent updates of the app:
 
@@ -85,18 +85,18 @@ The menu functions the same way but there are changes in the positioning:
 
 The Admin dashboard is much more informative now. You can now check the Best Selling Product, Recent already RegisterSellers, Recent Order, etc., simply by looking at the dashboard.
 
-![Admin Dashboard Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/08/dashborad-newtheme-scaled.webp)
+![Admin Dashboard Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/dash-scaled.webp)
 
 ### Configuration
 
 With this, you can manage the Configuration of the App.
 
-![dashboard](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/08/configuration.webp)
+![dashboard](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/config.webp)
 
 **Instruction for Marketplace**
 ---------------------------------
 
-![Details Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/08/instruction-1-scaled.webp)
+![Details Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/instruction-scaled.webp)
 
 From here, the admin can view all the instructions provided for the configuration of the marketplace.
 
@@ -109,7 +109,7 @@ This includes information that relate to the Admin account.
 
 From here, the admin can enter the business email, set the currency for the shop, choose the weight unit for products, and much more.
 
-![General configuration Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/08/general-configuration-scaled.webp)
+![General configuration Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/general-scaled.webp)
 
 To know about the **Configuration Updates**, Kindly refer: [Click Here](/zenith/configuration/general-configration)
 
@@ -120,7 +120,7 @@ All the Product related configurations can be done from this menu.
 
 Here, you can provide an option to add/edit/delete the products to your sellers, you can enable the option to auto-approve your products, auto-enable the added products and much more.
 
-![product configuration Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/08/productconfig-scaled.webp)
+![product configuration Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/productconfig.webp)
 
 To know about the **Product Updates**, please refer: [Click Here](/zenith/configuration/product-configration)
 
@@ -131,7 +131,7 @@ All the Seller-related configuration can be done from this menu.
 
 From here, you can allow your sellers to fulfill items, enable the option to auto-approve the added sellers, allow sellers to view customers' details and much more.
 
-![ seller configuration Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/08/sellerconfig-scaled.webp)
+![ seller configuration Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/sellerconfigu-scaled.webp)
 
 To know about the **Seller Updates**, Kindly refer: [Click Here:](/zenith/configuration/seller-configuration)
 
@@ -142,7 +142,7 @@ All the configuration related to Orders can be done from here. You can make the 
 
 Also, you can enable the "Order Prepare Status" option to track the order preparation by the sellers and much more.
 
-![order configuration Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/08/orderconfig-scaled.webp)
+![order configuration Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/orderconfig-scaled.webp)
 
 To know more about the **Order-related Updates**, Kindly refer: [Click Here:](/zenith/upgraded-features/upgraded-features.html)
 
@@ -153,13 +153,13 @@ Admin will set up the Payment Methods for his sellers from here and the same pay
 
 You can also set the "Shipping cost" and "Taxes" the way you want to distribute these charges between you and your sellers.
 
-![payment ](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/08/seller-payment.webp)
+![payment ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/paymentdash-scaled.webp)
 
-![methods](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/08/sellerpayment-scaled.webp)
+![methods](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/paymentmethod.webp)
 
-![settings](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/08/sellerpaymentc-scaled.webp)
+![settings](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/paymentsetting.webp)
 
-![autopay](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/08/sellerpaymentconfig-scaled.webp)
+![autopay](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/autopaysetting.webp)
 
 Check the **Complete Payment Flow** of the Multi-vendor Marketplace App: [Click Here to know more about payment flow: ](/zenith/payment/seller-payment)
 
@@ -168,7 +168,7 @@ Check the **Complete Payment Flow** of the Multi-vendor Marketplace App: [Click 
 
 Also, you can restrict the Product Category, Total Order Commission & Total Order Amount to be displayed on the dashboard.
 
-![Restriction configuration Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/08/restrict-scaled.webp)
+![Restriction configuration Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/restrictconfig.webp)
 
 <!-- **Custom Fields**
 ------------------
@@ -211,14 +211,14 @@ You can check the **Video Guide** to know how the admin can add sellers on the m
 
 This will list all the Sellers that are registered with the Multivendor App. Admin can export the Seller Details. Admin can edit/disable the seller and can also add a new seller from this menu.
 
-![Adding Sellers Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/08/sellerlisting.webp)
+![Adding Sellers Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/sellerlist.webp)
  
 **Seller Form Settings**
 -------------------------
 
 Admin can manage the fields to be shown to the seller at the time of registration from here:
 
-![Sellers Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/sellerform.webp)
+![Sellers Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/sellerform.webp)
 
 <!-- **Shop Page Settings**
 ------------------------
@@ -272,7 +272,7 @@ Also, you can import your Wix Store products into the app and assign products to
 
 Screenshot lists the submenu:
 
-![Product listing Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/08/product.webp)
+![Product listing Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/productpage.webp)
 
 ### Video Guide:Products
 
