@@ -37,10 +37,10 @@ Admins can configure available payment methods which will also be visible to sel
 
 You can also configure how **shipping costs** and **taxes** should be shared between the admin and the seller, allowing for flexible and customizable payout structures.
 
-![payment](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/sellerpayment.webp)  
-![methods](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/paymentmethods.webp)  
-![settings](http://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/paymentsetting-scaled.webp)  
-![autopay](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/autopaysetting.webp)
+![payment](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/sellerpaymentconfiguration.webp)  
+![methods](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/sellerpaymentconfiguration2.webp)  
+![settings](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/sellerpaymentconfiguration3.webp)  
+![autopay](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/sellerpaymentconfiguration4.webp)
 
 To learn more about the full seller payment workflow, check the [Complete Payment Flow of the Multivendor Marketplace App](/zenith/payment/seller-payment).
 
@@ -199,14 +199,14 @@ Update seller earnings based on these order events:
 - Order delivered  
 - Refund days completed  
 
-![seller earning config](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/totaldueearning-1.webp)
+![seller earning config](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/sellerpaymentconfiguration5.webp)
 
-**Note:**  
-To add earnings post-refund period, enable [Cashable Amount for Sellers](/zenith/payment/paypal.html#pay-after-refund-date).
+<!-- **Note:**  
+To add earnings post-refund period, enable [Cashable Amount for Sellers](/zenith/payment/paypal.html#pay-after-refund-date). -->
 
 ---
 
-### Display Seller’s Due on Dashboard
+<!-- ### Display Seller’s Due on Dashboard
 
 Let your sellers see their total due earnings from their dashboard.
 
@@ -214,7 +214,7 @@ Let your sellers see their total due earnings from their dashboard.
 
 Admin Panel >> Configuration >> Seller Configuration >> Enable “ALLOW SELLER TO VIEW TOTAL DUE”
 
-![seller dashboard](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/totaldue-1.webp)
+![seller dashboard](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/totaldue-1.webp) -->
 
 
 

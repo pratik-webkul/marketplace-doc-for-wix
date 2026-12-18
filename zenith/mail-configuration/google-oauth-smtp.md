@@ -16,13 +16,13 @@ With this setup, you can ensure that Marketplace related notifications, such as 
 
 Enhancing your brand’s credibility and customer experience.
 
-![select google smtp oauth](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/googleoauthone.webp)
+![select google smtp oauth](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/goath.webp)
 
 To configure Google OAuth SMTP for your Marketplace App, navigate to the Mail setting section. From there, select **Mail Type** as **Google OAuth** to set up your custom email server.
 
 Here you have to enter the details of your own SMTP like Client ID and Client Secrete .
 
-![google oauth -smtp](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/googleoauthtwo.webp)
+![google oauth -smtp](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/goath2.webp)
 
 ### How to get Google OAuth SMTP details ?
 
@@ -111,7 +111,7 @@ To do this, click on **OAuth Consent Screen**, then select **Add Test User**. 
 
 Now, simply go to your SMTP configuration page, enter the Client ID, Client Secret, and the remaining details, then click “Save” to configure your SMTP.
 
-![final](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/googleouth3.webp)
+![final](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/goath3.webp)
 
 **NOTE:** When configuring Google OAuth for your SMTP server,
 
