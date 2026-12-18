@@ -295,7 +295,7 @@ Admin Adding Products Here is the **Video Guide** to know how the admin adds pro
 
 Admin can view the list of all the Products added by the Sellers and can manage them easily. He can export product details, add products by CSV, edit products in bulk and much more.
 
-![Add Product Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/08/productlisting.webp)
+![Add Product Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/productlist.webp)
 
 <!-- **Product Tags**
 -----------------
