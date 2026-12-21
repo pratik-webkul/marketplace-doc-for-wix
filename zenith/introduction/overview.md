@@ -419,13 +419,13 @@ This ensures that staff members can only manage products belonging to the produc
 
 You can have the collections sync from the Wix Store to the multivendor app. To do so, you need to enable, "restrict collections" from the configuration :
 
-![Restrict Collection Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/08/restcoll.webp)
+![Restrict Collection Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/restcoll.webp)
 
 Then from the collection submenu, sync the collections. This will list all your collections on the app.
 
 You can also disable the collections and those will not be visible to the seller.
 
-![Add Collection Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/08/addcoll.webp)
+![Add Collection Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/addcoll.webp)
 
 <!-- Smart collections are synced this way: 
 
@@ -441,13 +441,13 @@ If you have products added to the Wix Store and now you want to assign them to t
 
 Firstly admin needs to click on "import products" section to import the products from Wix Store into a multivendor marketplace
 
-![Import Product Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/import.webp)
+![Import Product Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/import-scaled.webp)
 
-![Import Now Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/importproduct.webp)
+![Import Now Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/importproduct-scaled.webp)
 
 Now make sure to assign these imported products to your sellers because only then the imported products will start showing on the "Products Listing' section of the Multivendor app.
 
-![Assign Products Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/assign.webp)
+![Assign Products Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/assign-scaled.webp)
 
 This way you can successfully import the products from your Wix Store into a multivendor marketplace app.
 
@@ -458,7 +458,7 @@ This way you can successfully import the products from your Wix Store into a mul
 
 **Product Form Customization** With this Admin can manage the "Add Product Form" for normal as well as digital products in the app.
 
-![Product Form Customization Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/productform.webp)
+![Product Form Customization Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/productform-scaled.webp)
 
 <!-- **Batch CSVs** 
 ----------------------
@@ -473,7 +473,7 @@ This way you can manage the "Product" menu in the App.
 -------------
 Admin can see the orders from here, manage the invoice and can send the Reminder to the sellers for order fulfillment.
 
-![Order Listing Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/order.webp)
+![Order Listing Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/orderlist-scaled.webp)
 
 **Order listing** 
 --------------------
@@ -530,9 +530,9 @@ Admin can manage and edit the content of the invoice sent from **"Admin to selle
 
 The menu helps in managing the invoice layout.
 
-![invoice template](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/tem1.webp)
+![invoice template](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/invoice.webp)
 
-![Invoice Template ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/tem2.webp)
+![Invoice Template ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/invoicetemp-scaled.webp)
 
 
 [Know More about **Invoice**:](/zenith/configuration/invoice-configuration)
@@ -545,13 +545,13 @@ In the Multivendor Marketplace App, Commission is the share of the admin in each
 
 From this section of the app, admin can set global commission, seller-wise commission and category-wise commission.
 
-![Commission Listing Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/commissiontypes.webp)
+![Commission Listing Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/comissiontype.webp)
 
 The menu consists of :
 
 **Commission Listing** The menu will list all commissions earned by the Admin for each order.*   **Global Commission Settings:** Admin can set commission for all Sellers and for all the Products applied to all Collections.
 
-![Global Commission Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/globalcommission.webp)
+![Global Commission Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/globalcomisssion.webp)
 
 Admin can specify the type of the commission and then specify the amount for the same.
 
@@ -560,9 +560,9 @@ Admin can specify the type of the commission and then specify the amount for the
 
 Admin can also set  Commission for each seller from this menu.
 
-![Add commission to sellers Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/sellercommission.webp)
+![Add commission to sellers Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/sellercommission-1.webp)
 
-![Seller commission amount Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/addsellercommission.webp)
+![Seller commission amount Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/addsellercommission-1.webp)
 
 This is how the Admin can set up a commission for each seller.
 
@@ -573,9 +573,9 @@ Please note that in case there is no seller commission then the global commissio
 
 Admin can also have a commission based on the Collections. See how :
 
-![Category commission Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/catogerycommission.webp)
+![Category commission Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/categorycommission.webp)
 
-![Add Category commission Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/addcatogerycommission.webp)
+![Add Category commission Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/addcategory.webp)
 
 After setting this admin can have the commission based on specific collection/category.
 
@@ -605,7 +605,7 @@ Admin can manage the payments from the menu. Admin can view all the Payment rece
 
 Four sub-menu :
 
-![payment](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/payment.webp)
+![payment](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/payment-scaled.webp)
 
 **Seller Payments**
 --------------------
@@ -624,9 +624,9 @@ Go to the **Multivendor Marketplace app** >>**Payment** >> **Seller Payment C
 
 <!-- ![payment](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/pay5.webp)  -->
 
-![payment](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/1paymetsetting.webp)
+![payment](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/paymentsetting-1-scaled.webp)
 
-![payment](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/2paymetsetting.webp)
+![payment](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/total.webp)
 
 ### Pay the total Amount
 
@@ -634,15 +634,15 @@ Now, to pay to sellers, the admin needs to visit the “Seller Payments” secti
 
 The system will display a list of sellers on the redirected page. The admin can select the seller they wish to pay by clicking the 'View' button available under the three-dot menu.
 
-![pay 8](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/pay8.webp)
+![pay 8](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/sellerpayment-scaled.webp)
 
 After this, the admin needs to click on the ‘Pay’ button, which will redirect them to the Seller Payment Details page.
 
-![pay 9](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/pay9.webp)
+![pay 9](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/choosemethod.webp)
 
 Here, the admin can first select the date range to fetch the seller's orders.
 
-![pay10](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/pay10.webp)
+![pay10](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/daterange.webp)
 
 Then, after reviewing the list, they can manually choose the specific orders they want to pay for. Additionally, this step-by-step process ensures more control and flexibility over payments.
 
@@ -652,11 +652,11 @@ By default, the system automatically selects all transactions; **however**, the 
 
 After selecting the desired orders, the admin clicks on the ‘Pay’ button again.
 
-![pay11](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/pay11.webp)
+![pay11](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/pay.webp)
 
 A pop-up will appear, allowing the admin to choose a payment method and proceed to pay the seller.
 
-![pay12](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/pay12.webp)
+![pay12](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/pay1.webp)
 
 The Payment page displays the selected orders' earnings and the unsettled amount.
 
@@ -675,17 +675,17 @@ Firstly, the admin needs to set up the payment methods for payments to the selle
 
 Admin end of Multivendor Marketplace app >> Payment >> Payment Method >> Enable the payment methods from here >> Save
 
-![payment](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/payment-1.webp)
+![payment](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/paymentseller.webp)
 
-![Seller Payments](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/pays.webp)
+![Seller Payments](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/paymentmethod-1.webp)
 
 Now, the same payment methods will be available at the seller's end. The seller chooses the payment methods through which they want the admin to pay them.
 
 Seller end of Multivendor Marketplace app->> Profile->> Payment details->> Here choose any payment method from drop-down menu->> Save
 
-![payment](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/payt.webp)
+![payment](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/paymentdetail.webp)
 
-![payment](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/payfr.webp)
+![payment](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/paymentdetails.webp )
 
 The admin can edit or change the payment methods that the sellers add from their respective panels.
 
@@ -698,13 +698,13 @@ Admin can configure all the emails sent to the Sellers/Customers from the App.
 
 Moreover, the admin can set the header and footer background color of the mail templates from here.
 
-![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/mailtemplate-scaled.webp)
+![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/mailtemplate.webp)
 
 This way admin can configure the emails easily.  
   
 Now, You can also edit the table content of the Order Placed Mail templates as shown below:
 
-![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/editordermail-scaled.webp)
+![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/mailsetting-1.webp)
 
 ### Mail Settings
 
@@ -712,7 +712,7 @@ Admin can now have your own email in the “from” and “reply-to” section o
 
 Refer to the user guide given below for the same.
 
-![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/mailsmtp-scaled.webp)
+![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/smtp.webp)
 
 To know More, Please refer: [Here](/zenith/mail-configuration/mail-smtp)
 
@@ -729,11 +729,11 @@ With the "Translation" menu, you can change the language for all the labels at t
 
 So, now you can get the labels changed as per your own requirement and in your choice of language.
 
-![Translate Labels Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/translation.webp)
+![Translate Labels Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/translation-1.webp)
 
-![Label Translation Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/edittranslation.webp)
+![Label Translation Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/labeltrans.webp)
 
 Now, translating labels are easier with the help of CSV. Export label CSV of the particular page, edit and save the CSV and then import the same to see the changes.
 
-![Import/Export Labels Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/export-1.webp)
+![Import/Export Labels Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/exporttrans.webp)
 

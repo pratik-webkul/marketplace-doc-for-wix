@@ -26,7 +26,7 @@ Enable Manual Searching of Collections on Add/Edit Product Page (Vendor Panel)
 -------------------------
 To improve usability while assigning collections to a product, a manual search option has been introduced in the **Collections** section on the **Add/Edit Product** page.
 
-![Manual Collection Search](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/collectionsearch.webp)
+![Manual Collection Search](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/1collectionsearch.webp)
 
 ### Steps to Use
 
@@ -124,11 +124,11 @@ The admin can now delete the sellers from the marketplace by visiting **Multiven
 
 So, in case you want to shut the seller's account but need to keep the information for future reference, you can simply disable them.
 
-![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellerdelete.webp)
+![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/1deleteseller.webp)
 
 Clicking on **Delete Seller** will give you a pop-up like so. You can check-mark on the delete product option if you want to delete the seller's products from Wix as well.
 
-![image-26](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/deletesellerpop-up.webp)
+![image-26](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/2deleteseller.webp)
 
 <!-- Seller Notification
 ------------------------
@@ -177,7 +177,7 @@ You can update the total due for seller payment after the following events:
 
 **Important Note**: Enabling this option, the payment won't go to the seller automatically. The app will update only the total earnings.
 
-![image-97](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/4sellertotaldueearning.webp)
+![image-97](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/sellertotaldueearning.webp)
 
 <!-- Display Total Due Amount on Seller Dashboard
 ---------------------------------
@@ -300,7 +300,7 @@ In case enabled it will make sellers mandatorily choose the collection at the ti
 
 Go to Configuration >>> Product Configuration >>> Enable option of Make collection mandatory >>> Click on save.
 
-![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/makecollectionmandatory.webp)
+![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/collectionmandatory.webp)
 
 ALLOW SELLERS TO VIEW CUSTOMER DETAILS
 -------------------------------
@@ -316,7 +316,7 @@ With this setting, admin can also allow/disallow the seller to view the customer
 **Allow Seller To View Customer Contact Number**  
 With this setting, admin can also allow/disallow the seller to view the customer contact number.
 
-![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/viewcustomerdetails.webp)
+![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/sellerviewcustomerdetails.webp)
 
 <!-- SSO (SINGLE SIGN-ON) FOR SELLER
 ------------------------
@@ -422,7 +422,7 @@ If you enable this option, your seller will be paid via Paypal Masspay automatic
 
 Go to configuration >>> payment setting >>> Enable paypal masspay >>> SAVE.
 
-![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/paypalautopay.webp)
+![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/paypalmasspay.webp)
 
 <!-- HANDLING & TRANSACTION CHARGES
 -------------------------------
@@ -720,7 +720,7 @@ In a multivendor marketplace app for Wix, while adding a product either from sel
 
 Now, the admin or seller can also select it to ‘track’ manually for individual products.
 
-![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2016/02/Add-Product-_-Admin-1.png)
+![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/1trackinventory.webp)
 
 Multivendor marketplace admin/seller panel > Products > Product Listing > Add Product
 
@@ -728,7 +728,7 @@ Now, if the admin wants the INVENTORY DETAILS to be by-default set to ‘Track�
 
 So, go to the multivendor marketplace admin panel > Configuration > Product Configuration:
 
-![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/productinventory.webp)
+![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/2trackinventory.webp)
 
 Further, enable the following option to make the inventory of all the newly added products to be by default set to ‘track’.
 
@@ -877,15 +877,13 @@ Now, go to Products>>Product Option>>Add Product Option and add the option names
 --------------------------------------
 When you disable the auto-approve product configuration in the product configuration section of the marketplace Admin panel.
 
-![product configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/productconfiguration.webp)
-
-![auto-approve product](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/autoapproveproduct.webp)
+![auto-approve product](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/1sellerwiseautoapprove.webp)
 
 At the seller level, the option will appear to set whether the products will be auto-approved or not. By default, it will be turned off for every seller.
 
 Then, the Admin can manually go to the seller edit section of the marketplace admin panel to enable this.
 
-![seller edit](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/sellerwiseproductapprove.webp)
+![seller edit](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/2sellerwiseautoapprove.webp)
 
 <!-- **Manage product visibility for all sales channels & Markets**
 -------------------------------
@@ -1089,7 +1087,7 @@ To do so, navigate to: **Admin Dashboard > Orders > Order Listing > Export Detai
 
 Upon clicking **Export Details**, a form will appear. Simply enter the desired date range and select **Export Payout Details** to complete the process.
 
-![Order payouts csv](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/exportdetails.webp)
+![Order payouts csv](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/orderpayoutcsv.webp)
 
  <!-- Google Translation For Admin And Seller Panel
 ---------------------------------------------
@@ -1115,15 +1113,15 @@ How to change seller Email ?
 --------------------------------------------
 To change the seller's email address, go to the Seller Listing page, click on "Edit Seller", then select the "More Actions" button and Change seller email .
 
-![seller mail change configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/changeselleremail.webp)
+![seller mail change configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/1changeselleremail.webp)
 
 Once you click on "Change Seller Email," a field will appear where you can enter the new email address.
 
-![Enter new mail ](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/otp.webp)
+![Enter new mail ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/2changeselleremail.webp)
 
 An OTP will be sent for verification to the admin store mail , and upon entering it, the email will be successfully updated.
 
-![enter otp](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/otpsent.webp)
+![enter otp](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/3changeselleremail.webp)
 
  
 <!-- **2-Step Authentication for seller and staff logins**
@@ -1196,17 +1194,17 @@ The Admin has the option to create and save **internal notes** for any seller. T
 Navigate to: **Marketplace Admin Panel → Sellers → Seller Listing  
 **Click on the **three dots** next to the desired seller and select **"Send Message"**
 
-![Send message](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sendmessage.webp)
+![Send message](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/1sellerinternalnotes.webp)
 
 In the message window, compose your note and set the **"Message Type" to Internal Note**
 
-![send message to seller](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sendmessagebox.webp)
+![send message to seller](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/2sellerinternalnotes.webp)
 
 Once submitted, the internal note will be saved and **not visible to the seller**. These notes are meant for Admin record-keeping and can be reviewed anytime from the **Edit Seller** section.
 
-![Seller listing](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/editseller.webp)
+![Seller listing](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/3sellerinternalnotes.webp)
 
-![Seller internal note](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/internalnote-1.webp)
+![Seller internal note](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/4sellerinternalnotes.webp)
 
 <!-- **Save product as draft** 
 ----------------------------
