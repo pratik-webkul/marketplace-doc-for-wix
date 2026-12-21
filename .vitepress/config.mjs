@@ -5,255 +5,21 @@ export default defineConfig({
   base : '/',
   lang: 'en',
   title: 'Multivendor Marketplace For Wix',
-  description: 'This is the documentation regading webkul multivendor marketplace for wix',
-markdown: {
-  config(md) {
-
-    // 🔹 NORMAL IMAGE SUPPORT ![img](url)
-    const defaultImage =
-      md.renderer.rules.image ||
-      function (tokens, idx, options, env, self) {
-        return self.renderToken(tokens, idx, options)
+  description: 'This is the documentation regarding webkul multivendor marketplace for wix',
+  markdown: {
+    config(md) {
+      // Let the viewer handle image links before VitePress routes internal URLs.
+      const renderLink = md.renderer.rules.link_open
+      md.renderer.rules.link_open = (tokens, index, options, env, renderer) => {
+        if (tokens[index + 1]?.type === 'image') {
+          tokens[index].attrSet('target', '_self')
+        }
+        return renderLink
+          ? renderLink(tokens, index, options, env, renderer)
+          : renderer.renderToken(tokens, index, options)
       }
-
-    md.renderer.rules.image = function (tokens, idx, options, env, self) {
-
-      const token = tokens[idx]
-      const src = token.attrGet('src')
-
-      token.attrSet(
-        'style',
-        'cursor: zoom-in; max-width:100%;'
-      )
-
-      token.attrSet(
-        'onclick',
-        `
-        const existing = document.getElementById('wk-image-overlay');
-        if(existing) existing.remove();
-
-        const overlay = document.createElement('div');
-        overlay.id = 'wk-image-overlay';
-
-        overlay.style.cssText = \`
-          position:fixed;
-          inset:0;
-          background:rgba(0,0,0,0.88);
-          display:flex;
-          align-items:center;
-          justify-content:center;
-          z-index:99999;
-          padding:20px;
-          cursor:zoom-out;
-          overflow:hidden;
-          backdrop-filter: blur(3px);
-        \`;
-
-        // 🔹 CLOSE BUTTON
-        const closeBtn = document.createElement('div');
-        closeBtn.innerHTML = '&times;';
-
-        closeBtn.style.cssText = \`
-          position:absolute;
-          top:20px;
-          right:25px;
-          color:#fff;
-          font-size:42px;
-          font-weight:bold;
-          cursor:pointer;
-          z-index:100000;
-          line-height:1;
-          user-select:none;
-        \`;
-
-        closeBtn.onclick = () => {
-          overlay.remove();
-        };
-
-        const img = document.createElement('img');
-        img.src = "${src}";
-
-        img.style.cssText = \`
-          max-width:95%;
-          max-height:95%;
-          border-radius:12px;
-          transition:transform .15s ease;
-          cursor:zoom-in;
-          will-change:transform;
-          user-select:none;
-        \`;
-
-        let scale = 1;
-
-        // scroll zoom
-        overlay.onwheel = (e) => {
-          e.preventDefault();
-
-          scale += e.deltaY * -0.001;
-          scale = Math.min(Math.max(1, scale), 5);
-
-          img.style.transform = 'scale(' + scale + ')';
-        };
-
-        // double click zoom
-        img.ondblclick = () => {
-          scale = scale === 1 ? 2 : 1;
-          img.style.transform = 'scale(' + scale + ')';
-        };
-
-        overlay.appendChild(closeBtn);
-        overlay.appendChild(img);
-
-        document.body.appendChild(overlay);
-
-        // close overlay
-        overlay.onclick = (e) => {
-          if (e.target === overlay) {
-            overlay.remove();
-          }
-        };
-
-        // esc close
-        document.onkeydown = (e) => {
-          if (e.key === 'Escape') {
-            overlay.remove();
-          }
-        };
-      `
-      )
-
-      return defaultImage(tokens, idx, options, env, self)
     }
-
-    // 🔹 CLICKABLE IMAGE SUPPORT [![img](url)](url)
-    const defaultLink =
-      md.renderer.rules.link_open ||
-      function (tokens, idx, options, env, self) {
-        return self.renderToken(tokens, idx, options)
-      }
-
-    md.renderer.rules.link_open = function (tokens, idx, options, env, self) {
-
-      const token = tokens[idx]
-      const nextToken = tokens[idx + 1]
-
-      if (nextToken && nextToken.type === 'image') {
-
-        const src = nextToken.attrGet('src')
-
-        token.attrSet('href', 'javascript:void(0)')
-
-        token.attrSet(
-          'onclick',
-          `
-          event.preventDefault();
-
-          const existing = document.getElementById('wk-image-overlay');
-          if(existing) existing.remove();
-
-          const overlay = document.createElement('div');
-          overlay.id = 'wk-image-overlay';
-
-          overlay.style.cssText = \`
-            position:fixed;
-            inset:0;
-            background:rgba(0,0,0,0.88);
-            display:flex;
-            align-items:center;
-            justify-content:center;
-            z-index:99999;
-            padding:20px;
-            cursor:zoom-out;
-            overflow:hidden;
-            backdrop-filter: blur(3px);
-          \`;
-
-          // 🔹 CLOSE BUTTON
-          const closeBtn = document.createElement('div');
-          closeBtn.innerHTML = '&times;';
-
-          closeBtn.style.cssText = \`
-            position:absolute;
-              top:20px;
-              right:25px;
-              background:#0c7484;
-              color:#fff;
-              width:50px;
-              height:50px;
-              border-radius:50%;
-              display:flex;
-              align-items:center;
-              justify-content:center;
-              font-size:32px;
-              font-weight:bold;
-              cursor:pointer;
-              z-index:100000;
-              line-height:1;
-              user-select:none;
-              box-shadow:0 4px 12px rgba(0,0,0,0.35);     
-          \`;
-
-          closeBtn.onclick = () => {
-            overlay.remove();
-          };
-
-          const img = document.createElement('img');
-          img.src = "${src}";
-
-          img.style.cssText = \`
-            max-width:95%;
-            max-height:95%;
-            border-radius:12px;
-            transition:transform .15s ease;
-            cursor:zoom-in;
-            will-change:transform;
-            user-select:none;
-          \`;
-
-          let scale = 1;
-
-          // scroll zoom
-          overlay.onwheel = (e) => {
-            e.preventDefault();
-
-            scale += e.deltaY * -0.001;
-            scale = Math.min(Math.max(1, scale), 5);
-
-            img.style.transform = 'scale(' + scale + ')';
-          };
-
-          // double click zoom
-          img.ondblclick = () => {
-            scale = scale === 1 ? 2 : 1;
-            img.style.transform = 'scale(' + scale + ')';
-          };
-
-          overlay.appendChild(closeBtn);
-          overlay.appendChild(img);
-
-          document.body.appendChild(overlay);
-
-          // close overlay
-          overlay.onclick = (e) => {
-            if (e.target === overlay) {
-              overlay.remove();
-            }
-          };
-
-          // esc close
-          document.onkeydown = (e) => {
-            if (e.key === 'Escape') {
-              overlay.remove();
-            }
-          };
-        `
-        )
-      }
-
-      return defaultLink(tokens, idx, options, env, self)
-    }
-  }
-},
+  },
   head: [
     ['link', { rel: 'icon', href: '/image/favicon.png' }],
     // ['script', { src: '/js/toggle-sidebar.js' }],
@@ -279,7 +45,7 @@ markdown: {
     siteTitle: false,
     // https://vitepress.dev/reference/default-theme-config
     nav: [
-      // { text: 'Zenith Theme', link: '/zenith/introduction/' },
+      { text: 'Guides', link: '/' },
       { text: 'Webkul', link: 'https://webkul.com/' },
       { text: 'Get App', link: 'https://www.wix.com/app-market/multi-vendor-marketplace' },
       { text: 'Book a Demo', link: 'https://webkul.bookingcommerce.com/en/wixsupport' },
@@ -391,8 +157,8 @@ markdown: {
             // { text: 'Stripe', link: '/zenith/payment/stripe' },
             // { text: 'Stripe Transfer', link: '/zenith/payment/stripe-transfer' },
             // { text: 'Stripe configuration', link: '/zenith/payment/stripe-configuration' },
-            { text: 'Paypal', link: '/zenith/payment/paypal' },
-            { text: 'Razorpay-X', link: '/zenith/payment/razorpayx' },
+            { text: 'PayPal', link: '/zenith/payment/paypal' },
+            { text: 'RazorpayX', link: '/zenith/payment/razorpayx' },
             // { text: 'Mollie Connect', link: '/zenith/payment/mollie-connect' },
             // { text: 'Network payout', link: '/zenith/payment/network-payout' },
             { text: 'Seller payment configuration', link: '/zenith/payment/seller-payment-configuration' },

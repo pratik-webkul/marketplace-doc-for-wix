@@ -1,6 +1,17 @@
 <script setup>
 import DefaultTheme from 'vitepress/theme'
-import { onMounted } from 'vue'
+import { onMounted, computed } from 'vue'
+import { useData } from 'vitepress'
+import ImageViewer from './ImageViewer.vue'
+import MenuSearch from './MenuSearch.vue'
+
+const { theme, page } = useData()
+const section = computed(() => {
+  const path = '/' + page.value.relativePath.replace(/(index)?\.md$/, '')
+  return theme.value.sidebar['/zenith/'].find(group =>
+    group.items.some(item => item.link === path)
+  )?.text
+})
 
 const { Layout } = DefaultTheme
 
@@ -30,7 +41,16 @@ onMounted(() => {
 </script>
 
 <template>
+  <ImageViewer />
   <Layout>
+    <template #nav-screen-content-before><MenuSearch location="mobile" /></template>
+    <template #sidebar-nav-before><MenuSearch location="sidebar" /></template>
+    <template #doc-before>
+      <nav class="guide-trail" aria-label="Breadcrumb">
+        <a href="/">All guides</a>
+        <span v-if="section">{{ section }}</span>
+      </nav>
+    </template>
     <template #nav-bar-content-after>
       <div id="google_translate_element"></div>
     </template>
