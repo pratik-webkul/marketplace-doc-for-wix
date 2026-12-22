@@ -1,10 +1,10 @@
-# Seller pages & storefront links
+# Link to the seller portal
 
-Give new and returning sellers separate links so they can reach the right page from your Wix store.
+Give sellers a way to reach their accounts from your Wix store. The **Sellers** menu item opens the [page you created in Wix](./seller-urls#create-the-sellers-page-in-wix). A seller portal link takes sellers to registration or login.
 
-1. Open **Setup Instructions** in the marketplace app and [find the two seller URLs](./seller-urls).
-2. In your Wix site editor, add a **Become a seller** link to the registration page. Place it where prospective sellers can find it, such as the footer.
-3. Add a **Seller login** link to the sign-in page for existing sellers.
-4. Publish your site and open it on a phone and a desktop. Check that each link opens the correct page.
+1. In [Instructions for Marketplace](./seller-urls#find-the-seller-url), copy **Your Public URL for Your Sellers**.
+2. In the Wix site editor, add a button or text link to your header or footer. Use a label such as **Seller portal**.
+3. Set the link destination to the seller URL you copied and publish the site.
+4. Open the link in a private window. Check that it leads to the seller portal, then [test seller signup](./test-signup).
 
-If you accept sellers by invitation only, you can share the registration link privately and publish just the login link.
+If you invite sellers directly, send them the seller URL in their invitation. Keep the admin URL out of invitations and public pages.

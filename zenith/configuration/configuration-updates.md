@@ -1204,7 +1204,7 @@ Once submitted, the internal note will be saved and **not visible to the seller*
 
 ![Seller listing](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/3sellerinternalnotes.webp)
 
-![Seller internal note](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/4sellerinternalnotes.webp)
+![Seller internal note](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/4sellerinternalnotes.webpa)
 
 <!-- **Save product as draft** 
 ----------------------------

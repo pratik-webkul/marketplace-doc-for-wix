@@ -18,10 +18,10 @@ The first category is **Getting Started** on both the homepage and sidebar. Its 
 | Guide | Source |
 | --- | --- |
 | Overview | index.md |
-| Find login & signup URLs | seller-urls.md |
+| Instructions for Marketplace | seller-urls.md |
 | Use a custom seller domain | seller-domain.md |
 | Customize signup fields | signup-fields.md |
-| Seller pages & storefront links | storefront-links.md |
+| Link to the seller portal | storefront-links.md |
 | Test seller signup | test-signup.md |
 | Explore the admin dashboard | overview.md |
 

@@ -61,10 +61,10 @@ export default defineConfig({
           collapsed: true,
           items: [
             { text: 'Overview', link: '/zenith/introduction/' },
-            { text: 'Find login & signup URLs', link: '/zenith/introduction/seller-urls' },
+            { text: 'Instructions for Marketplace', link: '/zenith/introduction/seller-urls' },
             { text: 'Use a custom seller domain', link: '/zenith/introduction/seller-domain' },
             { text: 'Customize signup fields', link: '/zenith/introduction/signup-fields' },
-            { text: 'Seller pages & storefront links', link: '/zenith/introduction/storefront-links' },
+            { text: 'Link to the seller portal', link: '/zenith/introduction/storefront-links' },
             { text: 'Test seller signup', link: '/zenith/introduction/test-signup' },
             { text: 'Explore the admin dashboard', link: '/zenith/introduction/overview' }
           ]
