@@ -5,16 +5,11 @@ date: 2025-06-02
 author: Webkul Team
 ---
 
-# User Guide for Multivendor Marketplace Documentation
+# Marketplace overview
 
+[Multivendor Marketplace for Wix](https://store.webkul.com/multi-vendor-marketplace-for-wix.html) lets sellers list products in your store. As the store owner, you manage sellers, track orders and earn a commission on sales.
 
-[Multivendor Marketplace App for Wix](https://store.webkul.com/multi-vendor-marketplace-for-wix.html) is here with a new theme now and it would be really exciting to learn about its functions for the Admin and the Seller.
-
-This guide will help you to understand the new theme and its functionalities.
-
-Multivendor Marketplace App is the ultimate tool to convert your store into a fully-functioning marketplace.
-
-Here, multiple sellers can register who can sell their products locally or globally and the admin can charge a commission on each seller's earnings.
+**Store owners** can start with [marketplace settings](/zenith/configuration/general-configration) and [commissions](/zenith/commission/overview). **Sellers** can follow the [seller signup guide](/zenith/seller/seller-guide).
 
 <!-- Firstly, let's see how to install the Multivendor App on the Wix Store.
 
@@ -54,36 +49,32 @@ Then the admin will be redirected to the Multivendor admin dashboard where the a
 
 **Note:-** This migration step will appear while installing the multivendor marketplace app and once you have skipped this then it wouldn't come again -->
 
-Once you install the Multivendor app on your store you will be straightaway land to the home page of the Multivendor Marketplace app.
+## Marketplace home
 
-![Home Page Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/dashboard-scaled.webp)
+After installation, the app opens on the home page, where you can check the latest marketplace updates.
 
-This is the view of the Home Page from where you can check all the recent updates of the app:
+![Marketplace home page showing updates and featured apps](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/dashboard-scaled.webp)
 
-### New Theme Features:
+### New theme features
 
-More interactive dashboard for the Admin and the Sellers both.*   Translation made easy for all the labels in the app.
-*   Much more clear and systematic menus.
-*   Admin can now modify the part of their existing(default) seller URL that appears before **“.sp-seller.webkul.com”** once, during the app installation and onboarding process.
-*   The seller login password can be reset by Admin.
-*   Admin can send "Order fulfillment Reminders" in bulk to the Sellers.
-*   Moreover, he can send emails to the Sellers.
-*   The Admin can now upload the default banners for all his sellers which will be visible on the Seller's profile page.
-*   He can now change the header and footer background colour of the mail templates of the app.
-*   The Admin can now create the subcategories of a particular collection for the product page with the help of our new feature name "[Multilevel collection](/zenith/products/multilevel-collection)".
+- Both admins and sellers have interactive dashboards and reorganized menus.
+- You can translate app labels and customize the header and footer colors in email templates.
+- During onboarding, you can change the part of your seller URL before **.sp-seller.webkul.com** once.
+- You can reset seller passwords and set default banners for seller profiles.
+- You can email sellers and send order fulfillment reminders in bulk.
+- Use [Multilevel collection](/zenith/products/multilevel-collection) to create subcategories within a product collection.
+
 <!-- *   Admin can now add the staff members and assign permissions to them to manage the activities on the admin panel with the help of our new feature app named "[Admin staff"](/zenith/featured-app/marketplace-miscellaneous-add-ons/admin-staff).
 *   He can also allow his sellers to add the staff to manage the activities on the seller panel with the help of our new feature app "[Seller Staff](/zenith/featured-app/marketplace-miscellaneous-add-ons/seller-staff)".
 *   Sellers can now disable their products or can sell their products (with a message display) for customers if in case he/she is not available to fulfill the orders with the help of "[Seller Vacation](/zenith/featured-app/seller-add-ons/seller-vacation-app)" feature app. -->
 <!-- *   Both admin and Sellers can now add booking products on their end and allow more than one customer to book a slot at a time using the [Booking Product](/zenith/featured-app/marketplace-product-add-ons/booking-product) feature app which is now integrated with [Booking App for Wix](https://webkul.com/blog/wix-booking-app/) by Webkul. -->
 <!-- *   Now, Product Custom Fields are also exported in Order export CSV. -->
 
-### Understanding the Menus
-
-The menu functions the same way but there are changes in the positioning:
+## Admin menus
 
 ### Dashboard
 
-The Admin dashboard is much more informative now. You can now check the Best Selling Product, Recent already RegisterSellers, Recent Order, etc., simply by looking at the dashboard.
+Check your best-selling products, recently registered sellers and latest orders in one place.
 
 ![Admin Dashboard Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/dash-scaled.webp)
 

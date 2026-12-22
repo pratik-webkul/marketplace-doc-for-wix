@@ -12,6 +12,7 @@ With this featured app, you can **allow sellers to add custom options to product
 
 Thus, let the customers provide additional information about the product while purchasing it.
 
+<!--
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px;">
   <iframe
     src="https://www.youtube.com/embed/TDrxF2pSptI?si=izo_ImRg7RDpJc2r"
@@ -24,6 +25,7 @@ Thus, let the customers provide additional information about the product while p
   >
   </iframe>
 </div>
+-->
 
  Features
 -------------
@@ -51,8 +53,10 @@ There are certain limitations of this featured app:-
 
 *   You can create a **maximum of 25 custom options** for a product.
 
+<!--
  Now you can check the video tutorial on Youtube and here as well.
 -----------
+-->
 
 
  Enable the Feature App

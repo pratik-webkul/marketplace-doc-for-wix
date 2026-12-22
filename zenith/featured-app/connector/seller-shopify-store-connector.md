@@ -48,6 +48,7 @@ Now, as soon as the Seller Wix Connector feature app is Active, the sellers will
 -------------
 To use the features of the seller Wix connector app, the seller needs to create a custom app for their Wix store.
 
+<!--
 Click here to watch the video ⬇️ 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px;">
   <iframe
@@ -60,6 +61,7 @@ Click here to watch the video ⬇️
   >
   </iframe>
 </div>
+-->
 
 
 ### How to create a custom app?

@@ -17,6 +17,7 @@ In this documentation, we'll learn how to setup Postcode-wise Shipping. In case 
 
 **Note**: At least one zone must be created at Wix end. Learn how to do it [here](https://help.wix.com/en/manual/shipping/setting-up-and-managing-your-shipping/setting-up-shipping-zones).
 
+<!--
 Check the below video of Postcode Shipping:
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px;">
@@ -30,6 +31,7 @@ Check the below video of Postcode Shipping:
   >
   </iframe>
 </div>
+-->
 
 Once you'll install the add-on, visit Multivendor Admin Panel > Configuration > Shipping Methods. **Edit** the **Marketplace Shiping**:
 

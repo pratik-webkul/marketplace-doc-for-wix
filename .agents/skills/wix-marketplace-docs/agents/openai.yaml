@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wix Marketplace Docs"
+  short_description: "Maintain Wix guides, navigation, videos and project history"
+  default_prompt: "Use $wix-marketplace-docs to maintain the Wix documentation and refresh its project guidance."

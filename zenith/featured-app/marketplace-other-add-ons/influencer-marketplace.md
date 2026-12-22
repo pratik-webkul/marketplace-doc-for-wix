@@ -11,6 +11,7 @@ author: Amandeep
 -------------------
 The **Influencer Marketplace** is an advanced feature app designed to connect sellers with influencers, enabling collaboration to boost product sales through influencer marketing.
 
+<!--
 Click here to watch the video ⬇️ 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px;">
   <iframe
@@ -24,6 +25,7 @@ Click here to watch the video ⬇️
   >
   </iframe>
 </div>
+-->
 
 This guide covers the complete workflow, including **installation, configuration, and usage** from **Admin, Seller, and Influencer perspectives**.
 

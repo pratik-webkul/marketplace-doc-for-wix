@@ -170,6 +170,7 @@ Added variants on the product page:-
 
 This way, you can edit the products
 
+<!--
  Video Guide to Add Products within the App
 ----------------
 
@@ -184,6 +185,7 @@ This way, you can edit the products
   >
   </iframe>
 </div>
+-->
 
 
 
@@ -246,6 +248,7 @@ Proceed to the **Products** section and select the variant that you wish to add 
 
 ![Screenshot-2021-08-23T115921.262](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/adp25.webp)
 
+<!--
 ### Video Guide to Add Products via CSV
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px;">
@@ -259,6 +262,7 @@ Proceed to the **Products** section and select the variant that you wish to add 
   >
   </iframe>
 </div>
+-->
 
 ### SCHEDULE DEMO
 

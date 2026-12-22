@@ -66,19 +66,21 @@ body {
 .filter-sidebar .menu-search:focus-within {
   box-shadow: 0 0 0 3px var(--vp-c-brand-soft);
 }
-.VPSidebar .nav .group { padding-block: 6px; border: 0 }
+.VPSidebar .nav .group { padding-block: 10px; border-top: 1px solid var(--vp-c-divider) }
 .VPSidebar .level-0 > .item {
   align-items: center;
-  padding: 4px 6px 4px 10px;
+  padding: 4px 6px 4px 8px;
   border-radius: 8px;
 }
+.VPSidebar .level-0 > .item .text { font-size: 15px; font-weight: 650 }
 .VPSidebar .level-0.has-active > .item .text { color: var(--vp-c-brand-1) }
 .VPSidebar .level-0 > .items {
-  margin: 4px 0 4px 12px;
+  margin: 6px 0 4px 10px;
   padding-left: 8px;
   border-left: 1px solid var(--vp-c-divider);
 }
-.VPSidebar .level-1 > .item { padding: 3px 10px; border-radius: 8px }
+.VPSidebar .level-1 > .item { padding: 0 10px; border-radius: 6px }
+.VPSidebar .level-1 > .item .link { display: block; width: 100%; padding-block: 5px }
 .VPSidebar .item:hover, .VPDocAsideOutline .outline-link:hover {
   background: var(--vp-c-default-soft);
 }
@@ -152,7 +154,41 @@ body {
 .menu-search { margin-bottom: 16px; background: var(--vp-c-bg) }
 .menu-search:hover, .menu-search:focus-within { border-color: var(--vp-c-brand-1) }
 .menu-search .vp-icon { color: var(--vp-c-brand-1); font-size: 18px }
-.guide-trail { margin-bottom: 16px; color: var(--vp-c-text-2); font-size: 14px }
+.guide-tools, .guide-trail, .copy-link { display: flex; align-items: center }
+.guide-tools {
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 22px;
+  font-size: 13px;
+  color: var(--vp-c-text-2);
+}
+.guide-trail { flex-wrap: wrap; line-height: 1.65 }
+.guide-trail [aria-current] { color: var(--vp-c-text-1); font-weight: 500 }
+.copy-link {
+  flex: none;
+  gap: 7px;
+  padding: 5px 10px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  font-weight: 500;
+}
+.copy-link:hover, .copy-link:focus-visible {
+  color: var(--vp-c-brand-1);
+  background: var(--vp-c-brand-soft);
+}
+.VPDoc .vp-doc h1 {
+  font-size: clamp(28px, 2.6vw, 38px);
+  line-height: 1.18;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+.VPDoc .vp-doc h1 + p { font-size: 1.1rem; line-height: 1.7; margin-block: 18px 24px }
+.VPDoc .vp-doc h2 { letter-spacing: -.025em; margin-top: 44px; padding-top: 28px }
+.VPDoc .vp-doc p > img:only-child { margin: 24px auto }
+@media (max-width: 640px) {
+  .guide-trail [aria-current] { display: none }
+  .guide-tools { margin-bottom: 16px }
+}
 .guide-trail a { color: var(--vp-c-brand-1); font-weight: 600 }
 .guide-trail a:hover { text-decoration: underline }
 .guide-trail span::before { content: '›'; margin: 0 10px }
@@ -178,4 +214,22 @@ body {
 @media (min-width: 768px) and (max-width: 880px) {
   .VPNavBar .VPNavBarMenuLink[href="https://webkul.com/"] { display: none }
   .VPNavBar .VPNavBarTitle .logo { height: 28px }
+}
+
+/* The original logo supplies the dimensions and accessible name in both themes. */
+@supports (mask-image: url("")) or (-webkit-mask-image: url("")) {
+  .VPNavBar .VPNavBarTitle .title {
+    display: grid;
+    grid-template-columns: max-content;
+    align-content: center;
+  }
+  .VPNavBarTitle .title .logo { grid-area: 1 / 1; opacity: 0 }
+  .VPNavBarTitle .title::before {
+    content: "";
+    grid-area: 1 / 1;
+    align-self: stretch;
+    background-color: var(--vp-c-brand-1);
+    -webkit-mask: url('/image/webkul-marketplace.png') left center / contain no-repeat;
+    mask: url('/image/webkul-marketplace.png') left center / contain no-repeat;
+  }
 }

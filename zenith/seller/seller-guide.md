@@ -24,6 +24,7 @@ There are certain steps that the seller needs to follow :
 6.  The seller needs to add the payment details to which he wish to receive the order payments.
 7.  The seller can contact the Admin in case of an issue.
 
+<!--
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px;">
   <iframe
     src="https://www.youtube.com/embed/Eljbql5Cg78?si=hw4Yvy2FBgbxbMMO"
@@ -36,6 +37,7 @@ There are certain steps that the seller needs to follow :
   >
   </iframe>
 </div>
+-->
 
  Seller Login/Sign up:
 ---------------

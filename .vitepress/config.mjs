@@ -1,8 +1,11 @@
 import { defineConfig } from 'vitepress'
+import { inventoryPlugin } from '../.agents/skills/wix-marketplace-docs/scripts/sync.mjs'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   base : '/',
+  srcExclude: ['AGENTS.md', '.agents/**'],
+  vite: { plugins: [inventoryPlugin()], server: { watch: { ignored: ['**/.agents/**'] } } },
   lang: 'en',
   title: 'Multivendor Marketplace For Wix',
   description: 'This is the documentation regarding webkul multivendor marketplace for wix',
@@ -38,10 +41,7 @@ export default defineConfig({
     ['meta', { name: 'twitter:image', content: 'https://webkul.com/blog/ogimage/?ogid=MTAwMDIz' }],
   ],
   themeConfig: {
-    logo: {
-      light: '/image/mp-black.svg',
-      dark: '/image/mp-white.svg'
-    },
+    logo: { src: '/image/webkul-marketplace.png', alt: 'Webkul MultiVendor Marketplace' },
     siteTitle: false,
     // https://vitepress.dev/reference/default-theme-config
     nav: [
@@ -56,12 +56,17 @@ export default defineConfig({
     sidebar: {
       '/zenith/': [
         {
-          text: 'Introduction',
+          text: 'Getting Started',
           collapsible: true,
-          collapsed: false,
+          collapsed: true,
           items: [
-            { text: 'Getting Started', link: '/zenith/introduction/' },                     
-            { text: 'Overview', link: '/zenith/introduction/overview' }                  
+            { text: 'Overview', link: '/zenith/introduction/' },
+            { text: 'Find login & signup URLs', link: '/zenith/introduction/seller-urls' },
+            { text: 'Use a custom seller domain', link: '/zenith/introduction/seller-domain' },
+            { text: 'Customize signup fields', link: '/zenith/introduction/signup-fields' },
+            { text: 'Seller pages & storefront links', link: '/zenith/introduction/storefront-links' },
+            { text: 'Test seller signup', link: '/zenith/introduction/test-signup' },
+            { text: 'Explore the admin dashboard', link: '/zenith/introduction/overview' }
           ]
         },
         // {
@@ -168,7 +173,7 @@ export default defineConfig({
           ]
         },
         {
-          text:' Mail Configuration',
+          text: 'Mail Configuration',
           collapsible: true,
           collapsed: true,
           items: [

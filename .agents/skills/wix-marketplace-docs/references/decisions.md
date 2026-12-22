@@ -1,0 +1,18 @@
+# Project decisions
+
+## 2026-12-22 · Wix Help Center baseline
+
+- Maintain one shared sidebar list for the homepage and guide pages. Getting Started contains seven Wix guides. The short Overview and the existing detailed dashboard route serve different needs.
+- Keep the homepage category filter, linked guide cards, Popular buttons, Video guides anchor and Admin/Seller shortcuts. Preserve mobile layouts, keyboard controls and light/dark theme support.
+- Keep the selected six tutorials in the rotating carousel. The documentation has nine active placements of those six videos. Ten other tutorials were disabled in eleven locations, and an installation video was already commented out. Recount after edits. Some selected recordings mention Shopify, so verify platform fit before describing them as Wix walkthroughs.
+- Preserve manual controls, five-second progress, previous and next previews, and pause during playback. Check the browser after editing the video array. A stray identifier previously caused a blank homepage.
+- Previous checks included VitePress builds, generated guide links, video counts and local browser checks. Recheck timing and external playback after carousel changes.
+- Codex maintains this project skill independently of the earlier Kilo skill. Keep only approved reusable knowledge and relevant project changes here. The local inventory captures source state, not a full edit history.
+
+## 2026-12-22 · Codex maintenance
+
+Added repository instructions and a development-only source inventory refresh. The documentation build passed, AGENTS.md was excluded from the rendered pages, and a simulated file event refreshed the test inventory. The inventory is a snapshot. Update these notes for durable decisions after reviewing the actual edits.
+
+## 2026-12-22 · Header logo
+
+Use public/image/webkul-marketplace.png as the header CSS mask. The theme brand color supplies teal in light mode and mint in dark mode, replacing the white backing. Preserve the original PNG and alt text. The documentation build passed.

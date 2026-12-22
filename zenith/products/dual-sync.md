@@ -13,6 +13,7 @@ Are you using Multivendor Marketplace app & would like to edit the products from
 We are here with this much awaited feature in our [Multivendor Marketplace App](/zenith/introduction/) .
 
 
+<!--
  ### Video Guide: App Installation
 
 You can go through the **Video Guide** to understand how Dual Sync Process works in Multivendor app on your Wix Store.
@@ -28,6 +29,7 @@ You can go through the **Video Guide** to understand how Dual Sync Process works
   >
   </iframe>
 </div>
+-->
 
 With the help of this feature, Admin can edit the product details from the Wix end and the updated changes reflect automatically on the Marketplace.
 

@@ -3,6 +3,7 @@ import { ref, onMounted, computed } from 'vue'
 import { openSearch } from './openSearch'
 import { useData } from 'vitepress'
 import Storefront from './Storefront.vue'
+import VideoGuides from './VideoGuides.vue'
 
 const { theme } = useData()
 const role = ref('Admin')
@@ -50,14 +51,14 @@ function selectRole(name) {
 }
 
 const metadata = {
-  Introduction: ['store', 'Getting started', 'Explore the marketplace dashboard and learn how admins and sellers work together.'],
-  Configuration: ['settings', 'Marketplace settings', 'Customize registration, product settings, invoices and labels.'],
-  Seller: ['users', 'Seller management', 'Help sellers join your marketplace and review your terms.'],
-  Product: ['box', 'Products', 'Add listings, import a CSV and organize collections.'],
-  Order: ['truck', 'Orders', 'Fulfill customer orders and share shipment tracking details.'],
-  Commission: ['percent', 'Commissions', 'Compare commission types and calculate each seller’s share.'],
-  'Payment flow': ['wallet', 'Seller payouts', 'Manage balances and pay sellers with PayPal or RazorpayX.'],
-  'Mail Configuration': ['mail', 'Email setup', 'Connect your email account using SMTP or Google OAuth.']
+  'Getting Started': ['store', 'Getting Started', 'Set up your Wix store and welcome your first sellers.'],
+  Configuration: ['settings', 'Configuration', 'Customize registration, product settings, invoices and labels.'],
+  Seller: ['users', 'Seller', 'Help sellers join your marketplace and review your terms.'],
+  Product: ['box', 'Product', 'Add listings, import a CSV and organize collections.'],
+  Order: ['truck', 'Order', 'Fulfill customer orders and share shipment tracking details.'],
+  Commission: ['percent', 'Commission', 'Compare commission types and calculate each seller’s share.'],
+  'Payment flow': ['wallet', 'Payment Flow', 'Manage balances and pay sellers with PayPal or RazorpayX.'],
+  'Mail Configuration': ['mail', 'Mail Configuration', 'Connect your email account using SMTP or Google OAuth.']
 }
 const topics = computed(() => theme.value.sidebar['/zenith/'].map(group => {
   const key = group.text.trim()
@@ -89,11 +90,25 @@ function show(title = '') {
         <svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
         Search all guides… <kbd>K</kbd>
       </button>
-      <div class="popular">Popular
-        <a href="/zenith/seller/seller-guide.html">Seller signup</a>
-        <a href="/zenith/products/add-products.html">Add products</a>
-        <a href="/zenith/payment/seller-payment.html">Payouts</a>
-      </div>
+      <nav class="popular" aria-label="Popular guides">
+        <span>Popular</span>
+        <a href="/zenith/seller/seller-guide.html">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path :d="icons.users"/></svg>
+          Seller signup
+        </a>
+        <a href="/zenith/products/add-products.html">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path :d="icons.box"/></svg>
+          Add products
+        </a>
+        <a href="/zenith/payment/seller-payment.html">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path :d="icons.wallet"/></svg>
+          Payouts
+        </a>
+        <a href="#video-guides">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/></svg>
+          Video guides
+        </a>
+      </nav>
     </section>
 
     <div class="directory">
@@ -122,10 +137,13 @@ function show(title = '') {
           <button class="back" @click="show()">← All topics</button>
           <h2>{{ active.title }}</h2>
           <p>{{ active.description }}</p>
-          <a v-for="item in active.items" :key="item.link" class="article"
-             :href="item.link.endsWith('/') ? item.link : item.link + '.html'">
-            {{ item.text }} <span aria-hidden="true">→</span>
-          </a>
+          <div class="cards">
+            <a v-for="item in active.items" :key="item.link" class="topic"
+               :href="item.link.endsWith('/') ? item.link : item.link + '.html'">
+              <span class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path :d="icons[active.icon]"/></svg></span>
+              <strong>{{ item.text }} <span aria-hidden="true">→</span></strong>
+            </a>
+          </div>
         </template>
         <template v-else>
           <h2>Browse by topic</h2>
@@ -140,6 +158,8 @@ function show(title = '') {
         </template>
       </section>
     </div>
+
+    <VideoGuides />
 
     <section class="shortcuts">
       <div>
@@ -168,14 +188,17 @@ function show(title = '') {
 }
 .badge { color: var(--vp-c-brand-1); font-size: 13px; font-weight: 650; letter-spacing: .04em }
 h1 { margin: 12px 0; font-size: clamp(36px, 4.6vw, 60px); line-height: 1.1; letter-spacing: -.055em; font-weight: 750 }
-h1 span, .popular a, .back, .article span { color: var(--vp-c-brand-1) }
+h1 span, .popular a, .back { color: var(--vp-c-brand-1) }
 p, .topic, .quick-links a { color: var(--vp-c-text-2); line-height: 1.6 }
 svg:not(.market) { width: 21px; height: 21px; flex: none; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round }
-.find, .popular, .choice, .article, .quick-links a { display: flex; align-items: center; gap: 12px }
+.find, .popular, .choice, .quick-links a { display: flex; align-items: center; gap: 12px }
 .find { background: var(--vp-c-bg); color: var(--vp-c-text-2); width: min(100%, 640px); margin: 26px auto 15px; border: 1px solid var(--vp-c-divider); padding: 18px 20px; border-radius: 14px; box-shadow: 0 6px 20px #124c4412 }
 .find kbd { margin-left: auto; font-size: 12px; border: 1px solid var(--vp-c-divider); padding: 0 7px; border-radius: 6px }
-.popular { justify-content: center; flex-wrap: wrap; font-size: 13px }
-.popular a { text-decoration: underline; text-underline-offset: 3px }
+.popular { justify-content: center; flex-wrap: wrap; gap: 8px; font-size: 13px; font-weight: 550 }
+.popular span { margin-right: 4px; color: var(--vp-c-text-2) }
+.popular a { display: inline-flex; justify-content: center; align-items: center; gap: 7px; min-height: 36px; padding: 5px 13px; border-radius: 24px; background: var(--vp-c-bg); border: 1px solid var(--vp-c-divider); transition: border-color .2s, box-shadow .2s }
+.popular a svg { width: 16px; height: 16px }
+.popular a:hover, .popular a:focus-visible { border-color: currentColor; box-shadow: 0 3px 10px #124c4414 }
 .directory, .shortcuts { width: min(1140px, 92%); margin: 42px auto 0; display: grid; grid-template-columns: 252px 1fr; gap: 44px; align-items: start }
 .categories { border: 1px solid var(--vp-c-divider); padding: 18px 14px; border-radius: 18px; position: sticky; top: 84px; max-height: calc(100vh - 104px); overflow: auto }
 h2 { font-size: 26px; line-height: 1.3; letter-spacing: -.035em; font-weight: 680; margin-bottom: 20px }
@@ -185,7 +208,7 @@ h2 { font-size: 26px; line-height: 1.3; letter-spacing: -.035em; font-weight: 68
 .choice[aria-pressed=true] { background: var(--vp-c-brand-soft); color: var(--vp-c-brand-1); font-weight: 650 }
 .directory-content { scroll-margin-top: 90px; outline: none }
 .cards, .quick-links { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px }
-.topic, .article { border: 1px solid var(--vp-c-divider); border-radius: 16px; padding: 22px; text-align: left }
+.topic { border: 1px solid var(--vp-c-divider); border-radius: 16px; padding: 22px; text-align: left }
 .topic { display: grid; grid-template-columns: 1fr auto; align-content: start; font-size: 14px }
 .topic strong, .topic > span:last-child { grid-column: 1 / -1 }
 .topic strong { font-size: 19px; letter-spacing: -.03em; margin: 14px 0 4px; color: var(--vp-c-text-1) }
@@ -195,8 +218,8 @@ h2 { font-size: 26px; line-height: 1.3; letter-spacing: -.035em; font-weight: 68
 .topic:nth-child(4n+2) .symbol { color: #6543aa; background: #eee9ff }
 .topic:nth-child(4n+3) .symbol { color: #aa5115; background: #fff0d9 }
 .topic:nth-child(4n) .symbol { color: #275daf; background: #e5efff }
-.topic:hover, .find:hover, .article:hover { border-color: var(--vp-c-brand-1); box-shadow: 0 6px 20px #124c4412 }
-.article { margin-top: 14px; justify-content: space-between; font-weight: 550 }
+.topic:hover, .find:hover { border-color: var(--vp-c-brand-1); box-shadow: 0 6px 20px #124c4412 }
+p + .cards { margin-top: 14px }
 .back { margin-bottom: 18px; font-size: 14px }
 .shortcuts { border-top: 1px solid var(--vp-c-divider); padding-top: 36px; align-items: center }
 .shortcuts > div:first-child { text-align: center }
@@ -217,7 +240,9 @@ h2 { font-size: 26px; line-height: 1.3; letter-spacing: -.035em; font-weight: 68
   .welcome { padding: 32px 16px }
   .welcome p { font-size: 14px }
   .find kbd { display: none }
-  .popular { gap: 8px; font-size: 12px }
+  .popular { display: grid; grid-template-columns: repeat(2, 1fr); max-width: 360px; margin: auto; font-size: 12px }
+  .popular span { grid-column: 1 / -1; margin: 0 }
+  .popular a { min-height: 40px; padding: 5px }
   .cards, .quick-links { grid-template-columns: 1fr; gap: 12px }
   .topic { padding: 16px }
   .topic strong { margin-top: 8px }

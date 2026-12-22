@@ -1,29 +1,24 @@
 ---
-title: Getting Started
-description: Welcome to Multivendor Marketplace Documentation
-date: 2025-06-02
+title: Overview
+description: Set up a Wix marketplace, invite sellers and prepare for your first order.
 author: Webkul Team
 ---
 
+# Marketplace overview
 
-# User Guide for Multivendor Marketplace
+[Multivendor Marketplace for Wix](https://www.wix.com/app-market/multi-vendor-marketplace) lets multiple sellers list products in your Wix store. You decide who can sell, which products appear in the store and how much commission you earn. Sellers manage their profiles, products and orders from their own dashboards.
 
-Introduction to the Multivendor Marketplace App for Wix
-The [Wix Multivendor Marketplace App by Webkul](https://www.wix.com/app-market/multi-vendor-marketplace) is a powerful solution that transforms any Wix Store into a fully functional marketplace.
+## Set up your marketplace
 
-Designed for flexibility and scalability, the app allows merchants to manage vendor registrations, assign products, set commission rules, and handle orders effortlessly. Vendors get a dedicated dashboard to manage their products, orders, and profile, while the admin retains full control over the store.
+1. Install the app from the Wix App Market and review your [store settings](/zenith/configuration/general-configration).
+2. Choose how sellers join in [Seller configuration](/zenith/configuration/seller-configuration). Decide what information you need from each seller.
+3. Review [product settings](/zenith/configuration/product-configration) and choose a [commission type](/zenith/commission/commission-type).
+4. Set up [seller payments](/zenith/payment/seller-payment) before taking orders.
 
-Whether you're launching a niche marketplace or a multi-category platform, Webkul's app provides the tools and add-ons needed to create a seamless multi-vendor experience.
+## Welcome your first seller
 
-Key Features:
+[Find your seller links](./seller-urls) and [add them to your storefront](./storefront-links). [Test signup](./test-signup) before sharing the links. Once a seller can sign in, send them the [seller guide](/zenith/seller/seller-guide) to help them list their first product.
 
-Vendor registration & approval system
-Commission management (global, category-wise, vendor-wise)
-Separate vendor dashboards
-Product and order management
-Wide range of add-ons for enhanced functionality (e.g., seller subscriptions, reviews, memberships, etc.)
-With over a decade of expertise, Webkul ensures robust support, regular updates, and feature-rich enhancements to empower entrepreneurs and enterprises building on Wix.
+## Manage daily activity
 
-
-
-  
+Use the [admin dashboard](./overview) to check seller activity, review listings and track orders. When an order comes in, follow the [order fulfillment guide](/zenith/order/order-fulfillment).

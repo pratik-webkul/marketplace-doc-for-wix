@@ -58,6 +58,7 @@ Accordingly, the sellers will set the country-wise/zone-wise shipping rates on t
 
 Let's understand the step-by-step process to install the Shipping feature app & how it works on marketplaces in both cases; Country-wise & Zone wise Shipping.
 
+<!--
 Check the below video of Zone Wise Shipping:
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px;">
@@ -71,6 +72,7 @@ Check the below video of Zone Wise Shipping:
   >
   </iframe>
 </div>
+-->
 
  Workflow
 --------------------
@@ -324,6 +326,7 @@ If your seller is shipping in different countries with different shipping rates 
 
 For this, first, you need to enable the Marketplace Shipping as Country-wise from the Admin Panel>>**Configurations**\>>**Shipping Methods** menu.
 
+<!--
 Check the below video of country-wise shipping:
 
 heck the below video of Zone Wise Shipping:
@@ -339,6 +342,7 @@ heck the below video of Zone Wise Shipping:
   >
   </iframe>
 </div>
+-->
 
 ### CASE 1: COUNTRY-WISE SHIPPING+SINGLE SHIPPING
 

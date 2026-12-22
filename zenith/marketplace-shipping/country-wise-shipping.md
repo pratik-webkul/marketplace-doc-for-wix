@@ -12,6 +12,7 @@ If your seller is shipping in different countries with different shipping rates 
 
 For this, first, you need to enable the Marketplace Shipping as Country-wise from the Admin Panel>>**Configurations**\>>**Shipping Methods** menu.
 
+<!--
 Check the below video of country-wise shipping:
 
 heck the below video of Zone Wise Shipping:
@@ -27,6 +28,7 @@ heck the below video of Zone Wise Shipping:
   >
   </iframe>
 </div>
+-->
 
 ### CASE 1: COUNTRY-WISE SHIPPING+SINGLE SHIPPING
 
