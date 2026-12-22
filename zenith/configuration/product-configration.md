@@ -63,7 +63,7 @@ Now, when the seller will add products from his panel then he will have an optio
 
 ![Add-Product-Seller-•-Multivendor-MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/costpriceseller.webp) -->
 
-Hide Product Tag Field
+<!-- Hide Product Tag Field
 -----------------------------
 You can now hide the "Product Tag" field from the "Add/Edit Product" form.
 
@@ -77,9 +77,9 @@ Once you enable this tab, you/sellers won't get the product tag field while addi
 
 ![Add-Product-Seller-•-Multivendor-MarketPlace-ssssssssssss](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/productfielddisabled.webp)
 
-Note:- In case you add/edit products by CSV, make sure that the "Restrict Product Tags" is disable.
+Note:- In case you add/edit products by CSV, make sure that the "Restrict Product Tags" is disable. -->
 
-Product Form Help Text
+<!-- Product Form Help Text
 ---------------------------------
 Add help text to product form labels for both admin & seller end.
 
@@ -98,7 +98,7 @@ Now, to add the help text, visit Multivendor Admin Panel > Products > Product Fo
 
 This is how they will look on the add product page (both admin & seller end):
 
-![image-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/formhelptextaddproduct.webp)
+![image-2](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/formhelptextaddproduct.webp) -->
 
 
 <!-- ### Add Video to Product
@@ -501,7 +501,7 @@ ALT text is basically your image description. Google bots examine these descrip
 
 For this, visit **Multi-Vendor Marketplace Admin/Seller Panel** > **Products** > **Product Listing** > **Edit Product**:
 
-![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/editalt-scaled.webp)
+![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/1editimagealttext.webp)
 
 Click on **Edit Image**:
 
@@ -764,13 +764,17 @@ We’ve enhanced the product listing page by adding more specific filter options
 
 Admins and sellers can now filter products by status, such as Global Product, Approved, Approval Pending, and more, using the available filters.
 
-![filter by](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/statusfilter.webp)
+![status by](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/statusfilter.webp)
 
 Additionally, they can perform a specific search using the 'Search by' option simultaneously.
 
-Both the filter and search functionalities also work independently.
+![search by](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/searchby.webp)
 
-![search by](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/filterby.webp)
+Also, can perform the 'filter by' to apply any speciffic filter.
+
+![filter by](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/filterby.webp)
+
+Both the filter and search functionalities also work independently.
 
 However, admins and sellers can conveniently search using the “Search by” option.
 

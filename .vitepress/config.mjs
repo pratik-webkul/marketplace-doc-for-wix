@@ -24,6 +24,12 @@ export default defineConfig({
     }
   },
   head: [
+    // Keep bookmarks from before the Instructions for Marketplace rename working.
+    ['script', {}, `
+      if (/^\\/zenith\\/introduction\\/seller-urls(?:\\.html)?\\/?$/.test(location.pathname)) {
+        location.replace('/zenith/introduction/instructions-for-marketplace.html' + location.search + location.hash)
+      }
+    `],
     ['link', { rel: 'icon', href: '/image/favicon.png' }],
     // ['script', { src: '/js/toggle-sidebar.js' }],
     ['script', { src: 'https://webkul.chatwhizz.com/chat-support/js/wk-chat-support.js'}],
@@ -61,7 +67,7 @@ export default defineConfig({
           collapsed: true,
           items: [
             { text: 'Overview', link: '/zenith/introduction/' },
-            { text: 'Instructions for Marketplace', link: '/zenith/introduction/seller-urls' },
+            { text: 'Instructions for Marketplace', link: '/zenith/introduction/instructions-for-marketplace' },
             { text: 'Use a custom seller domain', link: '/zenith/introduction/seller-domain' },
             // { text: 'Customize signup fields', link: '/zenith/introduction/signup-fields' },
             { text: 'Link to the seller portal', link: '/zenith/introduction/storefront-links' },

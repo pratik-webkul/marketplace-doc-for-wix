@@ -7,6 +7,8 @@ description: Find the seller URL, create a Sellers page in Wix and publish it in
 
 In your Multivendor Marketplace admin dashboard, open **Configuration → Instructions For Marketplace**. Keep this page open while you edit your Wix site. It contains your store’s public URLs and the code for your **Sellers** page.
 
+![Instructions for Marketplace dashboard showing the seller and admin public URL fields](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/instructionsformp.webp)
+
 ## Find the seller URL
 
 Under **Public URL**, check the field label before copying a link.

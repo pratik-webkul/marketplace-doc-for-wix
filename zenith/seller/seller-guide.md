@@ -109,11 +109,11 @@ Moreover, from the order view, the seller can enter the tracking number for the 
 
 ![edit tracking](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/sellerguidetracking.webp)
 
-Under the order menu, the submenu "payment received", this section shows the payment due and the total payment received by the seller.
+<!-- Under the order menu, the submenu "payment received", this section shows the payment due and the total payment received by the seller.
 
 Orders > Payment Received: A list of all the payments received by the seller with payment status:
 
-![Payment Receive Seller • Multivendor MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellerorderpayment.webp)
+![Payment Receive Seller • Multivendor MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellerorderpayment.webp) -->
 
 <!-- Orders > Commission Listing: A list of all the admin commissions on his orders:
 

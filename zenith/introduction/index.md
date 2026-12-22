@@ -17,7 +17,7 @@ author: Webkul Team
 
 ## Welcome your first seller
 
-Follow [Instructions for Marketplace](./seller-urls) to create the **Sellers** page in Wix. Then [link to the seller portal](./storefront-links). [Test signup](./test-signup) before sharing the links. Once a seller can sign in, send them the [seller guide](/zenith/seller/seller-guide) to help them list their first product.
+Follow [Instructions for Marketplace](./instructions-for-marketplace) to create the **Sellers** page in Wix. Then [link to the seller portal](./storefront-links). [Test signup](./test-signup) before sharing the links. Once a seller can sign in, send them the [seller guide](/zenith/seller/seller-guide) to help them list their first product.
 
 ## Manage daily activity
 

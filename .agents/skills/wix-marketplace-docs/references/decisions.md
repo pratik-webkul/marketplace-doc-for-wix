@@ -19,7 +19,7 @@ Use public/image/webkul-marketplace.png as the header CSS mask. The theme brand 
 
 ## 2026-12-22 · Marketplace instructions
 
-The second Getting Started link uses the existing seller-urls route. It distinguishes the seller portal from admin access and covers the 13 Wix Sellers page steps. Keep store-specific seller and admin addresses, share links and embed code out of public docs. Use written steps or permanently redacted images. The build, guide headings, step counts and privacy checks passed.
+The second Getting Started link uses the instructions-for-marketplace route. It distinguishes the seller portal from admin access and covers the 13 Wix Sellers page steps. Keep store-specific seller and admin addresses, share links and embed code out of public docs. Use written steps or permanently redacted images. The build, guide headings, step counts and privacy checks passed.
 
 ## 2026-12-22 · New MVM sources
 
@@ -28,3 +28,11 @@ Use current Wix MVM evidence for setup procedures. The old Wix MVM guide is excl
 ## 2026-12-22 · Separate seller domains
 
 Cover both Wix and external DNS hosting for seller subdomains. Confirm separate-domain support with Webkul before changing DNS. The documentation build and both section anchors passed.
+
+## 2026-12-22 Guide filename
+
+Renamed the Getting Started guide to match Instructions for Marketplace and updated navigation and internal links. VitePress build passed. The VitePress head redirects old seller-urls bookmarks with or without .html and retains query strings and fragments. Chrome reproduced the local 404 before the fix and rendered the guide on both old paths and the new path afterward. Static hosting must serve the VitePress shell for the redirect to run.
+
+## 2026-12-22 Instructions screenshot
+
+Added the supplied CDN screenshot immediately before Find the seller URL to identify both fields. Verified the WebP loads, store identifiers are obscured, and Markdown placement is correct.

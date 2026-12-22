@@ -5,7 +5,7 @@ description: Prepare a seller subdomain, add the DNS record at Wix or another pr
 
 # Use a custom seller domain
 
-**Domain Mapping** is included in the [Pro plan](https://www.wix.com/app-market/multi-vendor-marketplace). It lets you use a branded address such as `sellers.example.com` for your seller portal. If you prefer the [default seller URL](./seller-urls#find-the-seller-url), you can skip this guide.
+**Domain Mapping** is included in the [Pro plan](https://www.wix.com/app-market/multi-vendor-marketplace). It lets you use a branded address such as `sellers.example.com` for your seller portal. If you prefer the [default seller URL](./instructions-for-marketplace#find-the-seller-url), you can skip this guide.
 
 ## Confirm the mapping details
 
