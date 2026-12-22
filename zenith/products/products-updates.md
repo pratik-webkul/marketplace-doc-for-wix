@@ -284,7 +284,7 @@ Now, the sellers have the **Export Details** option in the product listing secti
 
 Multivendor Marketplace App Seller Panel>>Products>>Product listing:
 
-![Product-_-Seller-•-Multivendor-MarketPlace-5](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/export-scaled.webp)
+![Product-_-Seller-•-Multivendor-MarketPlace-5](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/exportproductdetailsatseller.webp)
 
  PRODUCT PRICE ROUND OFF
 ----------------------

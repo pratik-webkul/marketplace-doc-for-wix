@@ -12,7 +12,7 @@ In this section of the blog, you’ll find everything related to product configu
 
 Here, you can provide an option to add/edit/delete the products to your sellers, you can enable the option to auto-approve your products, auto-enable the added products and much more.
 
-![product configuration Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/pproduct-scaled.webp)
+![product configuration Multivendor Marketplace for Wix by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/1productconfiguration-scaled.webp)
 
 Here are some new product configurations you might want to check out . 
 <!-- ### Add Video to Product
@@ -70,6 +70,7 @@ You can now hide the "Product Tag" field from the "Add/Edit Product" form.
 For this, You need to visit the multi-vendor admin panel>>Configurations>>**Product Configuration**\>>Enable the Tab.
 
 ![Configuration-Admin-5](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/producttag.webp)
+
 ![Configuration-Admin-5](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/producttag.webp)
 
 Once you enable this tab, you/sellers won't get the product tag field while adding a product.
@@ -504,15 +505,15 @@ For this, visit **Multi-Vendor Marketplace Admin/Seller Panel** > **Products** >
 
 Click on **Edit Image**:
 
-![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/editimg-scaled.webp)
+![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/2editimagealttext.webp)
 
 Hover over the image and then click on **ALT**:
 
-![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/editalttext.webp)
+![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/3editimagealttext.webp)
 
 Now enter the ALT text and save.
 
-![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/enteralt.webp)
+![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/4editimagealttext.webp)
 
 Similarly, you add alt text to multiple images of a product.
 
@@ -524,7 +525,7 @@ And then visiting the imported product from Wix from the main menu will enable t
 
 And entering to and from the date or it can be imported by uploading a CSV.
 
-![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/import-1-scaled.webp)
+![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/importprodutsfromwix.webp)
 
 _Important Note: All of these imported products will be visible on the product section only after the products are assigned by admin to any seller._  
 
@@ -534,7 +535,7 @@ With this section, you can hide/unhide the components of product form.
 
 Click on Product Form Customization from the main menu of the app and select the products you want to remove from the add product page.
 
-![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/productform-1-scaled.webp)
+![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/productformcustomization.webp)
 
 <!-- ## How to Make Shipping Method Selection Mandatory for Sellers
 
@@ -595,7 +596,7 @@ Now, the sellers have the **Export Details** option in the product listing secti
 
 Multivendor Marketplace App Seller Panel>>Products>>Product listing:
 
-![Product-_-Seller-•-Multivendor-MarketPlace-5](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/export-scaled.webp)
+![Product-_-Seller-•-Multivendor-MarketPlace-5](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/exportproductdetailsatseller.webp)
 
  <!-- PRODUCT PRICE ROUND OFF
 -----------------------------
@@ -757,19 +758,19 @@ If the admin wants to sync product categories from **Wix to Multivendor**, they 
 
 ![Dual sync](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/dualsyncproducttax.webp) -->
 
-**Separate filters "Filter By" & "Search By" at Product Listing**
+**Separate filters "Status", "Filter By" & "Search By" at Product Listing**
 ---------------------
 We’ve enhanced the product listing page by adding more specific filter options for admins and sellers. These new filters make it easier to manage and organize products efficiently.
 
 Admins and sellers can now filter products by status, such as Global Product, Approved, Approval Pending, and more, using the available filters.
 
+![filter by](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/statusfilter.webp)
+
 Additionally, they can perform a specific search using the 'Search by' option simultaneously.
 
 Both the filter and search functionalities also work independently.
 
-![filter by](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/productlistingfilter-scaled.webp)
-
-![search by](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/productlistingfiltertwo-scaled.webp)
+![search by](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/filterby.webp)
 
 However, admins and sellers can conveniently search using the “Search by” option.
 

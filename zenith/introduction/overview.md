@@ -714,7 +714,7 @@ This section will display you the mail details as shown in the image below:
 
 ![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/mailcounter.webp) -->
 
-### Translation
+## Translation
 
 With the "Translation" menu, you can change the language for all the labels at the seller end, for all the menus.
 

@@ -20,3 +20,11 @@ Use public/image/webkul-marketplace.png as the header CSS mask. The theme brand 
 ## 2026-12-22 · Marketplace instructions
 
 The second Getting Started link uses the existing seller-urls route. It distinguishes the seller portal from admin access and covers the 13 Wix Sellers page steps. Keep store-specific seller and admin addresses, share links and embed code out of public docs. Use written steps or permanently redacted images. The build, guide headings, step counts and privacy checks passed.
+
+## 2026-12-22 · New MVM sources
+
+Use current Wix MVM evidence for setup procedures. The old Wix MVM guide is excluded. Domain Mapping is included in Pro. Wix DNS instructions are conditional on a confirmed CNAME target. The new MVM menu path and activation steps still require direct evidence. The build passed and the rendered seller-domain page contains no old guide link.
+
+## 2026-12-22 · Separate seller domains
+
+Cover both Wix and external DNS hosting for seller subdomains. Confirm separate-domain support with Webkul before changing DNS. The documentation build and both section anchors passed.

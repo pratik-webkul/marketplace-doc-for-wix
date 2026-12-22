@@ -8,7 +8,7 @@ Resolve project paths from the repository root. Treat the details below as the c
 - Keep Popular links for seller signup, adding products, payouts and Video guides. Check that the last link targets the carousel’s `#video-guides` anchor.
 - Manage guide membership and order in `.vitepress/config.mjs` under the `/zenith/` sidebar. The homepage derives topics and counts from this list. Match group names in `GuideHome.vue` metadata when changing labels. Keep counts dynamic.
 - Keep the topic and guide cards visually consistent, with two columns on desktop and one on narrow screens. Check category selection, the mobile selector and the All topics button.
-- Use the [reference menu](https://marketplace-doc.webkul.com/zenith/introduction/) for grouping and interaction. Inspect the rendered menu after page load. Verify Wix workflows separately using current product evidence and the [Webkul Wix guide](https://webkul.com/blog/user-guide-for-wix-multivendor-marketplace/).
+- Use the [reference menu](https://marketplace-doc.webkul.com/zenith/introduction/) for grouping and interaction. Inspect the rendered menu after page load. Verify workflows with the new Wix MVM dashboard, current product evidence or user-provided steps. Exclude the old Webkul Wix MVM blog guide and legacy product listing screenshots as sources for new MVM workflows.
 - Keep groups collapsible, with the active group open by default. Check the active link, breadcrumb and search results in `.vitepress/theme/Layout.vue`, `MenuSearch.vue` and `style.css`. Preserve existing URLs when changing labels.
 
 ## Getting Started

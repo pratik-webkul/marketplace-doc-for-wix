@@ -1270,7 +1270,7 @@ Previously, Wix limited the number of variants to just 300 per product, which of
 
 But with this significant upgrade, you can now offer far more choices to your customers without needing workarounds
 
-![variant](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/variantdetail.webp)
+![variant](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/1productvariant.webp)
 
 Order listing in Seller Panel
 ----------------------------------------------
@@ -1283,7 +1283,7 @@ Sellers can now view the **Total Order Amount** under the **Order Section** of t
 
 This amount represents the **complete order value placed by customers**, including product prices, taxes, shipping, and other applicable charges.
 
-![order amount](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/orderamount.webp)
+![order amount](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/12/orderlistingsellerend.webp)
 
 <!-- Product Review listing on Seller Profile page:
 ----------------------------------------------
