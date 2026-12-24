@@ -36,3 +36,27 @@ Renamed the Getting Started guide to match Instructions for Marketplace and upda
 ## 2026-12-22 Instructions screenshot
 
 Added the supplied CDN screenshot immediately before Find the seller URL to identify both fields. Verified the WebP loads, store identifiers are obscured, and Markdown placement is correct.
+
+## 2026-12-24 · Homepage video guides
+
+Moved the six tutorials into videos.mjs so future links can be normalized and deduplicated independently of the carousel. Added descriptions, YouTube links, pagination and temporary hover and focus pauses. Kept adjacent previews and five-second rotation. Production build and URL normalization checks passed. Local Chrome confirmed rotation, pauses, dot selection, wraparound, player creation and removal, and responsive layout at 320, 375, 768 and 1280 pixels across light and dark modes. External streaming and recording content were not verified.
+
+## 2026-12-24 · Rotation after pointer navigation
+
+Chrome reproduced a stalled slide after clicking Next and moving away. Track keyboard focus separately from pointer focus and limit hover to mouse pointers. Verified automatic advancement after a mouse click and pause through a full interval after Shift+Tab on the local development homepage. Production build passed.
+
+## 2026-12-24 · Carousel layout restored
+
+Reverted the single-video layout and kept the pointer focus fix. Production build passed and the generated homepage contains previous, current and next cards.
+
+## 2026-12-24 · Homepage videos temporarily removed
+
+Removed the carousel import, mount and Popular link from GuideHome.vue. Retained the component, six video entries and guide embeds for later use. Production build passed. Generated homepage checks confirmed the section and link are absent and the other Popular shortcuts, category navigation and role guides remain.
+
+## 2026-12-24 · Coverflow video guides
+
+Restored the homepage section and Popular shortcut. Reused the six configured tutorials. The CSV recording identifies Shopify in the YouTube player. Keep the copy platform-neutral. Replaced the earlier click-to-mount design with one lazy active iframe and animated keyed thumbnails. Production build passed. Local Chrome verified hover, automatic and manual rotation, side previews, dots, looping, hidden tab, keyboard navigation, first video playback and light/dark layouts. At 320px the carousel fits. The existing site navigation extends about one pixel past the viewport. Fullscreen, picture-in-picture and playback of every tutorial were not independently checked.
+
+## 2026-12-24 · Slideshow progress
+
+Added a brand-colored line below the player. Its five-second animation replaces the timer so the visual indicator and slide changes stay synchronized. Chrome verified pause, resume, automatic advancement and manual reset. Production build passed.

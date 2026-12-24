@@ -4,8 +4,8 @@ Resolve project paths from the repository root. Treat the details below as the c
 
 ## Homepage and navigation
 
-- The root `index.md` renders `.vitepress/theme/GuideHome.vue`. Keep the search field, Popular shortcuts, category filter, topic cards, video guides and Admin/Seller links usable on desktop and mobile.
-- Keep Popular links for seller signup, adding products, payouts and Video guides. Check that the last link targets the carousel’s `#video-guides` anchor.
+- The root `index.md` renders `.vitepress/theme/GuideHome.vue`. Keep the search field, Popular shortcuts, category filter, topic cards and Admin/Seller links usable on desktop and mobile.
+- Keep Popular links for seller signup, adding products, payouts and Video guides.
 - Manage guide membership and order in `.vitepress/config.mjs` under the `/zenith/` sidebar. The homepage derives topics and counts from this list. Match group names in `GuideHome.vue` metadata when changing labels. Keep counts dynamic.
 - Keep the topic and guide cards visually consistent, with two columns on desktop and one on narrow screens. Check category selection, the mobile selector and the All topics button.
 - Use the [reference menu](https://marketplace-doc.webkul.com/zenith/introduction/) for grouping and interaction. Inspect the rendered menu after page load. Verify workflows with the new Wix MVM dashboard, current product evidence or user-provided steps. Exclude the old Webkul Wix MVM blog guide and legacy product listing screenshots as sources for new MVM workflows.
@@ -29,11 +29,15 @@ Use one clear page title, task-based headings and numbered steps for procedures.
 
 ## Video guides
 
-- Read the current ordered `videos` array in `.vitepress/theme/VideoGuides.vue`. Each entry is a YouTube ID and display title. The current six topics are adding sellers, adding products, CSV uploads, orders, commissions and payouts. Preserve the user’s selection unless asked to change it.
+GuideHome.vue renders VideoGuides.vue between the directory and role shortcuts. Keep the Popular link targeting #video-guides.
+
+- Add homepage videos only in the ordered `guides` array in `.vitepress/theme/videos.mjs`. Supply `id` (an 11-character ID or YouTube watch, share, Shorts, live or embed URL), `title` and a short English `description`. Verify the normalized ID appears once. Invalid links are skipped and the first occurrence wins. Preserve the six selections unless asked to change them.
+- Use one lazy youtube-nocookie.com iframe for the active video without autoplay. Keep it outside the keyed Vue TransitionGroup so old players disappear immediately. Use hqdefault.jpg thumbnails and derive external URLs from normalized IDs.
 - Changing the carousel and changing Markdown embeds are separate tasks. For an audit, compare unique YouTube IDs with total placements, excluding HTML comments from active counts. Check for repeated embeds across files, alternate URL formats and local video files.
 - When asked to hide a video throughout the docs, comment out every targeted wrapper and its video-only heading or prompt. Preserve adjacent instructions and previously disabled content. Check the rendered result for empty headings and gaps.
 - Some existing tutorials refer to Shopify. Check titles, descriptions and visible content when evaluating platform fit. Flag mismatches and avoid presenting unverified steps as Wix instructions.
-- Keep the current video centered with both adjacent previews visible. On mobile, show the current video above the two previews. Preserve five-second rotation, progress, looping, previous/next, pause/resume, playback pause and reduced-motion behavior. If fewer than three videos remain, check for duplicate Vue keys and adapt the layout.
+- Keep desktop center and side widths at 62% and 37%. Below 760px use 76% and 24% and hide side titles. Preserve 580ms Coverflow transitions, 5s circular rotation, keyboard and player hover pauses, hidden-tab handling, manual controls and reduced motion. Test the production build with a freshly started preview after rebuilding to avoid stale asset references.
+- The progress line below the player drives rotation through animationend. Pause its animation with the slideshow, resume from elapsed time and reset on navigation. Keep a single timing source.
 
 ## Verification
 
